@@ -95,6 +95,6 @@ First thing to be done is piloting the biotin-GUV immobilisation on the neutravi
 
 # Useful references
 
-- Shetty, S. et al. (2021) ‘Directed Signaling Cascades in Monodisperse Artificial Eukaryotic Cells’. [](10.1021/acsnano.1c04219)
+- Shetty, S. et al. (2021) ‘Directed Signaling Cascades in Monodisperse Artificial Eukaryotic Cells’. [](https://doi.org/10.1021/acsnano.1c04219)
 - Chalmeau, J. et al. (2011) ‘Α-hemolysin pore formation into a supported phospholipid bilayer using cell-free expression’. [](https://doi.org/10.1016/j.bbamem.2010.07.027)
 
