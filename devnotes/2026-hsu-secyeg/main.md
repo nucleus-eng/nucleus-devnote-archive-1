@@ -15,7 +15,7 @@ The Membrane Translation Module integrates the SecYEG translocon into Developer 
 :align: center
 :width: 75%
 
-Schematic representation of the SecYEG translocon facilitating membrane protein insertion in synthetic cells. SecYEG forms a sealed pore connecting the cytoplasm to the membrane, working with YidC to properly orient and insert membrane proteins during translation.
+Schematic representation of the SecYEG translocon facilitating membrane protein insertion in synthetic cells. SecYEG forms a sealed pore connecting the cytoplasm to the membrane, working with YidC to properly orient and insert membrane proteins during translation. Figure from [Njenga *et al.*, 2023](https://doi.org/10.1016/j.jbc.2023.105163), *Journal of Biological Chemistry*, used under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
 :::
 
 ## SecYEG Translocon System
