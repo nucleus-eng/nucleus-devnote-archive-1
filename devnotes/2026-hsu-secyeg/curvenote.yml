@@ -28,8 +28,11 @@ project:
   banner: banner.webp
   toc:
     - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-hsu-secyeg
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/license
   open_access: true
   venue: Nucleus
   subject: Developer Note
