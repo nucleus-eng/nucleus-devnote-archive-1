@@ -2,7 +2,7 @@ version: 1
 project:
   license:
     content:
-      id: CC-BY-4.0
+      id: CERN-OHL-P-2.0
       url: https://docs.nucleus.engineering/about/license/
     code:
       id: MIT
