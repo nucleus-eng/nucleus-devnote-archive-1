@@ -60,14 +60,14 @@ Read the one you need, when you need it. Do not read all four up front.
 |---|---|
 | `references/recover.md` | Enumerate what is published; recover source from a MECA archive |
 | `references/prepare.md` | De-bloat the bundle; repair `curvenote.yml`; pin `nucleus-cdk` |
-| `references/verify-submit.md` | Execute notebooks; validate; submit; record progress |
+| `references/verify-submit.md` | Execute notebooks; validate; submit; review |
 | `references/snags.md` | Symptom → cause → fix table; what to automate and what not to |
 
 If something breaks and you do not know why, go to `references/snags.md` first.
 Most failures here have been seen before.
 
-## State lives elsewhere
+## There is no tracker
 
-This skill records **method**, not state. Enumerate what is published from the
-venue every time (`references/recover.md` section 1), never from a saved list,
-and track progress in issue #21.
+This skill records **method**. There is no list of migrated DevNotes to keep up
+to date. Compare what the venue publishes with `devnotes/` using the script in
+`references/recover.md` section 1, matching on the Myst key.
