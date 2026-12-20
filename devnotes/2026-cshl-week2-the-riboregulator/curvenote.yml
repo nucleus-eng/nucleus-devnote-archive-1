@@ -34,7 +34,7 @@ project:
     CFP: cyan fluorescent protein
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   date: 2026-07-29
   banner: banner.webp
   thumbnail: assets/thumbnail.png
@@ -46,8 +46,14 @@ project:
       title: Figure 12-13 analysis (20 nM:2 nM ratio)
     - file: experiments/20260731-tetr-biosensor-devcells-final/analysis.ipynb
       title: Figure 14 analysis (all conditions)
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-cshl-week2-the-riboregulator
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

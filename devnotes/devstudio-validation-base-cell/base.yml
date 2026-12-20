@@ -1,12 +1,18 @@
 version: 1
 project:
-  license: CC-BY-4.0
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
-  github: https://github.com/bnext-bio/nucleus-developer-notes
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/devstudio-validation-base-cell
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   abbreviations:
     MyST: Markedly Structured Text
     CDK: cell development kit

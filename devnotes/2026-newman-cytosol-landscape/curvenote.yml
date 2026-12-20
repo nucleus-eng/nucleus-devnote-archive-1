@@ -38,7 +38,7 @@ project:
       title: 'Discovery Plate: 8 factors — energy, salts, DNA, PPK/PolyP'
   venue:
     title: Nucleus
-  github: https://github.com/bnext-bio/nucleus-developer-notes
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-newman-cytosol-landscape
   keywords:
     - Cytosol
     - Cytosol Landscape
@@ -46,7 +46,13 @@ project:
     - composition
     - design of experiments
   open_access: true
-  license: CC-BY-4.0
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   subject: Developer Note
   abbreviations:
     CDK: cell development kit
@@ -66,8 +72,7 @@ project:
       title: Computational Archive
       filename: cytosol-landscape.zip
   references:
-    devnotes:
-      url: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   jupyter: true
   requirements:
     - environment.yml
