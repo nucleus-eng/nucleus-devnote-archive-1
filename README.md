@@ -1,6 +1,6 @@
 # Nucleus DevNotes Archive
 
-The archive of published Nucleus DevNotes. A DevNote is a short, reproducible technical report on one experimental investigation into a component or subsystem of the Nucleus platform. Each one is a self-contained folder with its narrative, analysis notebooks, data, and figures.
+The archive of posted Nucleus DevNotes. A DevNote is a short, reproducible technical report on one experimental investigation into a component or subsystem of the Nucleus platform. Each one is a self-contained folder with its narrative, analysis notebooks, data, and figures.
 
 Browse the published collection at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
 
