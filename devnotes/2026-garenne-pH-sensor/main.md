@@ -1,5 +1,5 @@
 ---
-title: BCECF pH Sensor
+title: BCECF pH Sensor in E. coli Lysate
 abstract: |
   Originally introduced by Roger Tsien and co-workers in 1982 as the premier ratiometric indicator for intracellular pH, the small molecule BCECF has been successfully adapted here to monitor extracellular cell-free microenvironments. In this work, we utilize its ideal physiological $pK_a$ (~7.0) to achieve continuous, 24-hour kinetic tracking of metabolic acidification within dynamic myTXTL reactions. By optimizing this continuous kinetic workflow, we bridge historical fluorophore chemistry with modern automation to offer a standardized, high-precision pH measurement platform for the cell-free community.
 ---
