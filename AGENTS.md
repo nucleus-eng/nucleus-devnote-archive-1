@@ -4,8 +4,8 @@ Guidance for AI agents and new contributors working in this repository. For what
 
 ## Decisions that belong to a person
 
-- **Inclusion is a human decision.** This repository holds only DevNotes released fully in the open, under CC-BY or a CERN-OHL-P equivalent. Whether a DevNote may be added, including one migrated from the venue, is decided by a person. Never decide it from metadata such as the `license` field in `curvenote.yml`, and never automate it. Ask, and wait.
-- **Check files as well as DevNotes.** A correctly licensed DevNote can still carry files that must not be republished, such as third-party papers or internal notes. List what a bundle carries before committing it, and ask about anything unexpected.
+- **CC-BY is the default. CERN-OHL-P is a human decision.** DevNotes in this repository are released under CC-BY by default. Whether a DevNote's content is also released under CERN-OHL-P, which covers patents, is decided by a person. Never infer it from metadata such as the `license` field in `curvenote.yml`, and never automate it. Ask, and wait.
+- **Check files as well as DevNotes.** A DevNote under CC-BY can still carry files that must not be republished, such as third-party papers or internal notes. List what a bundle carries before committing it, and ask about anything unexpected.
 - **Do not edit collaborator prose.** In `main.md` and in notebook markdown cells, the only permitted change is a hyperlink's URL. If prose is stale, say so in the pull request.
 - **Do not delete a notebook.** Flag orphans and ask.
 - **Do not invent author details.** A missing `email` in `curvenote.yml` needs a real contact from the author.
