@@ -65,9 +65,3 @@ Read the one you need, when you need it. Do not read all four up front.
 
 If something breaks and you do not know why, go to `references/snags.md` first.
 Most failures here have been seen before.
-
-## There is no tracker
-
-This skill records **method**. There is no list of migrated DevNotes to keep up
-to date. Compare what the venue publishes with `devnotes/` using the script in
-`references/recover.md` section 1, matching on the Myst key.
