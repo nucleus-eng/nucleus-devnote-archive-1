@@ -2,6 +2,8 @@
 
 # Batch Bayesian Optimization
 
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/mkjg5795](https://doi.org/10.63765/mkjg5795).
+
 ## How to cite
 
 Joseph Lozier, *Batch Bayesian Optimization*, 2026, https://doi.org/10.63765/mkjg5795.

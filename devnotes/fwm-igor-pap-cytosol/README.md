@@ -6,9 +6,11 @@
 
 Deploying the IGOR Bayesian-optimization-backed AI co-scientist to optimize a pyruvate-acetate ATP-regeneration pathway in Cytosol cell-free protein synthesis
 
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/ggra7752](https://doi.org/10.63765/ggra7752).
+
 ## How to cite
 
-Maxwell Shapiro, Margarita Khariton, Joseph Lozier, Ash Eldritch, Anton Jackson-Smith and Scott C. Riggs, *Wrangled, Grounded, Constrained, & Mechanistic*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/fwm-igor-pap-cytosol.
+Maxwell Shapiro, Margarita Khariton, Joseph Lozier, Ash Eldritch, Anton Jackson-Smith and Scott C. Riggs, *Wrangled, Grounded, Constrained, & Mechanistic*, 2026, https://doi.org/10.63765/ggra7752.
 
 ## License
 

@@ -6,6 +6,8 @@
 
 Adapting the ratiometric pH indicator BCECF to continuous, 24-hour kinetic pH tracking in myTXTL cell-free reactions
 
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+
 ## How to cite
 
 David Garenne, *BCECF pH Sensor*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-garenne-pH-sensor.

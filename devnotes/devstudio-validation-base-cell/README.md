@@ -4,9 +4,11 @@
 
 *DevStudio 2026 Capstone*
 
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/jwtu6998](https://doi.org/10.63765/jwtu6998).
+
 ## How to cite
 
-Base Cell Validation Participants, *Base Cell Validation*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/devstudio-validation-base-cell.
+Base Cell Validation Participants, *Base Cell Validation*, 2026, https://doi.org/10.63765/jwtu6998.
 
 ## License
 

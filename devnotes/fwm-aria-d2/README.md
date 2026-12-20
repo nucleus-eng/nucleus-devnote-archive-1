@@ -2,6 +2,8 @@
 
 # Defining AI Scientific Workflows: Using IGOR for Optimization of PURE
 
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/kxfm6388](https://doi.org/10.63765/kxfm6388).
+
 ## How to cite
 
 b.next and Find What Matters, *Defining AI Scientific Workflows: Using IGOR for Optimization of PURE*, 2026, https://doi.org/10.63765/kxfm6388.

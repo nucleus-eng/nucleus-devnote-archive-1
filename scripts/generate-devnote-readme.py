@@ -79,12 +79,16 @@ def render(folder):
     lic_lines.append(f"The license is recorded in `license` in `curvenote.yml`. "
                      f"See the [Nucleus license page]({LICENSE_PAGE}) for what each license covers.")
 
+    view = "This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering)."
+    if p.get("doi"):
+        view += f" DOI: [{p['doi']}](https://doi.org/{p['doi']})."
+
     out = [HEADER, "", f"# {title}", ""]
     if p.get("subtitle"):
         out += [f"*{p['subtitle']}*", ""]
     if p.get("description"):
         out += [" ".join(str(p["description"]).split()), ""]
-    out += ["## How to cite", "", cite + ".", "",
+    out += [view, "", "## How to cite", "", cite + ".", "",
             "## License", "", " ".join(lic_lines), "",
             "## About DevNotes", "",
             f"[Developer Notes](https://devnotes.nucleus.engineering/) share process-focused results from the "

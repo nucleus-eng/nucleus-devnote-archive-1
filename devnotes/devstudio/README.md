@@ -6,6 +6,8 @@
 
 A three-week event bringing together 12 labs to reproduce, integrate, and document synthetic cell engineering demonstrations at Nucleus Labs.
 
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+
 ## How to cite
 
 Developer Studio Workshop Participants, *Developer Studio*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/devstudio.

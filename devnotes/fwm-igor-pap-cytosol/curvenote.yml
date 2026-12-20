@@ -1,6 +1,7 @@
 version: 1
 project:
   id: fwm-igor-pap-cytosol
+  doi: 10.63765/ggra7752
   title: "Wrangled, Grounded, Constrained, & Mechanistic"
   subtitle: "What it took to successfully deploy an AI scientist in compositional biology"
   description: "Deploying the IGOR Bayesian-optimization-backed AI co-scientist to optimize a pyruvate-acetate ATP-regeneration pathway in Cytosol cell-free protein synthesis"

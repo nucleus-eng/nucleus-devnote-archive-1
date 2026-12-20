@@ -6,6 +6,8 @@
 
 AI-Driven Energy Development and Optimization of a Cell-Free System
 
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+
 ## How to cite
 
 Find What Matters and b.next, *AI-driven Cell-Free Energy Development and Optimization—Final Report*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/fwm-aria-exec-summary.
