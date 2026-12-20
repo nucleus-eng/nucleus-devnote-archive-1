@@ -112,7 +112,7 @@ tracker.
 
 **Keep human:**
 
-- **The licensing and curation decision.** Never automate it.
+- **Releasing content under CERN-OHL-P.** Never automate it.
 - Content review — a human reading `main.md` end to end.
 - Deleting any notebook.
 - Inventing missing author contact details.
@@ -125,5 +125,5 @@ recovery.
 
 If a stage bounds its own coverage — a top-N cap, a sampling step, a skipped
 retry — log what it dropped. Silent truncation reads as "covered everything"
-when it did not. That is the same class of error that had the tracker reporting
+when it did not. That is the same class of error that had a hand-kept list reporting
 26 published DevNotes when there were 49.

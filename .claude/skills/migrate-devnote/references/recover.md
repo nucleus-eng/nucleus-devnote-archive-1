@@ -55,8 +55,8 @@ Sanity-check that the per-collection counts add up to the total. An incomplete
 fetch gives a confidently wrong answer, and nothing about the output looks
 suspicious.
 
-Write the result into `devnote-migration-status.md`. Never treat that file as
-the work list — it has been out of date before.
+Always enumerate from the venue. Never treat a saved list as the work list —
+it has been out of date before.
 
 ## 2. Recover the source (MECA archive)
 

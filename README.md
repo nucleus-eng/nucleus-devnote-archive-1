@@ -11,7 +11,6 @@ Browse the published collection at [devnotes.nucleus.engineering](https://devnot
 | [`devnotes/`](devnotes) | One folder per DevNote: the narrative, the notebook, `curvenote.yml`, and its data and figures |
 | [`plugins/`](plugins) | The sequence map, plate map, and image viewer plugins that DevNotes use |
 | [`styles/`](styles) | The glossary rules that check terminology in pull requests |
-| [`MIGRATION-PLAYBOOK.md`](MIGRATION-PLAYBOOK.md) and [`devnote-migration-status.md`](devnote-migration-status.md) | For maintainers moving published DevNotes into this repository |
 
 ## How a DevNote is published
 
