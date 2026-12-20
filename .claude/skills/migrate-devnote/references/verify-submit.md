@@ -95,4 +95,4 @@ DevNote directory per its `exports:` config. Remove them before committing.
 ## 9. Review
 
 "Content reviewed" means a human read `main.md` from start to end. It cannot be
-automated, and neither can the licensing gate.
+automated, and neither can the CERN-OHL-P decision.

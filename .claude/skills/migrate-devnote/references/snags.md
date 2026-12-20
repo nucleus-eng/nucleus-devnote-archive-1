@@ -112,7 +112,7 @@ tracker.
 
 **Keep human:**
 
-- **The licensing and curation decision.** Never automate it.
+- **Releasing content under CERN-OHL-P.** Never automate it.
 - Content review — a human reading `main.md` end to end.
 - Deleting any notebook.
 - Inventing missing author contact details.
