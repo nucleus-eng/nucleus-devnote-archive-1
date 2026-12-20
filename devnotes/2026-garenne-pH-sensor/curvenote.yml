@@ -1,6 +1,6 @@
 version: 1
 project:
-  # doi: TODO - no DOI assigned yet
+  doi: 10.63765/dgrt7494
   id: nucleus-devnote-core-2026-garenne-ph-sensor
   # Ensure your title is the same as in your `main.md`
   title: "BCECF pH Sensor in E. coli Lysate"
@@ -24,14 +24,20 @@ project:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   date: 2026-07-09
   banner: banner.webp
   toc:
     - file: main.md
     - file: experiments/ms-ph_sensor/ph_calibration.ipynb
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-garenne-pH-sensor
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

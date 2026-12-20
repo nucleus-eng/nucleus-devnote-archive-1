@@ -12,7 +12,7 @@ project:
         - name: Nucleus Labs, San Francisco, CA
   keywords: []
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   date: 2026-08-31
   banner: banner-devcells.webp
   thumbnail: assets/thumbnail.png
@@ -21,8 +21,14 @@ project:
     - file: week1.md
     - file: week2.md
     - file: week3.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/devstudio
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

@@ -1,6 +1,7 @@
 version: 1
 project:
   id: fwm-igor-pap-cytosol
+  doi: 10.63765/ggra7752
   title: "Wrangled, Grounded, Constrained, & Mechanistic"
   subtitle: "What it took to successfully deploy an AI scientist in compositional biology"
   description: "Deploying the IGOR Bayesian-optimization-backed AI co-scientist to optimize a pyruvate-acetate ATP-regeneration pathway in Cytosol cell-free protein synthesis"
@@ -67,14 +68,20 @@ project:
     FAD: flavin adenine dinucleotide
     TPP: thiamine pyrophosphate
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   date: 2026-10-26
   banner: banner.webp
   thumbnail: figures/contour_r1016_E17-thumbnail.png
   toc:
     - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/fwm-igor-pap-cytosol
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

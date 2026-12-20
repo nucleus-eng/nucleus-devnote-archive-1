@@ -1,29 +1,19 @@
-# README
+<!-- Generated from curvenote.yml by scripts/generate-devnote-readme.py. Edit curvenote.yml, not this file. -->
 
-## Getting started
+# BCECF pH Sensor in E. coli Lysate
 
-[Developer Notes](https://devnotes.bnext.bio/) (DevNotes) are a concise form of scientific communication designed to rapidly share insights and results of interest to the Nucleus and broader synthetic cell communities. Since they are built on top of Jupyter Notebooks, DevNotes can easily integrate code and a variety of file types, bundling an entire research workflow into a discrete package.
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/dgrt7494](https://doi.org/10.63765/dgrt7494).
 
-If you are new to DevNotes, begin by reading the documentation for getting started with [Nucleus Hub](https://nucleus.bnext.bio/nucleus-hub-guide) and writing your first [DevNote](https://nucleus.bnext.bio/developer-note-guide). DevNotes are the primary vehicle through which Covered Source for Nucleus will be distributed, pursuant to the Notice below. Results and insights that are highly useful and/or relevant to the Nucleus community will be integrated into the [Nucleus Distribution](https://nucleus.bnext.bio/) by the Core Development Team at b.next.
-
-## Website
-
-Visit the Nucleus Ecosystem at https://bnext.bio/nucleus.
-
+Developed by: David Garenne.
 
 ## How to cite
 
-Please cite Developer Notes as *Author(s), Title, Year, URL/DOI*.
+David Garenne, *BCECF pH Sensor in E. coli Lysate*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/dgrt7494.
 
+## License
 
-## Notice
+The content of this DevNote is released under [CERN-OHL-P-2.0](https://spdx.org/licenses/CERN-OHL-P-2.0.html). Code is released under [MIT](https://opensource.org/license/mit). The license is recorded in `license` in `curvenote.yml`. See the [Nucleus license page](https://docs.nucleus.engineering/about/license/) for what each license covers.
 
-The contents of this DevNote are Covered Source and licensed under the CERN-OHL-P-2.0 (see LICENSE.md). The non-executable text (e.g. main.md) of this Developer Note is available under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/deed.en) and may be reused with appropriate attribution. This DevNote may make use of the [Nucleus CDK](https://pypi.org/project/nucleus-cdk/) which is available under the [MIT license](https://opensource.org/license/mit). 
+## About DevNotes
 
-## Thanks
-
-All contributors to the project are listed at https://nucleus.bnext.bio/thanks.
-
-## Contact
-
-If you have problems, questions, ideas, or suggestions, please contact us at build@bnext.bio.
+[Developer Notes](https://devnotes.nucleus.engineering/) represent work done by the Nucleus community. For how to write one, and for contributors and contact details, see the [Nucleus documentation](https://docs.nucleus.engineering/). Questions: build@bnext.bio.
