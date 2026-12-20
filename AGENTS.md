@@ -5,7 +5,6 @@ Guidance for AI agents and new contributors working in this repository. For what
 ## Decisions that belong to a person
 
 - **CC-BY is the default. CERN-OHL-P is a human decision.** DevNotes in this repository are released under CC-BY by default. Whether a DevNote's content is also released under CERN-OHL-P, which covers patents, is decided by a person. Never infer it from metadata such as the `license` field in `curvenote.yml`, and never automate it. Ask, and wait.
-- **Check files as well as DevNotes.** A DevNote under CC-BY can still carry files that must not be republished, such as third-party papers or internal notes. List what a bundle carries before committing it, and ask about anything unexpected.
 - **Do not edit collaborator prose.** In `main.md` and in notebook markdown cells, the only permitted change is a hyperlink's URL. If prose is stale, say so in the pull request.
 - **Do not delete a notebook.** Flag orphans and ask.
 - **Do not invent author details.** A missing `email` in `curvenote.yml` needs a real contact from the author.
@@ -23,7 +22,7 @@ Guidance for AI agents and new contributors working in this repository. For what
 
 - **It is large.** Clone with `--depth 1` and allow time. GitHub rejects files over 100 MB at push time. Large-file handling is tracked in issue #11.
 - **Match a DevNote on its key, not its slug.** The key is `project.id` in the DevNote's `curvenote.yml`. Parse the YAML properly, because other `id:` keys appear under `exports:` and `authors:`.
-- **Shared plugins live in `plugins/`.** The `plugins/seqviz/node_modules` directory is committed on purpose, because CI never runs `npm install` for a DevNote's own `package.json`.
+- **Shared plugins live in `plugins/`.** The canonical versions are going to live in `devnote-template`. The copies here are what builds use today. The `plugins/seqviz/node_modules` directory is committed on purpose, because CI never runs `npm install` for a DevNote's own `package.json`.
 - **Do not put files in a directory named `archive/`.** `.gitignore` ignores it.
 - **Pin the CDK in every notebook.** Curvenote live compute runs a specific Python version, so each notebook needs a pinned `nucleus-cdk` install cell with a version assert. See `prepare.md` section 5 for the current pin and the exceptions.
 - **A missing path may be one a notebook creates.** Check the notebooks before pruning a file, or the config key that names it.
