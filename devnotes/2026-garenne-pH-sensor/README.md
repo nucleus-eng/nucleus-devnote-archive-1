@@ -1,14 +1,14 @@
 <!-- Generated from curvenote.yml by scripts/generate-devnote-readme.py. Edit curvenote.yml, not this file. -->
 
-# BCECF pH Sensor
+# BCECF pH Sensor in E. coli Lysate
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/dgrt7494](https://doi.org/10.63765/dgrt7494).
 
 Developed by: David Garenne.
 
 ## How to cite
 
-David Garenne, *BCECF pH Sensor*, *Nucleus Developer Note*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-garenne-pH-sensor.
+David Garenne, *BCECF pH Sensor in E. coli Lysate*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/dgrt7494.
 
 ## License
 
