@@ -33,7 +33,7 @@ project:
   github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-garenne-pH-sensor
   license:
     content:
-      id: CC-BY-4.0
+      id: CERN-OHL-P-2.0
       url: https://docs.nucleus.engineering/about/license/
     code:
       id: MIT
