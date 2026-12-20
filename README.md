@@ -10,7 +10,6 @@ Browse the published collection at [devnotes.nucleus.engineering](https://devnot
 |---|---|
 | [`devnotes/`](devnotes) | One folder per DevNote: the narrative, the notebook, `curvenote.yml`, and its data and figures |
 | [`plugins/`](plugins) | The sequence map, plate map, and image viewer plugins that DevNotes use |
-| [`STYLE-GUIDE.md`](STYLE-GUIDE.md) and [`style-guide/`](style-guide) | The DevNote style guide |
 | [`styles/`](styles) | The glossary rules that check terminology in pull requests |
 | [`MIGRATION-PLAYBOOK.md`](MIGRATION-PLAYBOOK.md) and [`devnote-migration-status.md`](devnote-migration-status.md) | For maintainers moving published DevNotes into this repository |
 
@@ -20,7 +19,7 @@ A pull request that changes `devnotes/` builds a preview draft on the DevNote ve
 
 ## Writing a DevNote
 
-Read the [style guide](STYLE-GUIDE.md) first. The template files are in [devnote-template](https://github.com/nucleus-eng/devnote-template). For how to contribute to Nucleus more generally, see the [contribute page](https://docs.nucleus.engineering/start/contribute).
+The template files are in [devnote-template](https://github.com/nucleus-eng/devnote-template). For how to contribute to Nucleus more generally, see the [contribute page](https://docs.nucleus.engineering/start/contribute).
 
 ## Licensing
 
