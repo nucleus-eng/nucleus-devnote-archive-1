@@ -16,7 +16,7 @@ import sys
 import yaml
 
 LICENSE_PAGE = "https://docs.nucleus.engineering/about/license/"
-ABOUT_PAGE = "https://docs.nucleus.engineering/guides/developer-notes/developer-notes/"
+ABOUT_PAGE = "https://docs.nucleus.engineering/"
 LICENSE_LINKS = {
     "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/",
     "CERN-OHL-P-2.0": "https://spdx.org/licenses/CERN-OHL-P-2.0.html",
