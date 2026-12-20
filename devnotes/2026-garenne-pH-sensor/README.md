@@ -2,10 +2,6 @@
 
 # BCECF pH Sensor
 
-*Ratiometric pH sensing in myTXTL cell-free reactions with BCECF*
-
-Adapting the ratiometric pH indicator BCECF to continuous, 24-hour kinetic pH tracking in myTXTL cell-free reactions
-
 This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
 
 ## How to cite

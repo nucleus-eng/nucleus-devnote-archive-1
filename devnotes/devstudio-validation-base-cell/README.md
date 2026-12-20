@@ -2,8 +2,6 @@
 
 # Base Cell Validation
 
-*DevStudio 2026 Capstone*
-
 This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/jwtu6998](https://doi.org/10.63765/jwtu6998).
 
 ## How to cite

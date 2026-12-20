@@ -2,10 +2,6 @@
 
 # AI-driven Cell-Free Energy Development and Optimization—Final Report
 
-*ARIA AI Scientist Program: Executive Summary*
-
-AI-Driven Energy Development and Optimization of a Cell-Free System
-
 This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
 
 ## How to cite

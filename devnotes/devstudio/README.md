@@ -2,10 +2,6 @@
 
 # Developer Studio
 
-*A Developer Cells (DevCells) collaborative sprint for integrated synthetic cell engineering*
-
-A three-week event bringing together 12 labs to reproduce, integrate, and document synthetic cell engineering demonstrations at Nucleus Labs.
-
 This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
 
 ## How to cite

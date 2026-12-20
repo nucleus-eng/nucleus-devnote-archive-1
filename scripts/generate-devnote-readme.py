@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate a DevNote's README.md from its curvenote.yml (the source of truth).
 
-The README carries a how-to-cite line and a license declaration read from the
+The README carries the title, where the DevNote can be viewed (and its DOI), a how-to-cite line and a license declaration read from the
 DevNote's metadata, plus a pointer to the Nucleus docs for everything else.
 Nothing here decides a license: it only reports what `license` in curvenote.yml
 says. Changing a DevNote's license is a human decision (see AGENTS.md).
@@ -83,12 +83,8 @@ def render(folder):
     if p.get("doi"):
         view += f" DOI: [{p['doi']}](https://doi.org/{p['doi']})."
 
-    out = [HEADER, "", f"# {title}", ""]
-    if p.get("subtitle"):
-        out += [f"*{p['subtitle']}*", ""]
-    if p.get("description"):
-        out += [" ".join(str(p["description"]).split()), ""]
-    out += [view, "", "## How to cite", "", cite + ".", "",
+    out = [HEADER, "", f"# {title}", "", view, ""]
+    out += ["## How to cite", "", cite + ".", "",
             "## License", "", " ".join(lic_lines), "",
             "## About DevNotes", "",
             f"[Developer Notes](https://devnotes.nucleus.engineering/) represent work done by the "

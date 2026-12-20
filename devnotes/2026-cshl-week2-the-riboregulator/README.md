@@ -2,10 +2,6 @@
 
 # Testing Integration of a TetR Biosensor with a Toehold Exchange Riboregulator in Developer Cells with Nucleus Cytosol
 
-*CSHL Synthetic Biology 2026*
-
-A TetR-based aTc biosensor coupled to a toehold exchange riboregulator is tested in Nucleus Cytosol, first in bulk PURExpress reactions and then encapsulated in Developer Cells.
-
 This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/ynnt5567](https://doi.org/10.63765/ynnt5567).
 
 ## How to cite

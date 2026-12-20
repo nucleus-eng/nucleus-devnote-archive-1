@@ -2,10 +2,6 @@
 
 # Wrangled, Grounded, Constrained, & Mechanistic
 
-*What it took to successfully deploy an AI scientist in compositional biology*
-
-Deploying the IGOR Bayesian-optimization-backed AI co-scientist to optimize a pyruvate-acetate ATP-regeneration pathway in Cytosol cell-free protein synthesis
-
 This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/ggra7752](https://doi.org/10.63765/ggra7752).
 
 ## How to cite
