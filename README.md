@@ -24,6 +24,6 @@ Read the [style guide](STYLE-GUIDE.md) first. The template files are in [devnote
 
 ## Licensing
 
-DevNotes are released open access under CC-BY-4.0 by default. CC-BY is open but says nothing about patents, which matters for synthetic cell work, so a DevNote can also release its content under CERN-OHL-P-2.0, which does. A single DevNote can carry more than one license, and its own folder shows which apply. This repository's [`LICENSE.md`](LICENSE.md) is CERN-OHL-P-2.0. The Nucleus [license page](https://docs.nucleus.engineering/about/license) is the source of truth, and also covers software and biological materials.
+The licensing scheme for DevNotes is described in the [Nucleus docs](https://docs.nucleus.engineering/about/license).
 
 Nucleus is an open platform for synthetic cell engineering, stewarded by [b.next](https://bnext.bio).
