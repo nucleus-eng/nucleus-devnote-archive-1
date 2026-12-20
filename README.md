@@ -1,0 +1,28 @@
+# Nucleus DevNotes Archive
+
+The archive of posted Nucleus DevNotes. A DevNote is a short, reproducible technical report on one experimental investigation into a component or subsystem of the Nucleus platform. Each one is a self-contained folder with its narrative, analysis notebooks, data, and figures.
+
+Browse the published collection at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+
+## What is in this repository
+
+| Path | What it is |
+|---|---|
+| [`devnotes/`](devnotes) | One folder per DevNote: the narrative, the notebook, `curvenote.yml`, and its data and figures |
+| [`plugins/`](plugins) | The sequence map, plate map, and image viewer plugins that DevNotes use |
+| [`styles/`](styles) | The glossary rules that check terminology in pull requests |
+| [`MIGRATION-PLAYBOOK.md`](MIGRATION-PLAYBOOK.md) and [`devnote-migration-status.md`](devnote-migration-status.md) | For maintainers moving published DevNotes into this repository |
+
+## How a DevNote is published
+
+A pull request that changes `devnotes/` builds a preview draft on the DevNote venue on Curvenote and runs the glossary check, which only warns. Merging to `main` submits the DevNote to the venue.
+
+## Writing a DevNote
+
+The template files are in [devnote-template](https://github.com/nucleus-eng/devnote-template). For how to contribute to Nucleus more generally, see the [contribute page](https://docs.nucleus.engineering/start/contribute).
+
+## Licensing
+
+The licensing scheme for DevNotes is described in the [Nucleus docs](https://docs.nucleus.engineering/about/license).
+
+Nucleus is an open platform for synthetic cell engineering, stewarded by [b.next](https://bnext.bio).
