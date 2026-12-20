@@ -1,0 +1,17 @@
+<!-- Generated from curvenote.yml by scripts/generate-devnote-readme.py. Edit curvenote.yml, not this file. -->
+
+# Base Cell Validation
+
+*DevStudio 2026 Capstone*
+
+## How to cite
+
+Base Cell Validation Participants, *Base Cell Validation*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/devstudio-validation-base-cell.
+
+## License
+
+The content of this DevNote is released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). Code is released under [MIT](https://opensource.org/license/mit). The license is recorded in `license` in `curvenote.yml`. See the [Nucleus license page](https://docs.nucleus.engineering/about/license/) for what each license covers.
+
+## About DevNotes
+
+[Developer Notes](https://devnotes.nucleus.engineering/) share process-focused results from the Nucleus community. For how to write one, and for contributors and contact details, see the [Nucleus documentation](https://docs.nucleus.engineering/guides/developer-notes/developer-notes/). Questions: build@bnext.bio.

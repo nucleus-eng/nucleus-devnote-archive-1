@@ -1,29 +1,19 @@
-# README
+<!-- Generated from curvenote.yml by scripts/generate-devnote-readme.py. Edit curvenote.yml, not this file. -->
 
-## Getting started
+# AI-driven Cell-Free Energy Development and Optimization—Final Report
 
-[Developer Notes](https://devnotes.nucleus.engineering/) (DevNotes) are a concise form of scientific communication designed to rapidly share insights and results of interest to the Nucleus and broader synthetic cell communities. Since they are built on top of Jupyter Notebooks, DevNotes can easily integrate code and a variety of file types, bundling an entire research workflow into a discrete package.
+*ARIA AI Scientist Program: Executive Summary*
 
-If you are new to DevNotes, begin by reading the documentation for getting started with [Nucleus Hub](https://docs.nucleus.engineering/guides/nucleus-hub/nucleus-hub/) and writing your first [DevNote](https://docs.nucleus.engineering/guides/developer-notes/developer-notes/). DevNotes are the primary vehicle through which Covered Source for Nucleus will be distributed, pursuant to the Notice below. Results and insights that are highly useful and/or relevant to the Nucleus community will be integrated into the [Nucleus Distribution](https://docs.nucleus.engineering/) by the Core Development Team at b.next.
-
-## Website
-
-Visit the Nucleus Ecosystem at https://nucleus.engineering/.
-
+AI-Driven Energy Development and Optimization of a Cell-Free System
 
 ## How to cite
 
-Please cite Developer Notes as *Author(s), Title, Year, URL/DOI*.
+Find What Matters and b.next, *AI-driven Cell-Free Energy Development and Optimization—Final Report*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/fwm-aria-exec-summary.
 
+## License
 
-## Notice
+The content of this DevNote is released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). Code is released under [MIT](https://opensource.org/license/mit). The license is recorded in `license` in `curvenote.yml`. See the [Nucleus license page](https://docs.nucleus.engineering/about/license/) for what each license covers.
 
-The contents of this DevNote are Covered Source and licensed under the CERN-OHL-P-2.0 (see LICENSE.md). The non-executable text (e.g. main.md) of this Developer Note is available under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/deed.en) and may be reused with appropriate attribution. This DevNote may make use of the [Nucleus CDK](https://pypi.org/project/nucleus-cdk/) which is available under the [MIT license](https://opensource.org/license/mit). 
+## About DevNotes
 
-## Thanks
-
-All contributors to the project are listed at https://docs.nucleus.engineering/about/contributors/.
-
-## Contact
-
-If you have problems, questions, ideas, or suggestions, please contact us at build@bnext.bio.
+[Developer Notes](https://devnotes.nucleus.engineering/) share process-focused results from the Nucleus community. For how to write one, and for contributors and contact details, see the [Nucleus documentation](https://docs.nucleus.engineering/guides/developer-notes/developer-notes/). Questions: build@bnext.bio.
