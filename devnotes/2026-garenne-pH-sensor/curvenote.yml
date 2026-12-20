@@ -3,7 +3,7 @@ project:
   # doi: TODO - no DOI assigned yet
   id: nucleus-devnote-core-2026-garenne-ph-sensor
   # Ensure your title is the same as in your `main.md`
-  title: "BCECF pH Sensor"
+  title: "BCECF pH Sensor in E. coli Lysate"
   subtitle: "Ratiometric pH sensing in myTXTL cell-free reactions with BCECF"
   description: "Adapting the ratiometric pH indicator BCECF to continuous, 24-hour kinetic pH tracking in myTXTL cell-free reactions"
   # Authors should have affiliations, emails and ORCIDs if available
