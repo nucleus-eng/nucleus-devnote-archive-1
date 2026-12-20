@@ -92,11 +92,10 @@ build and QA, and let the merge do the real submission.
 Clean up afterwards: `curvenote submit` drops an untracked PDF export into each
 DevNote directory per its `exports:` config. Remove them before committing.
 
-## 9. Update the tracker
+## 9. Record progress
 
-`devnote-migration-status.md` at the repo root is the record. Per DevNote,
-update its status and keep the summary counts honest by regenerating them, not
-by editing them by hand.
+Note each migrated DevNote in issue #21. Do not keep a list of counts in the
+repo, because it goes stale; enumerate from the venue instead.
 
 "Content reviewed" means a human read `main.md` from start to end. It cannot be
 automated, and neither can the licensing gate.

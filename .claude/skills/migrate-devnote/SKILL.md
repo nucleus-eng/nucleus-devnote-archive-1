@@ -8,8 +8,7 @@ description: Migrate a published DevNote from the Curvenote venue into this repo
 Move a published DevNote into this repo, make it build, and re-submit it.
 
 Every command in the reference files has been run against the live site.
-Sources: PRs #9, #13, #16, #20, and the session history in
-`devnote-migration-status.md`.
+Sources: PRs #9, #13, #16 and #20.
 
 ## Licensing gate — read first
 
@@ -61,7 +60,7 @@ Read the one you need, when you need it. Do not read all four up front.
 |---|---|
 | `references/recover.md` | Enumerate what is published; recover source from a MECA archive |
 | `references/prepare.md` | De-bloat the bundle; repair `curvenote.yml`; pin `nucleus-cdk` |
-| `references/verify-submit.md` | Execute notebooks; validate; submit; update the tracker |
+| `references/verify-submit.md` | Execute notebooks; validate; submit; record progress |
 | `references/snags.md` | Symptom → cause → fix table; what to automate and what not to |
 
 If something breaks and you do not know why, go to `references/snags.md` first.
@@ -69,7 +68,6 @@ Most failures here have been seen before.
 
 ## State lives elsewhere
 
-`devnote-migration-status.md` at the repo root records which DevNotes exist,
-which are live, and which still need migrating. This skill records **method**;
-that file records **state**. Update it whenever you migrate a DevNote, and
-regenerate its counts rather than editing them by hand.
+This skill records **method**, not state. Enumerate what is published from the
+venue every time (`references/recover.md` section 1), never from a saved list,
+and track progress in issue #21.
