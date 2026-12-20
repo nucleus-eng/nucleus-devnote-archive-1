@@ -14,4 +14,4 @@ The content of this DevNote is released under [CC-BY-4.0](https://creativecommon
 
 ## About DevNotes
 
-[Developer Notes](https://devnotes.nucleus.engineering/) share process-focused results from the Nucleus community. For how to write one, and for contributors and contact details, see the [Nucleus documentation](https://docs.nucleus.engineering/guides/developer-notes/developer-notes/). Questions: build@bnext.bio.
+[Developer Notes](https://devnotes.nucleus.engineering/) represent work done by the Nucleus community. For how to write one, and for contributors and contact details, see the [Nucleus documentation](https://docs.nucleus.engineering/guides/developer-notes/developer-notes/). Questions: build@bnext.bio.

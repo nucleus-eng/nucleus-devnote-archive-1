@@ -91,7 +91,7 @@ def render(folder):
     out += [view, "", "## How to cite", "", cite + ".", "",
             "## License", "", " ".join(lic_lines), "",
             "## About DevNotes", "",
-            f"[Developer Notes](https://devnotes.nucleus.engineering/) share process-focused results from the "
+            f"[Developer Notes](https://devnotes.nucleus.engineering/) represent work done by the "
             f"Nucleus community. For how to write one, and for contributors and contact details, see the "
             f"[Nucleus documentation]({ABOUT_PAGE}). Questions: build@bnext.bio.", ""]
     return "\n".join(out)
