@@ -8,7 +8,7 @@ This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nu
 
 ## How to cite
 
-Base Cell Validation Participants, *Base Cell Validation*, 2026, https://doi.org/10.63765/jwtu6998.
+Base Cell Validation Participants, *Base Cell Validation*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/jwtu6998.
 
 ## License
 

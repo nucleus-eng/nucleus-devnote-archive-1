@@ -66,7 +66,7 @@ def render(folder):
         where = f"https://doi.org/{p['doi']}"
     else:
         where = p.get("github", "")
-    cite = ", ".join(x for x in [author_list(p), f"*{title}*", year, where] if x)
+    cite = ", ".join(x for x in [author_list(p), f"*{title}*", "*Nucleus Developer Note*", year, where] if x)
 
     lic = p.get("license")
     content = lic_id(lic.get("content")) if isinstance(lic, dict) else lic_id(lic)

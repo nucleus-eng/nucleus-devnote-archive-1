@@ -10,7 +10,7 @@ This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nu
 
 ## How to cite
 
-Samuel W. Schaffter, Samuel Chen and CSHL Week 2 Participants, *Testing Integration of a TetR Biosensor with a Toehold Exchange Riboregulator in Developer Cells with Nucleus Cytosol*, 2026, https://doi.org/10.63765/ynnt5567.
+Samuel W. Schaffter, Samuel Chen and CSHL Week 2 Participants, *Testing Integration of a TetR Biosensor with a Toehold Exchange Riboregulator in Developer Cells with Nucleus Cytosol*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/ynnt5567.
 
 ## License
 
