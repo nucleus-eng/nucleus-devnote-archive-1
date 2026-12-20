@@ -4,6 +4,8 @@
 
 This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
 
+Developed by: Find What Matters and b.next.
+
 ## How to cite
 
 Find What Matters and b.next, *AI-driven Cell-Free Energy Development and Optimization—Final Report*, *Nucleus Developer Note*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/fwm-aria-exec-summary.

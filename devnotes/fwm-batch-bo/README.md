@@ -4,6 +4,8 @@
 
 This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/edvm8322](https://doi.org/10.63765/edvm8322).
 
+Developed by: Joseph Lozier.
+
 ## How to cite
 
 Joseph Lozier, *Batch Bayesian Optimization*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/edvm8322.

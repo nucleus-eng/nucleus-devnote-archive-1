@@ -4,6 +4,8 @@
 
 This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/jwtu6998](https://doi.org/10.63765/jwtu6998).
 
+Developed by: Base Cell Validation Participants.
+
 ## How to cite
 
 Base Cell Validation Participants, *Base Cell Validation*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/jwtu6998.

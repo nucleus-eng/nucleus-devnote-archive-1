@@ -4,6 +4,8 @@
 
 This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/ggra7752](https://doi.org/10.63765/ggra7752).
 
+Developed by: Maxwell Shapiro, Margarita Khariton, Joseph Lozier, Ash Eldritch, Anton Jackson-Smith and Scott C. Riggs.
+
 ## How to cite
 
 Maxwell Shapiro, Margarita Khariton, Joseph Lozier, Ash Eldritch, Anton Jackson-Smith and Scott C. Riggs, *Wrangled, Grounded, Constrained, & Mechanistic*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/ggra7752.

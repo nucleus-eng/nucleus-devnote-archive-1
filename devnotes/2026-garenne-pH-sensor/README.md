@@ -4,6 +4,8 @@
 
 This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
 
+Developed by: David Garenne.
+
 ## How to cite
 
 David Garenne, *BCECF pH Sensor*, *Nucleus Developer Note*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-garenne-pH-sensor.

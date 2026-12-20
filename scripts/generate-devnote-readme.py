@@ -84,6 +84,8 @@ def render(folder):
         view += f" DOI: [{p['doi']}](https://doi.org/{p['doi']})."
 
     out = [HEADER, "", f"# {title}", "", view, ""]
+    if author_list(p):
+        out += [f"Developed by: {author_list(p)}.", ""]
     out += ["## How to cite", "", cite + ".", "",
             "## License", "", " ".join(lic_lines), "",
             "## About DevNotes", "",

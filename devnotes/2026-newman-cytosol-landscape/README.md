@@ -4,6 +4,8 @@
 
 This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/vemd9392](https://doi.org/10.63765/vemd9392).
 
+Developed by: Sharon Newman.
+
 ## How to cite
 
 Sharon Newman, *What is a Cytosol Landscape?*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/vemd9392.

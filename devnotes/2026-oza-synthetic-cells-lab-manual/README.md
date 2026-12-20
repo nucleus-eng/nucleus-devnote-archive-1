@@ -4,6 +4,8 @@
 
 This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/hujx8273](https://doi.org/10.63765/hujx8273).
 
+Developed by: Maia Grace Lambson, Clara Lillie, Grace Nicole Montgomery, Sunayana Nguyen and Javin P Oza.
+
 ## How to cite
 
 Maia Grace Lambson, Clara Lillie, Grace Nicole Montgomery, Sunayana Nguyen and Javin P Oza, *Synthetic Cells Course Lab Manual: Cell-free Gene Expression and Liposome Encapsulation*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/hujx8273.

@@ -4,6 +4,8 @@
 
 This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
 
+Developed by: Developer Studio Workshop Participants.
+
 ## How to cite
 
 Developer Studio Workshop Participants, *Developer Studio*, *Nucleus Developer Note*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/devstudio.
