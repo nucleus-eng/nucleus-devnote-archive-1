@@ -59,10 +59,9 @@ project:
   venue: Nucleus
   subject: Developer Note
   plugins:
-    - lorem.mjs
     - ../../plugins/seqviz/seqviz.mjs
-    - ../../plugins/typst-grid/typst-grid.mjs
-    - ../../plugins/typst-fallbacks/typst-fallbacks.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/8ff0bdc4f3110b3c78bcce2103b3ca7c92a8d3bb/plugins/typst-grid/typst-grid.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/8ff0bdc4f3110b3c78bcce2103b3ca7c92a8d3bb/plugins/typst-fallbacks/typst-fallbacks.mjs
   jupyter: true
   exports:
     - format: meca
