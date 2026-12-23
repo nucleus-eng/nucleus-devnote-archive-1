@@ -36,13 +36,12 @@ project:
   #   - lorem.mjs
   jupyter: true
   plugins:
-    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/8ff0bdc4f3110b3c78bcce2103b3ca7c92a8d3bb/plugins/typst-grid/typst-grid.mjs
-    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/8ff0bdc4f3110b3c78bcce2103b3ca7c92a8d3bb/plugins/typst-fallbacks/typst-fallbacks.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/6e799352d6f6b11bec00e19f5657670645ac67d5/plugins/nucleus/nucleus.mjs
   exports:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/nucleus-eng/devnote-typst-template.git
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/52325bdf7339aece01b262af8d16fe72a5ab9057.zip
       article: main.md
       output: devstudio.pdf
       id: article
