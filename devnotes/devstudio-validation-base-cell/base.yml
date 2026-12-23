@@ -19,11 +19,13 @@ project:
   plugins:
     - ../../plugins/seqviz/seqviz.mjs
     - ../../plugins/platemap/platemap.mjs
+    - ../../plugins/typst-grid/typst-grid.mjs
+    - ../../plugins/typst-fallbacks/typst-fallbacks.mjs
   jupyter: true
   exports:
     - format: meca
     - format: typst
-      template: https://github.com/curvenote-templates/bnext.git
+      template: https://github.com/nucleus-eng/devnote-typst-template.git
       article: main.md
       output: devnote.pdf
       id: article

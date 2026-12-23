@@ -16,7 +16,6 @@ keywords:
   - synthetic cell
   - sfGFP
   - fluorescence microscopy
-license: CC-BY-4.0
 thumbnail: figures/fig1-timecourse.png
 collections:
   - nucleus-contrib
