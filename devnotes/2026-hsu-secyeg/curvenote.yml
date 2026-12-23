@@ -38,22 +38,25 @@ project:
   subject: Developer Note
   plugins:
     - lorem.mjs
+    - ../../plugins/typst-grid/typst-grid.mjs
   jupyter: true
-  # No typst export. This DevNote lays its figures out with `{grid}` inside
-  # `{tab-set}` (main.md lines 421 and 440), and the Typst renderer cannot
-  # convert a `grid` node, so the PDF never builds. Restructuring the layout
-  # would mean rewriting the author's content, so the PDF is left out and the
-  # "Download Article PDF" entry with it. The published version has no PDF
-  # either. See devnote-migration-status.md.
   exports:
     - format: meca
       id: meca
+    - format: typst
+      template: https://github.com/nucleus-eng/devnote-typst-template.git
+      article: main.md
+      output: secyeg-module.pdf
+      number: yh-20260612-01
+      id: article
   requirements:
     - environment.yml
   resources:
     - src/**/*
     - general/**/*
   downloads:
+    - id: article
+      title: Download Article PDF
     - id: meca
       title: Computational Archive
       filename: secyeg-module.zip
