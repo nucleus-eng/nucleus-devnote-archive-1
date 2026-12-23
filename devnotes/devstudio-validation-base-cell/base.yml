@@ -30,6 +30,9 @@ project:
     - dna/**/*
     - experiments/**/*
     - "*.ipynb"
+  downloads:
+    - id: article
+      title: Download Article PDF
 site:
   template: article-theme
   nav: []
