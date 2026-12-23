@@ -48,7 +48,7 @@ project:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/nucleus-eng/devnote-typst-template/archive/52325bdf7339aece01b262af8d16fe72a5ab9057.zip
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/18051164af1eaf172ea2c652d71948c019abf958.zip
       article: main.md
       output: bcecf-ph-sensor.pdf
       id: article
