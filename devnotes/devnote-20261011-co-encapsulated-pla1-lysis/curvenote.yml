@@ -1,0 +1,75 @@
+version: 1
+project:
+  doi: 10.63765/rcpr4434
+  banner: banner-devcells.webp
+  # Title carried from the source Doc's own heading, 2026-10-12.
+  title: 'Co-Encapsulated Cell-Free PLA1 Expression in beta-Galactosidase GUVs'
+  description: >
+    Co-encapsulating a complete cell-free reaction with beta-galactosidase
+    inside GUVs shows that protein expression itself, not phospholipase
+    activity, drives loss of membrane containment; a follow-up experiment
+    confirms the effect is graded and controlled by expression level via
+    TetR/aTc, independent of which protein is made.
+  # Both authors and emails are given directly in the source Doc, 2026-10-12.
+  # Affiliation (Northwestern University) is inferred from the source Doc's
+  # own role lines ("Post Doctorate, Northwestern University" / "PhD
+  # Candidate, Northwestern University"). Name and email standardized
+  # across the corpus on 2026-10-22 (Anton Molina): the source Doc's own
+  # byline reads "Dr. Mary Kelly" with marydkelly1@gmail.com, which this
+  # DevNote carried until now — see Open items in main.md for the
+  # resolved discrepancy this used to document.
+  authors:
+    - name: Mary Kelly
+      email: marykelly2026@u.northwestern.edu
+      corresponding: true
+      affiliations:
+        - affiliations-curvenote-generated-uid-0
+      id: contributors-curvenote-generated-uid-0
+    - name: Madison Briggs
+      email: madisonbriggs2028@u.northwestern.edu
+      corresponding: true
+      affiliations:
+        - affiliations-curvenote-generated-uid-0
+      id: contributors-curvenote-generated-uid-1
+  affiliations:
+    - id: affiliations-curvenote-generated-uid-0
+      name: Northwestern University
+  # The source Doc gives no date anywhere in its text. 2026-10-12 is the
+  # Drive file's own creation date (checked 2026-10-12), not a date stated
+  # in the document.
+  date: '2026-10-12'
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/devnote-20261011-co-encapsulated-pla1-lysis
+  open_access: true
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/license
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
+  thumbnail: figures/fig8-endpoint-abs-15h.png
+  exports:
+    - format: meca
+      id: meca
+    - format: typst
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/8838b0d3feacc04420a926f0d53021b64acb27a1.zip
+      article: main.md
+      output: devnote-20261011-co-encapsulated-pla1-lysis.pdf
+      id: article
+  downloads:
+    - id: article
+      title: Download Article PDF
+    - id: meca
+      title: Computational Archive
+      filename: devnote-20261011-co-encapsulated-pla1-lysis.zip
+  toc:
+    - file: main.md
+  plugins:
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/6e799352d6f6b11bec00e19f5657670645ac67d5/plugins/nucleus/nucleus.mjs
+  resources:
+    - banner-devcells.webp
+    - figures/**
+    - dna/**
+  id: 4cd58297-034d-48de-b742-beaf3a3e4b73
+site:
+  template: article-theme

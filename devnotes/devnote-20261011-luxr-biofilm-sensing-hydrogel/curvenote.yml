@@ -1,0 +1,112 @@
+version: 1
+project:
+  doi: 10.63765/vwug5976
+  banner: banner-devcells.webp
+  # Title supplied by Anton, 2026-10-12, replacing "Fluorescent
+  # Biofilm-Sensing GUV Hydrogel" (itself taken from the "Draft devnote" Doc,
+  # 1TTuVHZ0Usc0HCjXA6OAVhx5ZKViIi1gN1NrQUtLWx1E, on 2026-10-11). No source Doc
+  # carries this new title; it did not come from the Doc this time.
+  # Changed on 2026-12-15 at Julia Purrinos de Oliveira's request, which she
+  # sent by Slack because Curvenote Studio would not let her edit the title.
+  title: 'Bacterial Sensing in Synthetic Cells Using LuxR Dependent Transcriptional Regulation'
+  # Description restates the Doc's own overview paragraph as of 2026-10-12.
+  # Not re-derived from the new title, which this description predates.
+  description: >
+    A synthetic-cell hydrogel that senses bacterial contamination through quorum-sensing-induced cell-free protein expression: POPC GUVs carrying LuxR-mNeonGreen lysate, embedded in agarose, fluorescing in response to 3-oxo-C6-HSL from purified standard or bacterial supernatant.
+  # Author list supplied by Anton, 2026-10-12, replacing the two-author list
+  # Anton supplied on 2026-10-05. No Authors table exists in any source.
+  # REVIEW: affiliations are read off each author's email domain, not stated
+  # by any author.
+  # REVIEW: no ORCID is recorded for Julia Purrinos de Oliveira, Niall
+  # McIntyre, or Manuel Bibrowski.
+  # Standardized across the corpus, 2026-10-22 (Anton Molina), after
+  # comparing this DevNote against its two siblings
+  # (devnote-20261011-luxr-ahl-bulk-color-change and
+  # devnote-20261011-esao-esar-quorum-sensing): Jonah McDonald's affiliation
+  # here read University College London (UCL), `jonah.mcdonald.24@ucl.ac.uk`;
+  # confirmed as King's College London (KCL), `Jonah.McDonald@kcl.ac.uk`,
+  # matching the EsaR DevNote. Charlie Newell's ORCID (0000-0001-9208-7542),
+  # on record only in the EsaR DevNote, is added here too, as a
+  # non-conflicting addition rather than a correction.
+  # Order changed 2026-11-24 per Julia's comment: Niall and Julia are
+  # co-first authors (Niall wrote most of the devnote and ran much of the
+  # experimental work), listed alphabetically between the two below.
+  # Remaining authors also reordered 2026-11-24 to be alphabetical by last
+  # name within that tier: Bibrowski, McDonald, Newell.
+  authors:
+    - name: Niall McIntyre
+      email: niall.mcintyre16@imperial.ac.uk
+      affiliations:
+        - imperial
+      equal_contributor: true
+      id: contributors-curvenote-generated-uid-1
+    - name: Julia Purrinos de Oliveira
+      email: j.purrinosdeoliveira@imperial.ac.uk
+      affiliations:
+        - imperial
+      equal_contributor: true
+      id: contributors-curvenote-generated-uid-0
+    - name: Manuel Bibrowski
+      email: manuel.bibrowski25@imperial.ac.uk
+      affiliations:
+        - imperial
+      id: contributors-curvenote-generated-uid-2
+    - name: Jonah McDonald
+      email: Jonah.McDonald@kcl.ac.uk
+      affiliations:
+        - kcl
+      id: contributors-curvenote-generated-uid-4
+    - name: Charlie Newell
+      email: charlie.newell.21@ucl.ac.uk
+      affiliations:
+        - ucl
+      id: contributors-curvenote-generated-uid-3
+      orcid: 0000-0001-9208-7542
+  affiliations:
+    - id: imperial
+      name: Imperial College London
+      country: United Kingdom
+    - id: ucl
+      name: University College London
+      country: United Kingdom
+    - id: kcl
+      name: King's College London
+      country: United Kingdom
+  # Date assigned by Anton on 2026-10-05. See the blocking date flag in
+  # main.md: the source log folder reads 2026-10-06 and the Draft Doc names
+  # no date of its own, so this field is not yet confirmed.
+  date: '2026-10-12'
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/devnote-20261011-luxr-biofilm-sensing-hydrogel
+  open_access: true
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/license
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
+  exports:
+    - format: meca
+      id: meca
+    - format: typst
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/8838b0d3feacc04420a926f0d53021b64acb27a1.zip
+      article: main.md
+      output: devnote-20261011-luxr-biofilm-sensing-hydrogel.pdf
+      id: article
+  downloads:
+    - id: article
+      title: Download Article PDF
+    - id: meca
+      title: Computational Archive
+      filename: devnote-20261011-luxr-biofilm-sensing-hydrogel.zip
+  plugins:
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/6e799352d6f6b11bec00e19f5657670645ac67d5/plugins/nucleus/nucleus.mjs
+  toc:
+    - file: main.md
+    - file: 2026-10-08-interactive-viewer.md
+  resources:
+    - banner-devcells.webp
+    - experiments/**
+  id: e3fbd024-9242-4ebd-95b2-7092117c8c7c
+site:
+  template: article-theme
