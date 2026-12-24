@@ -65,7 +65,7 @@ project:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/nucleus-eng/devnote-typst-template/archive/173ae61319b13242cbc07ef792fc274c1a68c03c.zip
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/eac2f74e4089581aad0ef4c8ae02e6ab07e97e05.zip
       article: main.md
       output: 2026-cshl-week2-the-riboregulator.pdf
       id: article
