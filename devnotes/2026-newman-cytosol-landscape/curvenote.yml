@@ -57,11 +57,13 @@ project:
   subject: Developer Note
   abbreviations:
     CDK: cell development kit
+  plugins:
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/6e799352d6f6b11bec00e19f5657670645ac67d5/plugins/nucleus/nucleus.mjs
   exports:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/curvenote-templates/bnext.git
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/665dda03b8517769fbb2686892bde5cb1f7eb2f6.zip
       articles:
         - file: main.md
       output: devnote.pdf

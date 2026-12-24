@@ -24,25 +24,31 @@ project:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   date: 2026-06-08
   thumbnail: ./figures/fig1-timecourse.png
   toc:
     - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-falcon-liposome-encapsulation
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
   plugins:
-    - lorem.mjs
   # No notebooks, so no live compute. This matches the archive.
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/6e799352d6f6b11bec00e19f5657670645ac67d5/plugins/nucleus/nucleus.mjs
   jupyter: false
   exports:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/curvenote-templates/bnext.git
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/665dda03b8517769fbb2686892bde5cb1f7eb2f6.zip
       article: main.md
       output: liposome-encapsulation.pdf
       id: article

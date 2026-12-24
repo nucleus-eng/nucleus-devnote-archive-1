@@ -24,7 +24,6 @@ authors:
     affiliations:
       - name: California Polytechnic State University, San Luis Obispo, CA, USA
 date: # REVIEW: not found in source
-license: CC-BY-4.0
 thumbnail: # REVIEW: rename figures/media/image5.png to descriptive name and set here
 collections:
   - REVIEW: inferred — nucleus-contrib, devcells-node
