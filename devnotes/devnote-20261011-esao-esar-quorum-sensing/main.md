@@ -39,10 +39,6 @@ To quantify sensor output we chose mNeonGreen, a bright fluorescent protein comm
 
 Four linear DNA templates were used throughout this work: the EsaR(D91G) template DNA used to pre-express EsaR, two EsaO-mNG sensor DNA constructs carrying either single or dual EsaO operator boxes, and an unrepressed mNG control. Linear templates were amplified from g-blocks using PCR and cleaned-up prior to their addition into cytosol reactions.
 
-:::{note} Editorial note: mNeonGreen is patented
-The reporter used here, mNeonGreen, is covered by US patent 10,221,221, held by Allele Biotechnology. Using it requires a licence from the patent holder, and that use is not covered by the CERN-OHL-P terms of this DevNote.
-:::
-
 :::{table}  DNA constructs used throughout this work. Sequences with annotations are listed in the below viewers. All constructs contain mNeonGreen, a bright fluorescent protein commonly used to report on cell-free protein expression {cite}`copeland2022`.
 :label: tbl-constructs
 :align: center
@@ -53,6 +49,10 @@ The reporter used here, mNeonGreen, is covered by US patent 10,221,221, held by 
 | T7-\[EsaO\]2-mNG-t7term | [`dna/t7pro-esao2-ls1-mneongreen.gbk`](./dna/t7pro-esao2-ls1-mneongreen.gbk) | EsaR-dependent expression of mNG in cytosol |
 | T7-EsaR(D91G)-T7term | [`dna/t7pro-ls1-esard91g.gbk`](./dna/t7pro-ls1-esard91g.gbk) | Expression of EsaR in cytosol |
 | T7-mNG-t7term | [`dna/t7pro-ls1-mneongreen.gbk`](./dna/t7pro-ls1-mneongreen.gbk) | Unrepressed mNG control, independent of AHSL (5 µM) |
+:::
+
+:::{note} Editorial note: mNeonGreen may be patented
+The reporter used in the templates above, mNeonGreen, may be covered by a United States patent. Using it requires a licence from the patent holder, and that use is not covered by the CERN-OHL-P terms of this DevNote.
 :::
 
 :::::{tab-set}

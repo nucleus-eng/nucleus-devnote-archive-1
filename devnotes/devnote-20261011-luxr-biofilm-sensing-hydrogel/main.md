@@ -9,10 +9,6 @@ We present lysate-based synthetic cells which can sense bacterial contamination 
 
 # Constructs
 
-:::{note} Editorial note: mNeonGreen is patented
-The reporter used here, mNeonGreen, is covered by US patent 10,221,221, held by Allele Biotechnology. Using it requires a licence from the patent holder, and that use is not covered by the CERN-OHL-P terms of this DevNote.
-:::
-
 :::{table}
 :label: tbl-constructs
 :align: center
@@ -21,6 +17,10 @@ The reporter used here, mNeonGreen, is covered by US patent 10,221,221, held by 
 | --- | --- | --- |
 | [pUC-IDT-LuxR-mNG](./dna/pUC-IDT-LuxR-mNG.gbk) | [Sequence map below](#seqviz-constructs) | BBa_J23101 (constitutive) drives LuxR; LuxR drives pLux; pLux drives mNeonGreen. The sensor construct for every Result. pUC-IDT-AMP GoldenGate backbone, 4671 bp. |
 | [pUC-IDT-constitutive_mNG](./dna/pUC-IDT-constitutive_mNG.gbk) | [Sequence map below](#seqviz-constructs) | BBa_J23101 drives mNeonGreen directly, no LuxR and no pLux. Constitutive expression control. pUC-IDT-AMP GoldenGate backbone, 3689 bp. |
+:::
+
+:::{note} Editorial note: mNeonGreen may be patented
+The reporter used in the templates above, mNeonGreen, may be covered by a United States patent. Using it requires a licence from the patent holder, and that use is not covered by the CERN-OHL-P terms of this DevNote.
 :::
 
 (seqviz-constructs)=
