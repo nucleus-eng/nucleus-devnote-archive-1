@@ -31,6 +31,10 @@ Schematic representation of unilamellar vesicles contained in a hydrogel matrix.
 
 # Methods
 
+:::{note} Editorial note: mNeonGreen is patented
+The reporter used here, mNeonGreen, is covered by US patent 10,221,221, held by Allele Biotechnology. Using it requires a licence from the patent holder, and that use is not covered by the CERN-OHL-P terms of this DevNote.
+:::
+
 ## Vesicle preparation
 
 ::::{dropdown} LUVs

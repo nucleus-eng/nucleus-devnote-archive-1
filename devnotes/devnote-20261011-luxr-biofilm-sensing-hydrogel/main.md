@@ -9,6 +9,10 @@ We present lysate-based synthetic cells which can sense bacterial contamination 
 
 # Constructs
 
+:::{note} Editorial note: mNeonGreen is patented
+The reporter used here, mNeonGreen, is covered by US patent 10,221,221, held by Allele Biotechnology. Using it requires a licence from the patent holder, and that use is not covered by the CERN-OHL-P terms of this DevNote.
+:::
+
 :::{table}
 :label: tbl-constructs
 :align: center
