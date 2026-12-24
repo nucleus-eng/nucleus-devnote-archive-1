@@ -4,6 +4,10 @@ project:
     content:
       id: CERN-OHL-P-2.0
       url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
+  open_access: true
   venue: Nucleus
   subject: Developer Note
   github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/devstudio-validation-base-cell
