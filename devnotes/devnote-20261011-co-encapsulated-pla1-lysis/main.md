@@ -45,7 +45,7 @@ The detergent-removal and sham arms are direct responses to the preceding experi
 | TetR-His, detergent-removed | 1 µM | 100 nM | Same, after Tween-removal column |
 | CF TetR, ON and 1 h | — | 3 µL per reaction | Repressor without commercial buffer |
 | CF deGFP, ON and 1 h | — | 3 µL per reaction | Sham for the above |
-| β-galactosidase (LacZ) | see open items | 0.5 µL per reaction | Lysis reporter, co-encapsulated |
+| β-galactosidase (LacZ) | N/A | 0.5 µL per reaction | Lysis reporter, co-encapsulated |
 :::
 
 Three plasmid stocks are used so that a fixed small volume delivers the intended final concentration in each block of conditions. Plasmid maps for both constructs are in {ref}`Plasmid maps <plasmid-maps>`.
