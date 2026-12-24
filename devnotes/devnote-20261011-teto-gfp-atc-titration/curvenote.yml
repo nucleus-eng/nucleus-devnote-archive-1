@@ -51,7 +51,7 @@ project:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/nucleus-eng/devnote-typst-template/archive/eac2f74e4089581aad0ef4c8ae02e6ab07e97e05.zip
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/8838b0d3feacc04420a926f0d53021b64acb27a1.zip
       article: main.md
       output: devnote-20261011-teto-gfp-atc-titration.pdf
       id: article
