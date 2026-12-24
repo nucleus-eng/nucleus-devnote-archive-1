@@ -45,7 +45,13 @@ project:
     - file: experiments/20251211-ClpXP/Cytation 3/20251211-analysis-cytation3.ipynb
     
   github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

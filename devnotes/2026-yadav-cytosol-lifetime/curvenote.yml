@@ -26,7 +26,13 @@ project:
   toc:
     - file: main.md
   github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

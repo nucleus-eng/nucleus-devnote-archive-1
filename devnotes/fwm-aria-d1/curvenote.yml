@@ -18,7 +18,13 @@ project:
   thumbnail: thumbnail-2.png
   venue: Nucleus
   subject: Developer Note
-  license: CC-BY-4.0
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   github: https://github.com/bnext-bio/nucleus-developer-notes
   references:

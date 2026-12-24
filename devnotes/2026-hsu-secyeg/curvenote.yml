@@ -33,6 +33,9 @@ project:
     content:
       id: CERN-OHL-P-2.0
       url: https://docs.nucleus.engineering/license
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

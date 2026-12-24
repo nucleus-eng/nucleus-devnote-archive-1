@@ -16,7 +16,13 @@ project:
       - name: Energy Metabolism Working Group
   date: '2026-05-02'
   open_access: true
-  license: CC-BY-4.0
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   subject: Developer Note
   abbreviations:
     MyST: Markedly Structured Text
