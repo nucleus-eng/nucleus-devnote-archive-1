@@ -36,7 +36,7 @@ project:
     CDK: cell development kit
   references:
     devnotes: https://devnotes.nucleus.engineering
-  date: 2026-07-29
+  date: 2026-11-19
   banner: banner.webp
   thumbnail: assets/thumbnail.png
   toc:
@@ -65,7 +65,7 @@ project:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/nucleus-eng/devnote-typst-template/archive/665dda03b8517769fbb2686892bde5cb1f7eb2f6.zip
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/173ae61319b13242cbc07ef792fc274c1a68c03c.zip
       article: main.md
       output: 2026-cshl-week2-the-riboregulator.pdf
       id: article
