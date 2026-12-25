@@ -291,13 +291,13 @@ Prepare the inner solution using the table below.
 :align: center
 
 | Component | Volume (µL) |
-| ------------------------------- | --- |
+| --------------------------------- | --- |
 | DNA | X (40 ng/µL final concentration) |
 | Amino acids | 2.5 |
 | S30 Premix | 10 |
 | S30 Extract | 7.5 |
 | Murine RNase Inhibitor | 1.25 |
-| Sucrose (1.8 M - e.g. 1.03g added to 1ml MQ water) | 2.5 |
+| Sucrose (\~1.8 M - e.g. 1.03g added to 1ml MQ water) | 2.5 |
 | Nuclease free water | 1.25 − X |
 | Total | 25 |
 :::
@@ -307,12 +307,12 @@ Prepare the outer solution with the concentrations in the table below.
 :::{table} Outer solution, 5 mL.
 :label: tbl-outer-solution
 
-| Sample              | Stock concentration (M)                  | Volume added (mL) | Final concentration in outer solution (mM) |
-| ------------------- | ---------------------------------------- | ----------------- | ------------------------------------------ |
-| Potassium Glutamate | 0.9 (e.g. 1.02g added to 5ml MQ water)   | 2.89              | 533                                        |
-| HEPES               | 0.46 (e.g. 0.596g added to 5ml MQ water) | 0.72              | 66                                         |
-| Glucose             | 1.5  (e.g. 1.62g added to 5ml MQ water)  | 0.83              | 250                                        |
-| MQ water            | N/A                                      | 0.56              | N/A                                        |
+| Sample              | Stock concentration (M)                    | Volume added (mL) |
+| ------------------- | ------------------------------------------ | ----------------- |
+| Potassium Glutamate | \~0.9 (e.g. 1.02g added to 5ml MQ water)   | 2.89              |
+| HEPES               | \~0.46 (e.g. 0.596g added to 5ml MQ water) | 0.72              |
+| Glucose             | \~1.5  (e.g. 1.62g added to 5ml MQ water)  | 0.83              |
+| MQ water            | N/A                                        | 0.56              |
 :::
 
 Label two microcentrifuge tubes "inner" and "outer". Pipette 300 µL outer
