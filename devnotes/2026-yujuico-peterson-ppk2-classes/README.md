@@ -2,13 +2,13 @@
 
 # Combining Class I & Class II PPK2 in Synthetic Cells
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/cuxg2285](https://doi.org/10.63765/cuxg2285).
 
 Developed by: Jillian Yujuico and Zach Peterson.
 
 ## How to cite
 
-Jillian Yujuico and Zach Peterson, *Combining Class I & Class II PPK2 in Synthetic Cells*, *Nucleus Developer Note*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-yujuico-peterson-ppk2-classes.
+Jillian Yujuico and Zach Peterson, *Combining Class I & Class II PPK2 in Synthetic Cells*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/cuxg2285.
 
 ## License
 

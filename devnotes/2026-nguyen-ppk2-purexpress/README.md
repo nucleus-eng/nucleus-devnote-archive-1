@@ -2,13 +2,13 @@
 
 # Supplementation and Encapsulation of PPK2 Enzymes in PURExpress Systems
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/vttj6349](https://doi.org/10.63765/vttj6349).
 
 Developed by: Sunayana Nguyen.
 
 ## How to cite
 
-Sunayana Nguyen, *Supplementation and Encapsulation of PPK2 Enzymes in PURExpress Systems*, *Nucleus Developer Note*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-nguyen-ppk2-purexpress.
+Sunayana Nguyen, *Supplementation and Encapsulation of PPK2 Enzymes in PURExpress Systems*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/vttj6349.
 
 ## License
 

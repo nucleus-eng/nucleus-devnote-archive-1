@@ -10,6 +10,7 @@ project:
   toc:
     - file: main.md
   id: 019dcea0-91e3-78da-be6d-6450c2ff8308
+  doi: 10.63765/wgrh8666
   exports:
     - format: meca
       id: meca

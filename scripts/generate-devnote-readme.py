@@ -22,6 +22,7 @@ LICENSE_LINKS = {
     "CERN-OHL-P-2.0": "https://spdx.org/licenses/CERN-OHL-P-2.0.html",
     "MIT": "https://opensource.org/license/mit",
 }
+ARTICLES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "devnote-articles.yml")
 HEADER = ("<!-- Generated from curvenote.yml by scripts/generate-devnote-readme.py. "
           "Edit curvenote.yml, not this file. -->")
 
@@ -35,6 +36,12 @@ def load_project(folder):
         merged.update(project)
         project = merged
     return project
+
+
+def article_url(folder):
+    """The DevNote's page on the website, from devnote-articles.yml, or None."""
+    with open(ARTICLES) as f:
+        return (yaml.safe_load(f) or {}).get(os.path.basename(os.path.abspath(folder)))
 
 
 def lic_id(entry):
@@ -65,7 +72,7 @@ def render(folder):
     if p.get("doi"):
         where = f"https://doi.org/{p['doi']}"
     else:
-        where = p.get("github", "")
+        where = article_url(folder) or p.get("github", "")
     cite = ", ".join(x for x in [author_list(p), f"*{title}*", "*Nucleus Developer Note*", year, where] if x)
 
     lic = p.get("license")

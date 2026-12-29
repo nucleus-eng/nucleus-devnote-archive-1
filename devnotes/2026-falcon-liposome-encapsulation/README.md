@@ -2,13 +2,13 @@
 
 # Liposome encapsulation: A tractable and reproducible approach
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/phyp3855](https://doi.org/10.63765/phyp3855).
 
 Developed by: Chris Falcon and Katie Drew.
 
 ## How to cite
 
-Chris Falcon and Katie Drew, *Liposome encapsulation: A tractable and reproducible approach*, *Nucleus Developer Note*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-falcon-liposome-encapsulation.
+Chris Falcon and Katie Drew, *Liposome encapsulation: A tractable and reproducible approach*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/phyp3855.
 
 ## License
 

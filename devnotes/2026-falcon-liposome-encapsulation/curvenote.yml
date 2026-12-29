@@ -1,6 +1,7 @@
 version: 1
 project:
   id: 9e302e31-3dbb-494a-b8e3-5fc6d91ea941
+  doi: 10.63765/phyp3855
   title: 'Liposome encapsulation: A tractable and reproducible approach'
   authors:
     - name: Chris Falcon

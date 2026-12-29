@@ -8,7 +8,7 @@ Developed by: Maram Naji.
 
 ## How to cite
 
-Maram Naji, *Theophylline-LacZ sensor validation in Nucleus Cytosol*, *Nucleus Developer Note*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/chicago-theophylline-lacz.
+Maram Naji, *Theophylline-LacZ sensor validation in Nucleus Cytosol*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/mn-260508-02.
 
 ## License
 

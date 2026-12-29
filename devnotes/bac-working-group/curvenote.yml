@@ -31,6 +31,7 @@ project:
     #- url: experiments/experimental-01/00-general/MTHFS-labnotebook.pdf
     #  title: Lab Notebook Entry
   id: bac-working-group
+  doi: 10.63765/edyy5294
   references:
     devnotes: https://devnotes.nucleus.engineering
   thebe:

@@ -8,7 +8,7 @@ Developed by: Surendra Yadav.
 
 ## How to cite
 
-Surendra Yadav, *Characterizing the Limited Operational Lifetime of Cytosol Reactions*, *Nucleus Developer Note*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-yadav-cytosol-lifetime.
+Surendra Yadav, *Characterizing the Limited Operational Lifetime of Cytosol Reactions*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/sy-20260624.
 
 ## License
 
