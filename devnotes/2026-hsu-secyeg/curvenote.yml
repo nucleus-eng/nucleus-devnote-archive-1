@@ -1,6 +1,7 @@
 version: 1
 project:
   id: 019e896a-6e0d-76d5-99ef-2df38c5ebd7f
+  doi: 10.63765/khyr9344
   title: SecYEG-Based Membrane Translation Module in Synthetic Cells
   description: >-
     Development of a Membrane Translation Module via Reconstitution of the
@@ -32,7 +33,10 @@ project:
   license:
     content:
       id: CERN-OHL-P-2.0
-      url: https://docs.nucleus.engineering/license
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
