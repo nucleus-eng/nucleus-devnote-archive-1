@@ -15,7 +15,4 @@ DevNote, are in the Nucleus Docs repository:
 
 https://github.com/nucleus-eng/nucleus-docs/blob/main/LICENSE.md
 
-The text of CERN-OHL-P-2.0 is in
-[LICENSES/CERN-OHL-P-2.0.txt](LICENSES/CERN-OHL-P-2.0.txt).
-
 Questions: build@bnext.bio
