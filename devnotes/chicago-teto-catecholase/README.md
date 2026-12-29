@@ -2,13 +2,13 @@
 
 # TetO-Catecholase sensor validation in Nucleus Cytosol
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/gpxy7273](https://doi.org/10.63765/gpxy7273).
 
 Developed by: Maram Naji.
 
 ## How to cite
 
-Maram Naji, *TetO-Catecholase sensor validation in Nucleus Cytosol*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/mn-260508-01.
+Maram Naji, *TetO-Catecholase sensor validation in Nucleus Cytosol*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/gpxy7273.
 
 ## License
 

@@ -2,13 +2,13 @@
 
 # Theophylline-LacZ sensor validation in Nucleus Cytosol
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/ycha6935](https://doi.org/10.63765/ycha6935).
 
 Developed by: Maram Naji.
 
 ## How to cite
 
-Maram Naji, *Theophylline-LacZ sensor validation in Nucleus Cytosol*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/mn-260508-02.
+Maram Naji, *Theophylline-LacZ sensor validation in Nucleus Cytosol*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/ycha6935.
 
 ## License
 

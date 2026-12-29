@@ -1,6 +1,7 @@
 version: 1
 project:
   id: fwm-aria-exec-summary
+  doi: 10.63765/vafm5893
   title: "AI-driven Cell-Free Energy Development and Optimization—Final Report"
   subtitle: "ARIA AI Scientist Program: Executive Summary"
   description: "AI-Driven Energy Development and Optimization of a Cell-Free System"

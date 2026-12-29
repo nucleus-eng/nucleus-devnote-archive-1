@@ -2,13 +2,13 @@
 
 # Characterizing the Limited Operational Lifetime of Cytosol Reactions
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/pxwn6729](https://doi.org/10.63765/pxwn6729).
 
 Developed by: Surendra Yadav.
 
 ## How to cite
 
-Surendra Yadav, *Characterizing the Limited Operational Lifetime of Cytosol Reactions*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/sy-20260624.
+Surendra Yadav, *Characterizing the Limited Operational Lifetime of Cytosol Reactions*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/pxwn6729.
 
 ## License
 

@@ -1,7 +1,4 @@
 # Page on devnotes.nucleus.engineering for each DevNote that has no DOI yet,
 # keyed by folder name. generate-devnote-readme.py cites this page until the
 # DevNote has a `doi` in its curvenote.yml. Remove the entry once it does.
-2026-yadav-cytosol-lifetime: https://devnotes.nucleus.engineering/articles/sy-20260624
-chicago-teto-catecholase: https://devnotes.nucleus.engineering/articles/mn-260508-01
-chicago-theophylline-lacz: https://devnotes.nucleus.engineering/articles/mn-260508-02
 devstudio: https://devnotes.nucleus.engineering/articles/devstudio
