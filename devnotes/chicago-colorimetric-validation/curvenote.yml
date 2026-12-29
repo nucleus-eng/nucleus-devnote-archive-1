@@ -4,27 +4,31 @@ project:
   title: Validation of colorimetric reporter sensors in Nucleus Cytosol
   subtitle: Plans for in vitro validation of the sensors going into the Chicago node demonstration
   authors:
-  - name: Maram Naji | Lucks Lab
+  - name: Maram Naji
     email: maram@u.northwestern.edu
     orcid: 0000-0003-1409-4194
+    corresponding: true
     affiliations:
-    - name: Northwestern University
-      corresponding: true
-      email: maram@u.northwestern.edu
-    id: MN_LucksLab
+    - name: Lucks Lab, Northwestern University, Evanston, IL
   keywords:
   - DevCell Kickoff Workshop 2025
   abbreviations:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   date: '2025-11-12'
   banner: devcells.webp
   toc:
   - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/chicago-colorimetric-validation
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
