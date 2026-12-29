@@ -5,96 +5,49 @@ project:
   subtitle: Modular Integration of Developer Cells into Materials for Color Based Reporting
   description: Modular Integration of Developer Cells into Materials for Color Based Reporting
   authors:
-  - name: Maddie Briggs
+  - name: Madison Briggs
     email: mbriggs@u.northwestern.edu
     orcid: 0000-0002-5221-8074
     affiliations:
-    - id: kamat-lab
-      name: Kamat Lab, Northwestern University, Evanston, IL
-      institution: Northwestern University
-      department: Biomedical Engineering
-      city: Evanston
-      state: IL
-      country: USA
+    - name: Kamat Lab, Northwestern University, Evanston, IL
   - name: Maram Naji
     email: maram.naji@northwestern.edu
     orcid: 0000-0003-1409-4194
     affiliations:
-    - id: lucks-lab
-      name: Lucks Lab, Northwestern University, Evanston, IL
-      institution: Northwestern University
-      department: Chemical and Biological Engineering
-      city: Evanston
-      state: IL
-      country: USA
+    - name: Lucks Lab, Northwestern University, Evanston, IL
   - name: Mary Kelly
     email: marykelly2026@u.northwestern.edu
+    orcid: 0000-0001-6222-6281
     affiliations:
-    - id: kamat-lab
-      name: Kamat Lab, Northwestern University, Evanston, IL
-      institution: Northwestern University
-      department: Biomedical Engineering
-      city: Evanston
-      state: IL
-      country: USA
+    - name: Kamat Lab, Northwestern University, Evanston, IL
   - name: Matthew Lucia
     email: matthewlucia2028@u.northwestern.edu
     orcid: 0000-0002-8289-8365
     affiliations:
-    - id: tullmanercek-lab
-      name: Tullman-Ercek Lab, Northwestern University, Evanston, IL
-      institution: Northwestern University
-      department: Chemical and Biological Engineering
-      city: Evanston
-      state: IL
-      country: USA
-    - id: kamat-lab
-      name: Kamat Lab, Northwestern University, Evanston, IL
-      institution: Northwestern University
-      department: Biomedical Engineering
-      city: Evanston
-      state: IL
-      country: USA
+    - name: Tullman-Ercek Lab, Northwestern University, Evanston, IL
+    - name: Kamat Lab, Northwestern University, Evanston, IL
   - name: Natalie Fisher
     email: natalie.fisher@northwestern.edu
     orcid: 0009-0006-8679-8544
     affiliations:
-    - id: chazot-lab
-      name: Chazot Lab, Northwestern University, Evanston, IL
-      institution: Northwestern University
-      department: Materials Science and Engineering
-      city: Evanston
-      state: IL
-      country: USA
+    - name: Chazot Lab, Northwestern University, Evanston, IL
   - name: Ojaswita Pant
     email: ojaswita.pant@northwestern.edu
     orcid: 0009-0001-2868-4307
     affiliations:
-    - id: truby-lab
-      name: Truby Lab, Northwestern University, Evanston, IL
-      institution: Northwestern University
-      department: Materials Science and Engineering
-      city: Evanston
-      state: IL
-      country: USA
+    - name: Truby Lab, Northwestern University, Evanston, IL
   - name: Samuel Chen
     email: samjchen@umich.edu
     orcid: 0000-0001-8501-7175
     affiliations:
-    - id: chen-lab
-      name: Liu Lab, University of Michigan, Ann Arbor, MI
-      institution: University of Michigan
-      department: Mechanical Engineering
-      city: Ann Arbor
-      state: MI
-      country: USA
+    - name: Liu Lab, University of Michigan, Ann Arbor, MI
   - name: Allen Liu
     email: allenliu@umich.edu
     orcid: 0000-0002-0309-7018
     corresponding: true
     affiliations:
     - name: Liu Lab, University of Michigan, Ann Arbor, MI
-  - name: Cecile Chazot
+  - name: Cécile Chazot
     email: cchazot@northwestern.edu
     orcid: 0000-0002-9064-7566
     corresponding: true
@@ -131,14 +84,20 @@ project:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   date: '2025-02-01'
   banner: banner.webp
   thumbnail: chicago-plan-schematic.png
   toc:
   - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/chicago-biochromatic-materials
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

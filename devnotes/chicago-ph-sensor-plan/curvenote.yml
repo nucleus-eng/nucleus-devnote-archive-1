@@ -1,29 +1,23 @@
 version: 1
 project:
   id: sjcliulab
+  doi: 10.63765/wvej3962
   title: "Module Development Plan: DevCell-based pH sensor"
   subtitle: DevCell-based sensor for colorimetric detection of acidic pH.
   description: DevCell-based sensor for colorimetric detection of acidic pH.
   authors:
-  - name: Samuel J. Chen
+  - name: Samuel Chen
+    email: samjchen@umich.edu
     orcid: 0000-0001-8501-7175
     corresponding: true
-    email: samjchen@umich.edu
     affiliations:
-    - name: Mechanical Engineering Department, University of Michigan, Ann Arbor, Michigan, 48103, USA
-      city: Ann Arbor
-      state: Michigan
-      postal_code: '48103'
-      country: USA
+    - name: Liu Lab, University of Michigan, Ann Arbor, MI
   - name: Sung-Won Hwang
-    corresponding: true
     email: sungwonh@umich.edu
+    orcid: 0000-0003-1686-7090
+    corresponding: true
     affiliations:
-    - name: Mechanical Engineering Department, University of Michigan, Ann Arbor, Michigan, 48103, USA
-      city: Ann Arbor
-      state: Michigan
-      postal_code: '48103'
-      country: USA
+    - name: Liu Lab, University of Michigan, Ann Arbor, MI
   keywords:
   - DevCells
   - Modules - pH-responsive
@@ -31,13 +25,19 @@ project:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   date: '2025-12-12'
   banner: devcells.webp
   toc:
   - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/chicago-ph-sensor-plan
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

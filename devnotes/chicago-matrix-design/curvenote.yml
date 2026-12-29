@@ -1,6 +1,7 @@
 version: 1
 project:
   id: PlanningDevNoteMaryKelly
+  doi: 10.63765/ctrh8785
   title: "Matrix Design for Stable Liposomes and Efficient Cell-Free Protein Synthesis"
   subtitle: Integrating liposomes containing a cell free sensor into a hydrogel matrix that is compatible
     with cell free sensor function, liposome stability, and overall matrix 3D printing.
@@ -8,25 +9,28 @@ project:
     Protein Synthesis
   authors:
   - name: Mary Kelly
+    orcid: 0000-0001-6222-6281
+    email: marykelly2026@u.northwestern.edu
+    corresponding: true
     affiliations:
-    - id: kamat-lab
-      name: Kamat Lab, Northwestern, Evanston, IL
-      institution: Northwestern University
-      department: Biomedical Engineering
-      city: Evanston
-      state: IL
-      country: USA
+    - name: Kamat Lab, Northwestern University, Evanston, IL
   abbreviations:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   date: '2025-12-18'
   banner: DSC0430.webp
   toc:
   - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/chicago-matrix-design
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
