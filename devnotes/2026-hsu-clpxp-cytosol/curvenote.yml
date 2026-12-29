@@ -1,6 +1,7 @@
 version: 1
 project:
   id: 019f05c8-f7ea-74d8-ab37-a6e418627268
+  doi: 10.63765/xxre8785
   title: "ClpXP Control Module: Deployment in Nucleus Cytosol"
   description: Development of a Control Module in Nucleus Cytosol Reactions
   authors:
@@ -20,7 +21,7 @@ project:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   date: 2026-06-26
   banner: banner.webp
   toc:
@@ -43,8 +44,14 @@ project:
       title: '2026-06-09 — 3 DNA'
     - file: experiments/3DNA-NEB/Untitled.ipynb
       title: '2026-06-17 — 3 DNA (NEB PURExpress)'
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-hsu-clpxp-cytosol
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
