@@ -10,20 +10,13 @@ project:
   description: "PPK Module increases protein expression"
   # Authors should have affiliations, emails and ORCIDs if available
   authors:
-    - name: Surendra Yadav
-      email: surendra@bnext.bio
-      orcid: 0009-0009-5630-957X
-      affiliations:
-        - name: b.next, San Francisco, California, 94107, USA
-          city: San Francisco
-          state: California
-          postal_code: 94107
-          country: USA
-        - name: National Physical Laboratory, Teddington, London, TW11 0LW, UK
-          city: London
-          postal_code: TW11 0LW
-          country: UK
-      corresponding: true
+  - name: Surendra Yadav
+    email: surendra@bnext.bio
+    orcid: 0009-0009-5630-957X
+    corresponding: true
+    affiliations:
+    - name: b.next, San Francisco, CA
+    - name: National Physical Laboratory, Teddington, UK
   keywords:
     - Cytosol
     - Module
@@ -34,7 +27,7 @@ project:
     CDK: cell development kit
   # Add specs here for any additional content you want to cross reference
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   # Set an initial publisation date for the note
   date: 2025-07-15
   # Reference a specific thumbnail if you are not happy with the automatically selected one
@@ -50,8 +43,14 @@ project:
     - file: experiments/20250613 PPK Mg Opt/20250613-PPK_Mg_Opt.ipynb
     - file: experiments/20250616 PPK CP-CK Integration/20250616 PPK CP-CK Integration.ipynb
   # The rest of the information shouldn't be modified
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/04_ppk
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
