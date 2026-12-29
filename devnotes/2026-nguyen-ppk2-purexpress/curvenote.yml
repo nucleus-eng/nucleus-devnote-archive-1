@@ -6,11 +6,11 @@ project:
   subtitle: "Using PPK2/polyphosphate ATP regeneration to sustain sfGFP expression in liposome-encapsulated PURExpress"
   description: "Supplementing liposome-encapsulated PURExpress reactions with PPK2 and polyphosphate to regenerate ATP/NTPs and sustain cell-free sfGFP expression"
   authors:
-    - name: Sunayana Nguyen
-      email: snguy230@calpoly.edu
-      affiliations:
-        - name: California Polytechnic State University, San Luis Obispo, CA, USA
-      corresponding: true
+  - name: Sunayana Nguyen
+    email: snguy230@calpoly.edu
+    corresponding: true
+    affiliations:
+    - name: Oza Lab, California Polytechnic State University, San Luis Obispo, CA
   keywords:
     - PPK2
     - PURExpress

@@ -4,15 +4,15 @@ project:
   doi: 10.63765/phyp3855
   title: 'Liposome encapsulation: A tractable and reproducible approach'
   authors:
-    - name: Chris Falcon
-      email: ccfalcon@calpoly.edu
-      affiliations:
-        - name: Department of Chemistry and Biochemistry, California Polytechnic State University, San Luis Obispo, CA, USA
-      corresponding: true
-    - name: Katie Drew
-      email: kdrew01@calpoly.edu
-      affiliations:
-        - name: Department of Chemistry and Biochemistry, California Polytechnic State University, San Luis Obispo, CA, USA
+  - name: Chris Falcon
+    email: ccfalcon@calpoly.edu
+    corresponding: true
+    affiliations:
+    - name: Department of Chemistry and Biochemistry, California Polytechnic State University, San Luis Obispo, CA
+  - name: Katie Drew
+    email: kdrew01@calpoly.edu
+    affiliations:
+    - name: Department of Chemistry and Biochemistry, California Polytechnic State University, San Luis Obispo, CA
   keywords:
     - liposome encapsulation
     - emulsion transfer
