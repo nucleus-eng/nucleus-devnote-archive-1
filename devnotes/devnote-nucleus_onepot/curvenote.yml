@@ -8,26 +8,18 @@ project:
   description: "Work in progress to replicate and improve upon the Nucleus OnePot PURE protocol"
   # Authors should have affiliations, emails and ORCIDs if available
   authors:
-    - name: Anton Molina
-      email: molina@bnext.bio
-      orcid: 0000-0002-7253-2714
-      affiliations:
-        - name: b.next, San Francisco, California, 94107, USA
-          city: San Francisco
-          state: California
-          postal_code: 94107
-          country: USA
-      corresponding: true
-    - name: Anton Jackson-Smith
-      email: anton@bnext.bio
-      orcid: 0000-0002-7334-3368
-      affiliations:
-        - name: b.next, San Francisco, California, 94107, USA
-          city: San Francisco
-          state: California
-          postal_code: 94107
-          country: USA
-      corresponding: true
+  - name: Anton Molina
+    email: molina@bnext.bio
+    orcid: 0000-0002-7253-2714
+    corresponding: true
+    affiliations:
+    - name: b.next, San Francisco, CA
+  - name: Anton Jackson-Smith
+    email: anton@bnext.bio
+    orcid: 0000-0002-7334-3368
+    corresponding: true
+    affiliations:
+    - name: b.next, San Francisco, CA
   keywords:
     - Cytosols
     - OnePot
@@ -39,7 +31,7 @@ project:
     CDK: cell development kit
   # Add specs here for any additional content you want to cross reference
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   # Set an initial publisation date for the note
   date: 2025-07-28
   # Reference a specific thumbnail if you are not happy with the automatically selected one
@@ -51,8 +43,14 @@ project:
     - file: main.md
     - file: ./experiments/20250701-nucleus-onepot-debug/20250708-platereader/20250708-platereader-analysis.ipynb
   # The rest of the information shouldn't be modified
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/devnote-nucleus_onepot
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

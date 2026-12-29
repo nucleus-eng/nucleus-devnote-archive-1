@@ -8,10 +8,12 @@ project:
   description: IV-HSL Emitter Cell
   # Authors should have affiliations, emails and ORCIDs if available
   authors:
-    - name: Yen-Yu Hsu
-      email: yenyu@bnext.bio
-      affiliations:
-        - b.next
+  - name: Yen-Yu Hsu
+    email: yenyu@bnext.bio
+    orcid: 0000-0003-0866-6184
+    corresponding: true
+    affiliations:
+    - name: b.next, San Francisco, CA
   keywords:
     - Archetypal Cell
   # Add the abbreviations that you use in your paper here
@@ -20,7 +22,7 @@ project:
     CDK: cell development kit
   # Add specs here for any additional content you want to cross reference
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   # Set an initial publisation date for the note
   date: 2025-01-23
   # Reference a specific thumbnail if you are not happy with the automatically selected one
@@ -31,8 +33,14 @@ project:
   toc:
     - file: main.md
   # The rest of the information shouldn't be modified
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/02_emitter_cell
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

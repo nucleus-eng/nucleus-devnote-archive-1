@@ -1,26 +1,33 @@
 version: 1
 project:
   id: 019dcbd4-f87a-7e0d-97d7-6e58ef3403df
+  doi: 10.63765/fjef7335
   title: "AI Scientist: Base Module Report"
   authors:
-    - name: "IGOR"
-      affiliations:
-        - name: "Find What Matters"
-      corresponding: false
-    - name: "b.next"
-      email: "anton@bnext.bio"
-      corresponding: true
-    - name: "FindWhatMatters"
-      email: "scr@findwhatmatters.ai"
-      corresponding: true
+  - name: IGOR
+    corresponding: false
+    affiliations:
+    - name: Find What Matters
+  - name: b.next
+    email: anton@bnext.bio
+    corresponding: true
+  - name: FindWhatMatters
+    email: scr@findwhatmatters.ai
+    corresponding: true
   date: 2026-04-26
   banner: aria.webp
   thumbnail: thumbnail-2.png
   venue: Nucleus
   subject: Developer Note
-  license: CC-BY-4.0
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
-  github: https://github.com/bnext-bio/nucleus-developer-notes
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/fwm-aria-d1
   references:
     devnotes: https://devnotes.nucleus.engineering/
   keywords:

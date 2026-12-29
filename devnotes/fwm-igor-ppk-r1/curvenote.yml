@@ -1,17 +1,19 @@
 version: 1
 project:
   id: 51030dec-7ab4-475a-8312-9c73c9d24301
+  doi: 10.63765/gmxj7698
   title: "IGOR PPK Optimization: Round 1"
   authors:
-    - name: Scott Riggs
-      email: scr@findwhatmatters.ai
-      affiliations:
-        - name: Find What Matters
-      corresponding: true
-    - name: IGOR
-      affiliations:
-        - name: Find What Matters
-      corresponding: false
+  - name: Scott Riggs
+    email: scr@findwhatmatters.ai
+    orcid: 0009-0001-2514-1358
+    corresponding: true
+    affiliations:
+    - name: Find What Matters, Inc.
+  - name: IGOR
+    corresponding: false
+    affiliations:
+    - name: Find What Matters
   keywords:
     - AI Scientist
     - PURE
@@ -20,14 +22,20 @@ project:
     IGOR: Iterative Guide and Orchestrated Research, our AI scientist.
     PURE: Protein synthesis Using Recombinant Elements, our base cytosol for compositional biology.
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   date: 2026-03-23
   banner: aria.webp
   thumbnail: figures/viz-03-sigmoid_rate-1-h-vs-sigmoid_steady_state-ng-ul.png
   toc:
     - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/fwm-igor-ppk-r1
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

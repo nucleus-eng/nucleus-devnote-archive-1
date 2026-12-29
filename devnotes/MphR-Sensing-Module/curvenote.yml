@@ -8,9 +8,9 @@ project:
   # only the organization below. Supply a corresponding author email before
   # this passes `curvenote check`.
   authors:
+  - name: Stemloop
+    affiliations:
     - name: Stemloop
-      affiliations:
-        - name: Stemloop
   keywords:
     - MphR
     - Macrolide biosensor
@@ -23,13 +23,19 @@ project:
     aTF: allosteric transcription factor
     MEF: micromolar equivalent fluorescein
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   date: 2024-08-05
   banner: banner.webp
   toc:
     - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/MphR-Sensing-Module
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

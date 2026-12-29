@@ -1,13 +1,14 @@
 version: 1
 project:
   id: b6272c31-dae6-4c60-bf48-a86466349d86
+  doi: 10.63765/tvup9589
   title: 'DevCells: Kickoff Workshop'
   authors:
-    - name: DevCells Kickoff Workshop
-      email: build@bnext.bio
-      corresponding: true
-      affiliations:
-        - name: Nucleus Labs, San Francisco, CA
+  - name: DevCells Kickoff Workshop
+    email: build@bnext.bio
+    corresponding: true
+    affiliations:
+    - name: Nucleus Labs, San Francisco, CA
   # The workshop's individual participants, kept commented out exactly as the
   # authors left them. The DevNote publishes under the collective name above.
     # - name: Charlie Newell
@@ -175,14 +176,20 @@ project:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   banner: devcells.webp
   toc:
     - file: main.md
     - file: experiments/20251208-day1/analysis-G1.ipynb
     - file: experiments/20251208-day1/analysis-G2.ipynb
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/devcells-kickoff-workshop
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
