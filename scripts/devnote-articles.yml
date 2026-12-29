@@ -2,3 +2,17 @@
 # keyed by folder name. generate-devnote-readme.py cites this page until the
 # DevNote has a `doi` in its curvenote.yml. Remove the entry once it does.
 devstudio: https://devnotes.nucleus.engineering/articles/devstudio
+chicago-biochromatic-materials: https://devnotes.nucleus.engineering/articles/chicago-demo-1
+chicago-colorimetric-sensing-plan: https://devnotes.nucleus.engineering/articles/chicago-m2-1
+chicago-env-responsive-materials: https://devnotes.nucleus.engineering/articles/chicago-m1-2-1
+chicago-invitro-reporter: https://devnotes.nucleus.engineering/articles/chicago-m1-4-1
+chicago-toehold-switch: https://devnotes.nucleus.engineering/articles/chicago-m1-5-2
+london-colourimetric-device: https://devnotes.nucleus.engineering/articles/london-demo-1
+london-hydrogel-guv-devcells: https://devnotes.nucleus.engineering/articles/london-m5-1
+london-lacz-xyle-module: https://devnotes.nucleus.engineering/articles/london-m2-1
+london-quorum-sensing-polymersome: https://devnotes.nucleus.engineering/articles/london-m3-1
+DNA-toolkit-T7-promoters: https://devnotes.nucleus.engineering/articles/t7-promoter
+devnote-nucleus_onepot: https://devnotes.nucleus.engineering/articles/onepot-pure-replication
+module-Clpxp: https://devnotes.nucleus.engineering/articles/clpxp-module-plan
+MphR-Sensing-Module: https://devnotes.nucleus.engineering/articles/01a164e7-be0b-7829-add4-3fb78769e041
+cx43: https://devnotes.nucleus.engineering/articles/contrib-cx43-cell
