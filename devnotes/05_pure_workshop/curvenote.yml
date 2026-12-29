@@ -3,16 +3,17 @@ project:
   # Update this to match `nucleus-devnote-core-<folder>` the folder should be `???`
   id: nucleus-devnote-core-09_pure-workshop
   # Ensure your title is the same as in your `main.md`
+  doi: 10.63765/cugk5897
   title: "Nucleus OnePot PURE workshop"
   subtitle:  
   description: "Nucleus OnePot PURE workshop"
   # Authors should have affiliations, emails and ORCIDs if available
   authors:
-    - name: OnePot Workshop
-      email: build@bnext.bio
-      affiliations:
-        - Nucleus Labs
-      corresponding: true
+  - name: OnePot Workshop
+    email: build@bnext.bio
+    corresponding: true
+    affiliations:
+    - name: Nucleus Labs
   keywords:
     - Nucleus Labs
     - Workshop
@@ -23,7 +24,7 @@ project:
     CDK: cell development kit
   # Add specs here for any additional content you want to cross reference
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   # Set an initial publisation date for the note
   date: 2025-08-01
   # Reference a specific thumbnail if you are not happy with the automatically selected one
@@ -39,8 +40,14 @@ project:
     - file: experiments/20250515-OPWS-day4/3-analysis/nucleus-pure-tRNA-dialysis.ipynb
     - file: experiments/20250516-OPWS-day5/3-analysis/nucleus-pure-ribosomes.ipynb
   # The rest of the information shouldn't be modified
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/05_pure_workshop
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
