@@ -8,15 +8,11 @@ project:
   description: "Cx43 spontaneously inserts into the cell membrane and facilitates the exchange of different molecules between the cell and the environment"
   # Authors should have affiliations, emails and ORCIDs if available
   authors:
-    - name: Ahmed Z. Sihorwala
-      email: asihorwala@utexas.edu
-      affiliations:
-        - name: Belardi Lab, University of Texas at Austin, Austin, Texas
-          city: Austin
-          state: Texas
-          postal_code: 78712
-          country: USA
-      corresponding: true
+  - name: Ahmed Z. Sihorwala
+    email: asihorwala@utexas.edu
+    corresponding: true
+    affiliations:
+    - name: Belardi Lab, University of Texas at Austin, Austin, TX
   keywords:
     - Cells
     - Modules
@@ -27,7 +23,7 @@ project:
     CDK: cell development kit
   # Add specs here for any additional content you want to cross reference
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   # Set an initial publisation date for the note
   date: 2025-03-12
   # Reference a specific thumbnail if you are not happy with the automatically selected one
@@ -38,8 +34,14 @@ project:
   toc:
     - file: main.md
   # The rest of the information shouldn't be modified
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/cx43
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

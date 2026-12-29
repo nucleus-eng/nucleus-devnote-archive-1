@@ -6,17 +6,16 @@ project:
   description: A synthetic cell-based platform to enable the detection of bacteria
   authors:
   - name: Charlie Newell
-    orcid: 0000-0001-9208-7542
     email: charlie.newell.21@ucl.ac.uk
+    orcid: 0000-0001-9208-7542
     affiliations:
-    - name: Booth Lab, University College London, WC1H 0AJ
-      city: London
+    - name: Booth Lab, University College London, London, UK
   - name: Michael Booth
     email: m.j.booth@ucl.ac.uk
     orcid: 0000-0002-4224-798X
     corresponding: true
     affiliations:
-      name: Booth Lab, University College, London
+    - name: Booth Lab, University College London, London, UK
   keywords:
   - Modules
   - DevCell
@@ -25,13 +24,19 @@ project:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   date: '2026-01-10'
   banner: devcells.webp
   toc:
   - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/london-lacz-xyle-module
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

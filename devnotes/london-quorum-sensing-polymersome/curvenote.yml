@@ -4,19 +4,19 @@ project:
   title: "Quorum Sensing Polymersome"
   subtitle: Polymersome module integrated in hydrogel for quorum sensing of biofilms
   authors:
-  - name: Julia Purrinos De Oliveira
+  - name: Julia Purrinos de Oliveira
     email: j.purrinosdeoliveira@imperial.ac.uk
-    github: juliapurrinos
     orcid: 0009-0004-7229-6709
     corresponding: true
+    github: juliapurrinos
     affiliations:
-      name: Imperial College London
+    - name: Contini Lab, Imperial College London, London, UK
   - name: Claudia Contini
     email: c.contini@imperial.ac.uk
     orcid: 0000-0002-5282-2458
     corresponding: true
     affiliations:
-      name: Imperial College London
+    - name: Contini Lab, Imperial College London, London, UK
   keywords:
   - Cytosol
   - Module
@@ -24,14 +24,20 @@ project:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   date: '2026-01-10'
   banner: banner.webp
   thumbnail: polymersome.jpg
   toc:
   - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/london-quorum-sensing-polymersome
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

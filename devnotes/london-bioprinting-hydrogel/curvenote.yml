@@ -1,40 +1,39 @@
 version: 1
 project:
   id: nm191611111
+  doi: 10.63765/rfma9338
   title: Bioprinting Synthetic Cells Within a Hydrogel Matrix
   subtitle: 'Using commercial bioprinters to spatially pattern synthetic cells and bacteria within hydrogels '
   authors:
-  - nameParsed:
-      literal: Niall McIntyre
-      given: Niall
-      family: McIntyre
-    name: Niall McIntyre
+  - name: Niall McIntyre
+    email: nm1916@ic.ac.uk
     orcid: 0009-0004-7397-3812
     corresponding: true
-    email: nm1916@ic.ac.uk
     affiliations:
-    - Imperial College London
-  - nameParsed:
-      literal: Ravinash Krishna Kumar
-      given: Ravinash
-      family: Krishna Kumar
-    name: Ravinash Krishna Kumar
+    - name: Krishna Kumar Lab, Imperial College London, London, UK
+  - name: Ravinash Krishna Kumar
+    email: r.krishnakumar@imperial.ac.uk
     orcid: 0000-0002-1223-1098
     corresponding: false
-    email: r.krishnakumar@imperial.ac.uk
     affiliations:
-    - Imperial College London
+    - name: Krishna Kumar Lab, Imperial College London, London, UK
   abbreviations:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   date: '2026-01-10'
   banner: devcells.webp
   toc:
   - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/london-bioprinting-hydrogel
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note

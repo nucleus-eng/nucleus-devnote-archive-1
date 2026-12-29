@@ -2,34 +2,38 @@ version: 1
 project:
   # doi: 10.63765/djnv7772
   id: cn-05272026-terminators
+  doi: 10.63765/xkdn9862
   title: "DNA toolkit - The T7 terminator collection"
   subtitle: "Characterizing a collection of T7 terminators in PURE"
   description: "Characterizing a collection of T7 terminators in PURE"
   authors:
-    - name: Charlie Newell
-      email: Charlie@bnext.bio
-      orcid: 0000-0001-9208-7542
-      affiliations:
-        - name: b.next, San Francisco, California, 94107, USA
-          city: San Francisco
-          state: California
-          postal_code: '94107'
-          country: USA
-      corresponding: true
+  - name: Charlie Newell
+    email: Charlie@bnext.bio
+    orcid: 0000-0001-9208-7542
+    corresponding: true
+    affiliations:
+    - name: Booth Lab, University College London, London, UK
+    - name: b.next, San Francisco, CA
   keywords:
     - DNA toolkit
     - T7 terminators
     - PURE
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   date: 2026-04-07
   banner: banner.webp
   thumbnail: ./figures/T7_terminator_collection_in_PURE.png
   toc:
     - file: main.md
     - file: experiments/T7_terminator_analysis/T7_terminator_analysis.ipynb
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/DNA-toolkit-T7-terminators
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
