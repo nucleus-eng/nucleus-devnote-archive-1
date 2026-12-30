@@ -29,7 +29,7 @@ project:
     DOE: design of experiments
   references:
     devnotes: https://devnotes.nucleus.engineering
-  date: 2026-10-26
+  date: '2026-10-27'
   banner: banner.webp
   thumbnail: figures/final-report-overview.png
   toc:
