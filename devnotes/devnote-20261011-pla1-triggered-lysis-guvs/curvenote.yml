@@ -1,0 +1,73 @@
+version: 1
+project:
+  doi: 10.63765/rdat8826
+  banner: banner-devcells.webp
+  # Title carried from the source Doc's own heading, 2026-10-11.
+  title: 'Triggered Lysis of beta-Galactosidase-Loaded GUVs by Cell-Free Expressed Phospholipase A1'
+  description: >
+    Phospholipase A1 (PLA1), expressed in a cell-free reaction and placed
+    under TetR/anhydrotetracycline control, is delivered to the outside of
+    giant unilamellar vesicles loaded with beta-galactosidase to ask
+    whether externally supplied PLA1 can lyse the membrane, and whether
+    that lysis can be triggered on demand.
+  # Mary Kelly: name, email and affiliation carried from this author's
+  # sibling DevNote in this board,
+  # devnotes/devnote-20261011-tetr-atc-degfp-guv-sensor/curvenote.yml,
+  # where they were supplied by Anton Molina on 2026-10-04. Not re-confirmed
+  # for this DevNote specifically — see the Open items admonition in main.md.
+  # Ojaswita Pant: added 2026-11-09 at Anton Molina's request. The PLA1 CDS
+  # in `dna/pOpen-TetO-PLA.gb` here is the same part as in her sibling
+  # DevNote, devnotes/devnote-20261011-luv-gel-pla. Her name, email and
+  # affiliation are carried from that DevNote's curvenote.yml, where she
+  # supplied them herself.
+  authors:
+    - name: Mary Kelly
+      email: marykelly2026@u.northwestern.edu
+      affiliations:
+        - affiliations-curvenote-generated-uid-0
+      id: contributors-curvenote-generated-uid-0
+    - name: Ojaswita Pant
+      email: ojaswitapant2029@u.northwestern.edu
+      affiliations:
+        - affiliations-curvenote-generated-uid-0
+      id: contributors-curvenote-generated-uid-1
+  affiliations:
+    - id: affiliations-curvenote-generated-uid-0
+      name: Northwestern University
+  # The source Doc is dated 2026-10-11 and does not separately date the
+  # experiment it reports.
+  date: '2026-10-12'
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/devnote-20261011-pla1-triggered-lysis-guvs
+  open_access: true
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/license
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
+  exports:
+    - format: meca
+      id: meca
+    - format: typst
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/8838b0d3feacc04420a926f0d53021b64acb27a1.zip
+      article: main.md
+      output: devnote-20261011-pla1-triggered-lysis-guvs.pdf
+      id: article
+  downloads:
+    - id: article
+      title: Download Article PDF
+    - id: meca
+      title: Computational Archive
+      filename: devnote-20261011-pla1-triggered-lysis-guvs.zip
+  toc:
+    - file: main.md
+  plugins:
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/6e799352d6f6b11bec00e19f5657670645ac67d5/plugins/nucleus/nucleus.mjs
+  resources:
+    - banner-devcells.webp
+    - figures/**
+    - dna/**
+  id: becbf1c2-2957-4d46-b402-1204f47da714
+site:
+  template: article-theme

@@ -1,0 +1,234 @@
+# Review and provenance notes, archived from this devnote's HTML comments,
+# from review admonitions that used to render on the published page, and from
+# the authoring-stage figure-provenance lines (see
+# devstudio-figure-provenance.md in the nucleus-skills references) left in
+# main.md after asset assembly. The source file no longer marks where each
+# one used to sit. 'section' is the nearest heading above the entry in the
+# original source, for orientation only.
+
+main.md:
+- id: main-01
+  section: ''
+  text: |
+    Editing convention: a section marked `@claude please don't rewrite this section`,
+    or commented out, is protected. Claude will not regenerate, reflow or reword it.
+- id: main-02
+  section: ''
+  text: " This page stays close to `log-devnote-draft.docx`, re-read on 2026-10-12\nafter the authors revised it a second time. `main-supplement.md` holds the full\nanalysis chain for `OP-20261001`, every disagreement found between sources, and\nthe review history, so that page and this one do not restate each other. Title\nand authors live in `curvenote.yml`, as project frontmatter, and render on this\npage from there. They are not repeated here as body text. \n"
+- id: main-03
+  section: 'Vesicle preparation'
+  text: |
+    Four preparation values changed in the 2026-10-11 revision.
+    `log-devnote-draft.docx` was revised on 2026-10-11, after this DevNote first
+    folded it. Four values in the vesicle preparation differ from the version
+    folded on 2026-10-09. The current values are carried above.
+
+    | Step | Folded 2026-10-09 | Current source |
+    | --- | --- | --- |
+    | GUV lipid-in-oil sonication | ~30 min, no temperature | ~20 min at 30 °C |
+    | Emulsion pipetting | 9 times | ~10 times |
+    | Inner solution DNA | no concentration stated | 10 ng/mL |
+    | Construct names | T7-mNG, T7-PLA1 | T7-EsaO-mNG, T7-EsaO-PLA1 |
+
+    Construct names confirmed by Anton Molina, 2026-10-22: the constructs
+    actually used were the current source's values, T7-EsaO-mNG and T7-EsaO-PLA1,
+    not the earlier T7-mNG/T7-PLA1. The other three rows above are still
+    unconfirmed. Confirm the sonication time and temperature, the pipetting
+    count, and the inner solution DNA concentration are the current source's
+    values and not the 2026-10-09 ones, and say which runs they apply to. A
+    protocol that changed across the two weeks of work is expected, and is a
+    different thing from a correction. Say which this is.
+- id: main-04
+  section: 'Vesicle preparation'
+  text: |
+    The vesicle preparation has no extrusion step. The LUV preparation above is
+    hydration, vortex, sonication, 5 freeze-thaw cycles, then washes. No
+    extrusion step is stated, and no filter pore size is given anywhere in the
+    source. Confirm whether the vesicles were extruded. If they were, give the
+    pore size. If they were not, confirm that "LUV" is the intended label for
+    the population.
+- id: main-05
+  section: 'GFP-expressing GUVs'
+  text: |
+    Each well's store carries a second, unexplained GFP-labelled channel. The
+    four gel-condition wells each carry three channels. One is Brightfield. The
+    other two are both labelled `GFP` in the store's own omero metadata, at
+    different intensity ranges: roughly 9000 to 14000 counts for one, 4000 to
+    7000 for the other. The figures above use the first of the two. Nothing in
+    the source says what the second channel is, or which of the two is the
+    intended GFP read. Confirm this before citing either figure as
+    quantitative.
+- id: main-06
+  section: 'Overview'
+  text: |
+    [`fig-schematic-hydrogel-overview`, file:`general/schematic-hydrogel-overview.png`, caption: (Schematic representation of unilamellar vesicles contained in a hydrogel matrix.)]
+- id: main-07
+  section: 'Vesicle preparation'
+  text: |
+    [`fig-photo-luv-pellet`, file:`general/photo-luv-pellet.png`, caption: (Snapshot of the LUV pellet after 4 washes.)]
+- id: main-08
+  section: 'Experimental design'
+  text: |
+    [`fig-diagram-cprg-cpr-reaction`, file:`general/diagram-cprg-cpr-reaction.png`, caption: (CPRG is cleaved by beta-galactosidase to CPR and galactose.)]
+- id: main-09
+  section: 'CPRG-loaded LUVs across hydrogels'
+  text: |
+    [`fig-luv-stability-hydrogels`, notebook:`luv_stability_hydrogels_matlabcode.txt`, platemap:`none`, data source:`20261009-113443-synergy2-OJMB-gfp-pla-guv-luv-gels-16UmL-LacZ.txt`, caption: (Stability of CPRG-loaded LUVs across hydrogels, end-point A570/A412 ratio in four formats.)]
+- id: main-10
+  section: 'GFP-expressing GUVs'
+  text: |
+    [`fig-fov-composite`, file:`figures/fov-composite.png`, zarr-viewer, source:`https://data.nucleus.engineering/microscopy/nucleus-bnext-01/OP-20261006_endpoint-vescile-gel-MB-zstack-E15_2026-10-06_12-58-55.990402.zarr`, caption: (GFP-GUVs+LUVs across the four gel conditions: E14, E21, E15, E16. Contrast limits and grouping in the figure caption above.)]
+- id: main-11
+  section: 'Experimental design'
+  text: |
+    Plate map: `15-QRtbOExMxpLzzK5mwe1lvsUzQgJlNAuqf9PWi7KRs`. A Drive file
+    id, not a link a reader without Drive access could open; recorded here
+    rather than on the page.
+- id: main-12
+  section: 'GFP-expressing GUVs'
+  text: |
+    Plate map 2: `15F2gLuDLFGxJRSbk73k1AJpaMZUq_iTpFFEllDdRHug`. Same as
+    main-11: a Drive file id, not a link a reader without Drive access
+    could open.
+- id: main-13
+  section: 'GFP-expressing GUVs'
+  text: |
+    Implementation notes, not for the reader. fig-fov-composite stitches
+    the four gel conditions into one image, each well's label as its
+    panel header. Each panel is a single z-plane, a centre crop covering
+    1/9 of the field's area. Brightfield is blended in at low weight for
+    the gel matrix as context.
+
+    GFP contrast is grouped where the two wells' signal levels allow it,
+    and kept per-well otherwise. The PEG4Nb pre-gel and gel wells (E14,
+    E21) share one stretch, 11864 to 20155 counts, since their GFP
+    medians are close. ULGA and LGA (E15, E16) do not share a window:
+    E15's whole GFP distribution sits close to E16's ceiling, and
+    pooling the two, even with the high percentile raised to 99.99, left
+    E15 a near-uniform wash and E16 almost dark. E15 is stretched at
+    8405 to 11247 counts, and E16 at 4158 to 7020 counts, each its own
+    50th-to-99.9th percentile. See `general/render-microscopy-fovs.py`
+    and `figures/fov-render-params.json` for the full method.
+main-supplement.md:
+- id: supp-01
+  section: ''
+  text: |
+    Editing convention: a section marked `@claude please don't rewrite this section`,
+    or commented out, is protected. Claude will not regenerate, reflow or reword it.
+- id: supp-02
+  section: Overview
+  text: " Overview supplied by the reviewer in review cycle v1, prompt 5, and\ncarried verbatim. The source log carries no overview. Its entire body is the\nheading \"# Results\", one pasted figure, and the line\n\"Analysis: https://colab.research.google.com/drive/1ebR3gcpx0j-HCuA4N5lDdILkSQ6BneoJ#scrollTo=5a08dde5\". \n"
+- id: supp-03
+  section: LUV-Gel
+  text: " The heading carries no date. The folder date, the data filenames\nand the platemap disagree. See the blocking date flag above. \n"
+- id: supp-04
+  section: LUV-Gel
+  text: |2
+     Resolved, review cycle v1, prompt 4. Answer: "Leave as is".
+
+    :::{attention} Composition table cannot be produced
+    :name: gap-composition
+
+    No `build-composition.csv` was found for `OP-20261001`, and the Log folder
+    holds no build spreadsheet to generate one from. Run
+    `devstudio-build-to-composition` on the build file for this experiment, then
+    insert the table here. Do not reconstruct it from the platemap. The platemap
+    names the conditions and does not give volumes or concentrations.
+    :::
+- id: supp-05
+  section: Results
+  text: |2
+     Results supplied by the reviewer in review cycle v1, prompt 7, and
+    carried verbatim as the three numbered statements they wrote. The source log
+    states no result.
+
+    :::{attention} Results narrative not recorded
+    :name: gap-results-prose
+
+    The source log states no result. Its Results section holds the figure below
+    and nothing else. Supply what the ratio shows, and say which conditions are
+    being compared against which control.
+    :::
+- id: supp-06
+  section: Results
+  text: " tbl-absorbance is transposed from the PLA-CPR/CPRG sheet, which lays the\nwells out across columns and the three reads down the rows. No value is\nchanged. The sheet gives no unit for either wavelength row. The notebook\nreads the values as absorbance. \n"
+- id: supp-07
+  section: Results
+  text: |2
+     Resolved, review cycle v1, prompt 10. Answer: "we are just using the
+    labeled figure". The two unlabeled figures stay out.
+
+    :::{attention} Two further figures exist and were not carried forward
+    :name: gap-figures-not-selected
+
+    The notebook draws two figures besides the one above, and the reviewer
+    selected neither on 2026-10-05. Cell 18 draws raw CPRG (412) and CPR (570)
+    absorbance by sample, one panel per data file. Cell 21 draws the absorbance
+    change from `luvgel02_data.txt` to `luvgel02PLA_data.txt`, which is day 2
+    after PLA addition minus day 2 before PLA addition. Neither cell carries a
+    `#| label:` tag. Add one to either cell to carry it into a later revision.
+    :::
+viewers.md:
+- id: viewer-01
+  section: 'Interactive viewers'
+  text: |
+    Implementation notes, not for the reader. The viewers are stacked rather
+    than tabbed: the Vizarr widget creates its viewer on a detached element
+    with no width, never re-measures, and any instance hidden when the page
+    mounts renders blank permanently. Each viewer sets "menuOpen": true,
+    because the widget starts its sidebar closed by default and that sidebar
+    holds the per-channel contrast sliders a reader needs.
+
+    Changed on 2026-10-12: the viewers now point at
+    ../../plugins/vizarr/vizarr-viewer.mjs, not at the widget on
+    curvenote.github.io. myst-theme mounts an anywidget inside a shadow root;
+    the style tags Material-UI and vizarr inject into document.head do not
+    cross that boundary. With the upstream widget, the sidebar renders with
+    its labels but zero-sized sliders; an earlier screenshot of this page
+    showed thin vertical bars where the Z and channel sliders belong, for
+    that reason. The local copy mirrors those styles into the shadow root,
+    the same fix already in place for the pH-sensor DevNote's viewers. This
+    page's two prior reconciliations settled on the upstream widget instead,
+    because the local copy then on hand failed curvenote check; that copy is
+    not this one, plugins/vizarr/ is a later, shared fix, and it passes.
+
+    These viewers do not survive JATS conversion. The archived record of
+    this result, once one exists, is a static figure and the prose on
+    main.md, not an image here.
+- id: viewer-02
+  section: 'Interactive viewers'
+  text: |
+    RESOLVED on 2026-10-12: both stores are live, and the 2026-10-11 404s
+    were a v2 check against a v3 store. Both stores answer at zarr.json,
+    with 200. The 2026-10-11 check tested .zattrs, .zgroup and .zarray, the
+    Zarr v2 marker names. Both stores are Zarr v3, which uses zarr.json for
+    its group and array markers instead. Every path tried on 2026-10-11
+    answered 404 for that reason, even though the data was already there. A
+    pixel chunk fetched directly from E/12/0/s0/c/0/0/0/0/0 also returns 200;
+    the image data itself, not only the metadata, is reachable.
+
+    - https://data.nucleus.engineering/microscopy/nucleus-bnext-01/OP-20261006_endpoint-vescile-gel-MB_2026-10-06_12-23-15.511547.zarr
+    - https://data.nucleus.engineering/microscopy/nucleus-bnext-01/OP-20261006_endpoint-vescile-gel-MB-zstack-E15_2026-10-06_12-58-55.990402.zarr
+
+    Each store's zarr.json carries an OME-NGFF plate record. That record
+    states the well lists read earlier from the .parquet companions. The
+    "E12" store is a 4-row (D, E, F, G), 1-column (12) plate. All four
+    wells, including G12, exist as groups in the store. The "E15" store is
+    a 4-row, 4-column (14, 15, 16, 21) plate. All sixteen wells exist. The
+    well paths used by the viewers, <row>/<column>/0, are checked against
+    this record, not inferred from the .parquet alone as they were on
+    2026-10-11.
+
+    Each well's image group carries two channels, Brightfield and GFP, and
+    a multiscale pyramid with levels s0 through s4. The viewers render
+    against that data directly.
+- id: viewer-03
+  section: 'G12 — outer-solution-only control'
+  text: |
+    Narrowed on 2026-10-12: G12 exists in the store, and carries no
+    segmented objects in the parquet table. The store's own zarr.json lists
+    G12 as a well group, alongside D12, E12 and F12. The well is not
+    missing from the store. Its absence is only from the .parquet, the
+    per-object segmentation table. G12 is the outer-solution-only control,
+    so an empty segmentation table for it is the expected result, not a gap
+    in the data.

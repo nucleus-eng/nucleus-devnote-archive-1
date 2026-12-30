@@ -6,7 +6,7 @@ abstract: |
 
 # Overview
 
-The [Control Module](https://devnotes.nucleus.engineering/articles/clpxp-module-plan) of the [Developer Cell](https://devnotes.bnext.bio/articles/developer-cell-introduction) is dedicated to enabling precise, time-resolved control of protein expression within synthetic minimal systems, particularly those based on the PURE system. Please refer to [Control Module](https://devnotes.nucleus.engineering/articles/clpxp-module-plan) for Module overview and background information. 
+The [Control Module](https://devnotes.nucleus.engineering/articles/clpxp-module-plan) of the [Developer Cell](https://devnotes.nucleus.engineering/articles/developer-cell-introduction) is dedicated to enabling precise, time-resolved control of protein expression within synthetic minimal systems, particularly those based on the PURE system. Please refer to [Control Module](https://devnotes.nucleus.engineering/articles/clpxp-module-plan) for Module overview and background information. 
 
 :::{figure} ./general/control-module.png
 :name: fig:scheme

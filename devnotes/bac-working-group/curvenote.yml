@@ -7,7 +7,7 @@ project:
   banner: banner.webp
   venue:
     title: Nucleus
-  github: https://github.com/bnext-bio/nucleus-developer-notes
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/bac-working-group
   keywords:
     - Energy Regeneration
     - Synthetic Cell
@@ -16,7 +16,13 @@ project:
       - name: Energy Metabolism Working Group
   date: '2026-05-02'
   open_access: true
-  license: CC-BY-4.0
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   subject: Developer Note
   abbreviations:
     MyST: Markedly Structured Text
@@ -26,8 +32,7 @@ project:
     #  title: Lab Notebook Entry
   id: bac-working-group
   references:
-    devnotes:
-      url: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   thebe:
     binder:
       url: https://mybinder.org/
