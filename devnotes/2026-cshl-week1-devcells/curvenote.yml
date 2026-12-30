@@ -1,0 +1,65 @@
+version: 1
+project:
+  id: 8d8a3163-6bc7-495d-81da-ad6b45c952d8
+  doi: 10.63765/kmfc2276
+  title: "CSHL Synthetic Biology 2026 – Week 1 DevCells Module"
+  # The DevNote publishes under a collective name. The individual participants
+  # are listed at the end of main.md.
+  authors:
+  - name: CSHL Synthetic Biology 2026 – Week 1 DevCells Module
+    email: surendra@bnext.bio
+    corresponding: true
+    affiliations:
+    - name: CSHL Synthetic Biology Summer Course
+  keywords:
+    - PURExpress
+    - Synthetic cells
+    - DevCells
+  date: 2026-08-17
+  banner: banner.webp
+  thumbnail: figures/media/image5.png
+  toc:
+    - file: main.md
+    - file: experiments/20260722-groupC-purexpress-mscarlet/20260722-groupC-platereader-analysis.ipynb
+    - file: experiments/20260723-groupB-purexpress-degfp-and-syncell/20260723-groupB-platereader-analysis.ipynb
+    - file: experiments/20260723-groupB-purexpress-degfp-and-syncell/20260723-groupB-microscopy-analysis.ipynb
+    - file: experiments/20260724-groupA-syncell/20260724-groupA-microscopy-analysis.ipynb
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-cshl-week1-devcells
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
+  open_access: true
+  venue: Nucleus
+  subject: Developer Note
+  plugins:
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
+  jupyter: false
+  exports:
+    - format: meca
+      id: meca
+    - format: typst
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/887d3d9f7ae597794613c89e5650338a2542ece8.zip
+      article: main.md
+      output: 2026-cshl-week1-devcells.pdf
+      id: article
+  requirements:
+    - environment.yml
+  resources:
+    - figures/**/*
+    - experiments/**/*
+    - plasmids/**/*
+  downloads:
+    - id: article
+      title: Download Article PDF
+    - id: meca
+      title: Computational Archive
+      filename: 2026-cshl-week1-devcells.zip
+    - file: plasmids/pOpen-T7-deGFP.gb
+      title: pOpen-T7-deGFP Plasmid Sequence
+site:
+  template: article-theme
+  nav: []

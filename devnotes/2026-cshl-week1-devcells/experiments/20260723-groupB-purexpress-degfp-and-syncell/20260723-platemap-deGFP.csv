@@ -1,0 +1,16 @@
+Date,Experiment Name,Well,Name,Type
+20260723,GroupB:PURExpress + deGFP,B10,Participant 1: 3 nM pOpen-T7-deGFP (PURExpress),Sample
+20260723,GroupB:PURExpress + deGFP,B12,Participant 1: 3 nM pOpen-T7-deGFP (PURExpress),Sample
+20260723,GroupB:PURExpress + deGFP,B14,Participant 1: 3 nM pOpen-T7-deGFP (PURExpress),Sample
+20260723,GroupB:PURExpress + deGFP,D10,Participant 2: 3 nM pOpen-T7-deGFP (PURExpress),Sample
+20260723,GroupB:PURExpress + deGFP,D12,Participant 2: 3 nM pOpen-T7-deGFP (PURExpress),Sample
+20260723,GroupB:PURExpress + deGFP,D14,Participant 2: 3 nM pOpen-T7-deGFP (PURExpress),Sample
+20260723,GroupB:PURExpress + deGFP,F10,Participant 3: 3 nM pOpen-T7-deGFP (PURExpress),Sample
+20260723,GroupB:PURExpress + deGFP,F12,Participant 3: 3 nM pOpen-T7-deGFP (PURExpress),Sample
+20260723,GroupB:PURExpress + deGFP,F14,Participant 3: 3 nM pOpen-T7-deGFP (PURExpress),Sample
+20260723,GroupB:PURExpress + deGFP,H10,Participant 4: Negative Control w/o DNA (PURExpress),Sample
+20260723,GroupB:PURExpress + deGFP,H12,Participant 4: Negative Control w/o DNA (PURExpress),Sample
+20260723,GroupB:PURExpress + deGFP,H14,Participant 4: Negative Control w/o DNA (PURExpress),Sample
+20260723,GroupB:PURExpress + deGFP,J10,1 uM Fluorescein,Standard
+20260723,GroupB:PURExpress + deGFP,J12,1 uM Fluorescein,Standard
+20260723,GroupB:PURExpress + deGFP,J14,1 uM Fluorescein,Standard
