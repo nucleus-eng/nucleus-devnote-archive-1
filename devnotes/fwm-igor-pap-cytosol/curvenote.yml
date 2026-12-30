@@ -6,43 +6,36 @@ project:
   subtitle: "What it took to successfully deploy an AI scientist in compositional biology"
   description: "Deploying the IGOR Bayesian-optimization-backed AI co-scientist to optimize a pyruvate-acetate ATP-regeneration pathway in Cytosol cell-free protein synthesis"
   authors:
-    - name: Maxwell Shapiro
-      affiliations:
-        - fwm
-      orcid: 0009-0005-9580-0098
-      corresponding: false
-    - name: Margarita Khariton
-      affiliations:
-        - bnext
-      orcid: 0000-0002-7454-7442
-      corresponding: false
-    - name: Joseph Lozier
-      affiliations:
-        - fwm
-      orcid: 0009-0003-1646-8003
-      corresponding: false
-    - name: Ash Eldritch
-      affiliations:
-        - fwm
-      corresponding: false
-    - name: Anton Jackson-Smith
-      affiliations:
-        - bnext
-      orcid: 0000-0002-7334-3368
-      corresponding: false
-    - name: Scott C. Riggs
-      affiliations:
-        - fwm
-      email: scr@findwhatmatters.ai
-      orcid: 0009-0001-2514-1358
-      corresponding: true
-  affiliations:
-    - id: fwm
-      name: Find What Matters, Inc.
-      url: https://findwhatmatters.ai
-    - id: bnext
-      name: b.next
-      url: https://bnext.bio
+  - name: Maxwell Shapiro
+    orcid: 0009-0005-9580-0098
+    corresponding: false
+    affiliations:
+    - name: Find What Matters, Inc.
+  - name: Margarita Khariton
+    orcid: 0000-0002-7454-7442
+    corresponding: false
+    affiliations:
+    - name: b.next, San Francisco, CA
+  - name: Joseph Lozier
+    orcid: 0009-0003-1646-8003
+    corresponding: false
+    affiliations:
+    - name: Find What Matters, Inc.
+  - name: Ash Eldritch
+    corresponding: false
+    affiliations:
+    - name: Find What Matters, Inc.
+  - name: Anton Jackson-Smith
+    orcid: 0000-0002-7334-3368
+    corresponding: false
+    affiliations:
+    - name: b.next, San Francisco, CA
+  - name: Scott Riggs
+    email: scr@findwhatmatters.ai
+    orcid: 0009-0001-2514-1358
+    corresponding: true
+    affiliations:
+    - name: Find What Matters, Inc.
   keywords:
     - AI co-scientist
     - Bayesian optimization
@@ -86,13 +79,13 @@ project:
   venue: Nucleus
   subject: Developer Note
   plugins:
-    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/6e799352d6f6b11bec00e19f5657670645ac67d5/plugins/nucleus/nucleus.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
   jupyter: false
   exports:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/nucleus-eng/devnote-typst-template/archive/665dda03b8517769fbb2686892bde5cb1f7eb2f6.zip
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/f245183095aef414de5829097a17d5f8bea6c96e.zip
       article: main.md
       output: fwm-igor-pap-cytosol.pdf
       id: article
