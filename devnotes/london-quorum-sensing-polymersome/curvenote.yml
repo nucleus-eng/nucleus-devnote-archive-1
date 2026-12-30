@@ -25,7 +25,7 @@ project:
     CDK: cell development kit
   references:
     devnotes: https://devnotes.nucleus.engineering
-  date: '2026-01-10'
+  date: '2025-12-12'
   banner: banner.webp
   thumbnail: polymersome.jpg
   toc:

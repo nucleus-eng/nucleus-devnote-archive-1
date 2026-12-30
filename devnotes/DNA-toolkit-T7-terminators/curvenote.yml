@@ -20,7 +20,7 @@ project:
     - PURE
   references:
     devnotes: https://devnotes.nucleus.engineering
-  date: 2026-04-07
+  date: '2026-05-28'
   banner: banner.webp
   thumbnail: ./figures/T7_terminator_collection_in_PURE.png
   toc:

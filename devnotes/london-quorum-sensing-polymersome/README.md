@@ -8,7 +8,7 @@ Developed by: Julia Purrinos de Oliveira and Claudia Contini.
 
 ## How to cite
 
-Julia Purrinos de Oliveira and Claudia Contini, *Quorum Sensing Polymersome*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/london-m3-1.
+Julia Purrinos de Oliveira and Claudia Contini, *Quorum Sensing Polymersome*, *Nucleus Developer Note*, 2025, https://devnotes.nucleus.engineering/articles/london-m3-1.
 
 ## License
 

@@ -34,7 +34,7 @@ project:
   references:
     devnotes: https://devnotes.nucleus.engineering
   # Set an initial publisation date for the note
-  date: 2025-11-18
+  date: '2025-11-17'
   # Reference a specific thumbnail if you are not happy with the automatically selected one
   thumbnail: ./00-General/Thumbnail.png
   # A create a banner image for your publication, use this is a placeholder as a guide (webp or png)

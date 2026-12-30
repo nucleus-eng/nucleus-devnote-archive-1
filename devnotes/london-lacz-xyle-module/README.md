@@ -8,7 +8,7 @@ Developed by: Charlie Newell and Michael Booth.
 
 ## How to cite
 
-Charlie Newell and Michael Booth, *LacZ/XylE colour change module*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/london-m2-1.
+Charlie Newell and Michael Booth, *LacZ/XylE colour change module*, *Nucleus Developer Note*, 2025, https://devnotes.nucleus.engineering/articles/london-m2-1.
 
 ## License
 
