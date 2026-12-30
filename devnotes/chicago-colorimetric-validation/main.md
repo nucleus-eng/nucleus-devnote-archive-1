@@ -26,7 +26,7 @@ This module will reveal potential complications from the theophylline riboswitch
 :name: fig-schematic
 :width: 50%
 
-Multiple sensor and reporter combinations will be used to produce a unique colorimetric enzyme for each ligand :::
+Multiple sensor and reporter combinations will be used to produce a unique colorimetric enzyme for each ligand
 
 :::
 
