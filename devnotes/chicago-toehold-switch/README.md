@@ -8,7 +8,7 @@ Developed by: Samuel Chen, Sung-Won Hwang and Allen Liu.
 
 ## How to cite
 
-Samuel Chen, Sung-Won Hwang and Allen Liu, *Toehold switch-enabled translation regulation verified in Nucleus Cytosol*, *Nucleus Developer Note*, 2025, https://devnotes.nucleus.engineering/articles/chicago-m1-5-2.
+Samuel Chen, Sung-Won Hwang and Allen Liu, *Toehold switch-enabled translation regulation verified in Nucleus Cytosol*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/chicago-m1-5-2.
 
 ## License
 

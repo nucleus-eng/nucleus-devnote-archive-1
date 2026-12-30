@@ -8,7 +8,7 @@ Developed by: Cécile Chazot, Natalie Fisher and Simona Fine.
 
 ## How to cite
 
-Cécile Chazot, Natalie Fisher and Simona Fine, *Colorimetric Sensing Module Development Plan*, *Nucleus Developer Note*, 2025, https://devnotes.nucleus.engineering/articles/chicago-m2-1.
+Cécile Chazot, Natalie Fisher and Simona Fine, *Colorimetric Sensing Module Development Plan*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/chicago-m2-1.
 
 ## License
 

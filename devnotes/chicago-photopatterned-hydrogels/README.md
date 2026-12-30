@@ -8,7 +8,7 @@ Developed by: Ojaswita Pant.
 
 ## How to cite
 
-Ojaswita Pant, *Photopatterned Hydrogels with DevCells*, *Nucleus Developer Note*, 2025, https://doi.org/10.63765/kmpg4683.
+Ojaswita Pant, *Photopatterned Hydrogels with DevCells*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/kmpg4683.
 
 ## License
 

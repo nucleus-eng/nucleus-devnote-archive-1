@@ -8,7 +8,7 @@ Developed by: Madison Briggs, Maram Naji, Mary Kelly, Matthew Lucia, Natalie Fis
 
 ## How to cite
 
-Madison Briggs, Maram Naji, Mary Kelly, Matthew Lucia, Natalie Fisher, Ojaswita Pant, Samuel Chen, Allen Liu, Cécile Chazot, Danielle Tullman-Ercek, Julius Lucks, Neha Kamat and Ryan Truby, *Biochromatic Materials*, *Nucleus Developer Note*, 2025, https://devnotes.nucleus.engineering/articles/chicago-demo-1.
+Madison Briggs, Maram Naji, Mary Kelly, Matthew Lucia, Natalie Fisher, Ojaswita Pant, Samuel Chen, Allen Liu, Cécile Chazot, Danielle Tullman-Ercek, Julius Lucks, Neha Kamat and Ryan Truby, *Biochromatic Materials*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/chicago-demo-1.
 
 ## License
 
