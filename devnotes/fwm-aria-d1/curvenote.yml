@@ -7,11 +7,11 @@ project:
   - name: IGOR
     corresponding: false
     affiliations:
-    - name: Find What Matters
+    - name: Find What Matters, Inc.
   - name: b.next
     email: anton@bnext.bio
     corresponding: true
-  - name: FindWhatMatters
+  - name: Find What Matters
     email: scr@findwhatmatters.ai
     corresponding: true
   date: '2026-04-27'
