@@ -1,17 +1,18 @@
 version: 1
 project:
   id: 9e302e31-3dbb-494a-b8e3-5fc6d91ea941
+  doi: 10.63765/phyp3855
   title: 'Liposome encapsulation: A tractable and reproducible approach'
   authors:
-    - name: Chris Falcon
-      email: ccfalcon@calpoly.edu
-      affiliations:
-        - name: Department of Chemistry and Biochemistry, California Polytechnic State University, San Luis Obispo, CA, USA
-      corresponding: true
-    - name: Katie Drew
-      email: kdrew01@calpoly.edu
-      affiliations:
-        - name: Department of Chemistry and Biochemistry, California Polytechnic State University, San Luis Obispo, CA, USA
+  - name: Chris Falcon
+    email: ccfalcon@calpoly.edu
+    corresponding: true
+    affiliations:
+    - name: Department of Chemistry and Biochemistry, California Polytechnic State University, San Luis Obispo, CA
+  - name: Katie Drew
+    email: kdrew01@calpoly.edu
+    affiliations:
+    - name: Department of Chemistry and Biochemistry, California Polytechnic State University, San Luis Obispo, CA
   keywords:
     - liposome encapsulation
     - emulsion transfer
@@ -41,6 +42,7 @@ project:
   venue: Nucleus
   subject: Developer Note
   plugins:
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
   # No notebooks, so no live compute. This matches the archive.
     - https://raw.githubusercontent.com/nucleus-eng/devnote-template/6e799352d6f6b11bec00e19f5657670645ac67d5/plugins/nucleus/nucleus.mjs
   jupyter: false
@@ -48,7 +50,7 @@ project:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/nucleus-eng/devnote-typst-template/archive/665dda03b8517769fbb2686892bde5cb1f7eb2f6.zip
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/f245183095aef414de5829097a17d5f8bea6c96e.zip
       article: main.md
       output: liposome-encapsulation.pdf
       id: article

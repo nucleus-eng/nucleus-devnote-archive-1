@@ -4,17 +4,29 @@ project:
   title: 'London Exchange Meeting: Liposome Protocol Survey'
   authors:
     - name: London Exchange Meeting Participants
+      email: antonmolina@bnext.bio
+      corresponding: true
   date: 2026-04-27
   banner: banner.webp
   thumbnail: thumbnail.png
   toc:
     - file: main.md
   id: 019dcea0-91e3-78da-be6d-6450c2ff8308
+  doi: 10.63765/wgrh8666
   exports:
     - format: meca
       id: meca
+    - format: typst
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/f245183095aef414de5829097a17d5f8bea6c96e.zip
+      article: main.md
+      output: lipid-prep.pdf
+      id: article
   downloads:
+    - id: article
+      title: Download Article PDF
     - id: meca
       title: Computational Archive
       filename: lipid-prep.zip
+  plugins:
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
 
