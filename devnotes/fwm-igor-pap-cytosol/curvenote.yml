@@ -62,7 +62,7 @@ project:
     TPP: thiamine pyrophosphate
   references:
     devnotes: https://devnotes.nucleus.engineering
-  date: 2026-10-26
+  date: '2026-10-27'
   banner: banner.webp
   thumbnail: figures/contour_r1016_E17-thumbnail.png
   toc:

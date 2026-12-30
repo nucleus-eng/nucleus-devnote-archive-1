@@ -11,7 +11,7 @@ project:
       corresponding: true
       affiliations:
         - name: Nucleus Labs, San Francisco, CA
-  date: 2026-10-13
+  date: '2026-11-24'
   banner: banner-devcells.webp
   thumbnail: figures/fogplot-compare-0.png
   exports:
