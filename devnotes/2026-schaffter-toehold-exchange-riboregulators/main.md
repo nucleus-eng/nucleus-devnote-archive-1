@@ -28,9 +28,9 @@ template concentrations ({numref}`fig1`, left), protein expression strength
 can be controlled at the translational level by varying the length of an
 unstructured domain at the 5' end of the input strand (*d* domain). This
 unstructured domain serves as a standby site for the ribosome to bind to
-facilitate translation initiation after strand exchange ([](https://doi.org/10.1093/nar/gkt1168)), with increasing lengths increasing translation strength
+facilitate translation initiation after strand exchange ([](https://doi.org/10.1093/nar/gkt1139)), with increasing lengths increasing translation strength
 ({numref}`fig1`, right). Lengths beyond 20 bases are not predicted to provide
-additional benefit ([](https://doi.org/10.1093/nar/gkt1168)). Because the toehold exchange
+additional benefit ([](https://doi.org/10.1093/nar/gkt1139)). Because the toehold exchange
 mechanism is reversible ([](https://doi.org/10.1021/ja906987s)), protein expression can also be
 controlled by modulating the strength of the forward or reverse strand
 exchange reactions. Increasing the degree of complementarity between the
@@ -396,7 +396,7 @@ coding sequence. {numref}`tbl-pcr-overlap` shows how to set up the overlap exten
 
 ## Preparation of plasmid templates
 
-Methods for plasmid extraction can be found in [](https://doi.org/10.1021/ja906987s). Additional details
+Methods for plasmid extraction can be found in [](https://doi.org/10.1101/2025.09.25.678518). Additional details
 on best practices for DNA plasmid preparation for cell-free expression
 systems can be found in [](https://doi.org/10.1093/synbio/ysac015).
 
