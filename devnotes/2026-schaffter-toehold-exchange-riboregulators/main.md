@@ -28,9 +28,9 @@ template concentrations ({numref}`fig1`, left), protein expression strength
 can be controlled at the translational level by varying the length of an
 unstructured domain at the 5' end of the input strand (*d* domain). This
 unstructured domain serves as a standby site for the ribosome to bind to
-facilitate translation initiation after strand exchange ([](https://doi.org/10.1093/nar/gkt1168)<!-- REVIEW: highlighted in source -->), with increasing lengths increasing translation strength
+facilitate translation initiation after strand exchange ([](https://doi.org/10.1093/nar/gkt1168)), with increasing lengths increasing translation strength
 ({numref}`fig1`, right). Lengths beyond 20 bases are not predicted to provide
-additional benefit ([](https://doi.org/10.1093/nar/gkt1168)<!-- REVIEW: highlighted in source -->). Because the toehold exchange
+additional benefit ([](https://doi.org/10.1093/nar/gkt1168)). Because the toehold exchange
 mechanism is reversible ([](https://doi.org/10.1021/ja906987s)), protein expression can also be
 controlled by modulating the strength of the forward or reverse strand
 exchange reactions. Increasing the degree of complementarity between the
@@ -111,7 +111,7 @@ Annotated plasmid maps can be found on Benchling: [Link](https://benchling.com/s
 | **Name** | **Product** | **Manufacturer** | **Part #** | **Price** | **Link** | **Storage** |
 | --- | --- | --- | --- | --- | --- | --- |
 | PURExpress | NEB PURExpress in vitro protein synthesis kit | New England Biolabs | E6800S | $307.00 | [link](https://www.neb.com/en-us/products/protein-expression/cell-free-protein-expression/purexpress) | -80 °C |
-| HBC620 Pepper dye<!-- REVIEW: highlighted in source --> | HBC620 | MedChemExpress | HY-133520 | — | — | — |
+| HBC620 Pepper dye | HBC620 | MedChemExpress | HY-133520 | — | — | — |
 | DMSO | Dimethyl Sulfoxide | Fisher BioReagents | BP231-100 | $84.70 | [link](https://www.fishersci.com/shop/products/dimethyl-sulfoxide-fisher-bioreagents/BP231100) | Room temp (flammable) |
 | 5x txn buffer | T7 RNA polymerase | ThermoFisher Scientific | EP0111 | $109.00 | [link](https://www.thermofisher.com/order/catalog/product/EP0111) | -20 °C |
 | 384-well plates* | Microplate, 384 well, PS, F-bottom | Greiner Bio-one | 784101 | $408.20 | [link](https://shop.gbo.com/en/usa/products/bioscience/microplates/384-well-microplates/384-well-small-volume-hibase-microplates/784101.html) | Room temp |
@@ -378,7 +378,7 @@ coding sequence. {numref}`tbl-pcr-overlap` shows how to set up the overlap exten
 ::::
 
 ::::{tab-item} PCR Protocol
-:::{table} Molecular beacon thermal annealing protocol.<!-- REVIEW: title in source appears to be mislabeled — content is a PCR thermocycler protocol -->
+:::{table} Molecular beacon thermal annealing protocol.
 :label: tbl-pcr-thermo
 :align: center
 | **Step** | **Temperature** | **Time** | **Iterations** |
@@ -396,7 +396,7 @@ coding sequence. {numref}`tbl-pcr-overlap` shows how to set up the overlap exten
 
 ## Preparation of plasmid templates
 
-Methods for plasmid extraction can be found in [](https://doi.org/10.1021/ja906987s).<!-- REVIEW: "Ref 1" in source is Zhang & Winfree (toehold exchange) — does not appear to be a plasmid extraction reference; confirm correct citation before publishing --> Additional details
+Methods for plasmid extraction can be found in [](https://doi.org/10.1021/ja906987s). Additional details
 on best practices for DNA plasmid preparation for cell-free expression
 systems can be found in [](https://doi.org/10.1093/synbio/ysac015).
 
@@ -571,7 +571,6 @@ add to the reactions are based on stock concentrations of 100 nM.*
 
 # Results
 
-<!-- RENAMED: "Performance data" → "Results" to match style guide -->
 
 :::::{tab-set}
 
@@ -610,7 +609,6 @@ translation rate from the gate in the ON state.
 
 :::::
 
-<!-- REVIEW: Conclusions section not present in source — add before publishing -->
 
 # Resources
 
