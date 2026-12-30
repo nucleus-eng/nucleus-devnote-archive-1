@@ -8,14 +8,11 @@ project:
   description: "Adapting the ratiometric pH indicator BCECF to continuous, 24-hour kinetic pH tracking in myTXTL cell-free reactions"
   # Authors should have affiliations, emails and ORCIDs if available
   authors:
-    - name: David Garenne
-      email: david.garenne@hotmail.fr
-      affiliations:
-        - name: University of Minnesota
-          city: Minneapolis
-          state: Minnesota
-          country: USA
-      corresponding: true
+  - name: David Garenne
+    email: david.garenne@hotmail.fr
+    corresponding: true
+    affiliations:
+    - name: Noireaux Lab, University of Minnesota, Minneapolis, MN
   keywords:
     - pH sensor
     - BCECF
@@ -25,7 +22,7 @@ project:
     CDK: cell development kit
   references:
     devnotes: https://devnotes.nucleus.engineering
-  date: 2026-07-09
+  date: '2026-08-05'
   banner: banner.webp
   toc:
     - file: main.md
@@ -42,13 +39,13 @@ project:
   venue: Nucleus
   subject: Developer Note
   plugins:
-    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/6e799352d6f6b11bec00e19f5657670645ac67d5/plugins/nucleus/nucleus.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
   jupyter: true
   exports:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/nucleus-eng/devnote-typst-template/archive/665dda03b8517769fbb2686892bde5cb1f7eb2f6.zip
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/f245183095aef414de5829097a17d5f8bea6c96e.zip
       article: main.md
       output: bcecf-ph-sensor.pdf
       id: article

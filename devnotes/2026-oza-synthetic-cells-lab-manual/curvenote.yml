@@ -4,28 +4,28 @@ project:
   id: 118a7ada-92d1-448f-adc2-f19c2da16b16
   title: 'Synthetic Cells Course Lab Manual: Cell-free Gene Expression and Liposome Encapsulation'
   authors:
-    - name: Maia Grace Lambson
-      email: mlambson@calpoly.edu
-      affiliations:
-        - name: California Polytechnic State University, San Luis Obispo, CA, USA
-    - name: Clara Lillie
-      email: clillie@calpoly.edu
-      affiliations:
-        - name: California Polytechnic State University, San Luis Obispo, CA, USA
-    - name: Grace Nicole Montgomery
-      email: gnmontgo@calpoly.edu
-      affiliations:
-        - name: California Polytechnic State University, San Luis Obispo, CA, USA
-    - name: Sunayana Nguyen
-      email: snguy230@calpoly.edu
-      affiliations:
-        - name: California Polytechnic State University, San Luis Obispo, CA, USA
-    - name: Javin P Oza
-      email: joza@calpoly.edu
-      orcid: 0000-0002-2902-6939
-      affiliations:
-        - name: California Polytechnic State University, San Luis Obispo, CA, USA
-      corresponding: true
+  - name: Maia Grace Lambson
+    email: mlambson@calpoly.edu
+    affiliations:
+    - name: Oza Lab, California Polytechnic State University, San Luis Obispo, CA
+  - name: Clara Lillie
+    email: clillie@calpoly.edu
+    affiliations:
+    - name: Oza Lab, California Polytechnic State University, San Luis Obispo, CA
+  - name: Grace Nicole Montgomery
+    email: gnmontgo@calpoly.edu
+    affiliations:
+    - name: Oza Lab, California Polytechnic State University, San Luis Obispo, CA
+  - name: Sunayana Nguyen
+    email: snguy230@calpoly.edu
+    affiliations:
+    - name: Oza Lab, California Polytechnic State University, San Luis Obispo, CA
+  - name: Javin P Oza
+    email: joza@calpoly.edu
+    orcid: 0000-0002-2902-6939
+    corresponding: true
+    affiliations:
+    - name: Oza Lab, California Polytechnic State University, San Luis Obispo, CA
   keywords:
     - cell-free expression
     - liposome encapsulation
@@ -56,6 +56,7 @@ project:
   venue: Nucleus
   subject: Developer Note
   plugins:
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
   # No notebooks, so no live compute. This matches the archive.
     - https://raw.githubusercontent.com/nucleus-eng/devnote-template/6e799352d6f6b11bec00e19f5657670645ac67d5/plugins/nucleus/nucleus.mjs
   jupyter: false
@@ -63,7 +64,7 @@ project:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/nucleus-eng/devnote-typst-template/archive/665dda03b8517769fbb2686892bde5cb1f7eb2f6.zip
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/887d3d9f7ae597794613c89e5650338a2542ece8.zip
       article: main.md
       output: synthetic-cells-lab-manual.pdf
       id: article
