@@ -2,13 +2,13 @@
 
 # DNA toolkit - The T7 promoter collection
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/ggcg3882](https://doi.org/10.63765/ggcg3882).
 
 Developed by: Charlie Newell and Astrid Joergensen.
 
 ## How to cite
 
-Charlie Newell and Astrid Joergensen, *DNA toolkit - The T7 promoter collection*, *Nucleus Developer Note*, 2025, https://devnotes.nucleus.engineering/articles/t7-promoter.
+Charlie Newell and Astrid Joergensen, *DNA toolkit - The T7 promoter collection*, *Nucleus Developer Note*, 2025, https://doi.org/10.63765/ggcg3882.
 
 ## License
 

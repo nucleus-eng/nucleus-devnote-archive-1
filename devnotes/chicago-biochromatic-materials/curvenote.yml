@@ -1,6 +1,7 @@
 version: 1
 project:
   id: dd21c8ff-f44c-415c-83ee-8fc9ab9badc7
+  doi: 10.63765/murf8998
   title: Biochromatic Materials
   subtitle: Modular Integration of Developer Cells into Materials for Color Based Reporting
   description: Modular Integration of Developer Cells into Materials for Color Based Reporting

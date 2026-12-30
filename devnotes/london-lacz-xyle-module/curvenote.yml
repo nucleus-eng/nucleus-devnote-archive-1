@@ -1,6 +1,7 @@
 version: 1
 project:
   id: CN_London_planning_DevNote
+  doi: 10.63765/ufwn9662
   title: LacZ/XylE colour change module
   subtitle: A colorimetric readout in developer cells to enable the detection of bacteria.
   description: A synthetic cell-based platform to enable the detection of bacteria

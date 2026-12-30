@@ -2,6 +2,7 @@ version: 1
 project:
   # Update this to match `nucleus-devnote-core-<folder>` the folder should be `???`
   id: nucleus-devnote-core-07_bnext-onepot-pure-replication
+  doi: 10.63765/extc3462
   # Ensure your title is the same as in your `main.md`
   title: "Nucleus OnePot PURE Replication"
   subtitle: 

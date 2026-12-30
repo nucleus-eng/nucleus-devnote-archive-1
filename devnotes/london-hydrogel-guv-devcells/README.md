@@ -2,13 +2,13 @@
 
 # Hydrogel-Embedded GUV Developer Cells
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/awmr7966](https://doi.org/10.63765/awmr7966).
 
 Developed by: Ion Ioannou, Ignacio Gispert, James Hindley and Oscar Ces.
 
 ## How to cite
 
-Ion Ioannou, Ignacio Gispert, James Hindley and Oscar Ces, *Hydrogel-Embedded GUV Developer Cells*, *Nucleus Developer Note*, 2025, https://devnotes.nucleus.engineering/articles/london-m5-1.
+Ion Ioannou, Ignacio Gispert, James Hindley and Oscar Ces, *Hydrogel-Embedded GUV Developer Cells*, *Nucleus Developer Note*, 2025, https://doi.org/10.63765/awmr7966.
 
 ## License
 

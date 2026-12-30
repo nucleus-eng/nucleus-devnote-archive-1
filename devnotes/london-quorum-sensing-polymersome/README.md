@@ -2,13 +2,13 @@
 
 # Quorum Sensing Polymersome
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/urtc9332](https://doi.org/10.63765/urtc9332).
 
 Developed by: Julia Purrinos de Oliveira and Claudia Contini.
 
 ## How to cite
 
-Julia Purrinos de Oliveira and Claudia Contini, *Quorum Sensing Polymersome*, *Nucleus Developer Note*, 2025, https://devnotes.nucleus.engineering/articles/london-m3-1.
+Julia Purrinos de Oliveira and Claudia Contini, *Quorum Sensing Polymersome*, *Nucleus Developer Note*, 2025, https://doi.org/10.63765/urtc9332.
 
 ## License
 

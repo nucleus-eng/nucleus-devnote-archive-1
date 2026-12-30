@@ -1,6 +1,7 @@
 version: 1
 project:
   id: mphr-sensing-module
+  doi: 10.63765/nfeh4742
   title: "MphR Sensing Module"
   subtitle: "A cell-free macrolide biosensor built on the MphR allosteric transcription factor in the ROSALIND system"
   description: "Cell-free macrolide biosensor using the MphR allosteric transcription factor in the ROSALIND in vitro transcription system"

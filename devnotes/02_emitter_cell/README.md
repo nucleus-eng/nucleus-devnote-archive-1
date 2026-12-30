@@ -2,13 +2,13 @@
 
 # IV-HSL Emitter Cell
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/uera5559](https://doi.org/10.63765/uera5559).
 
 Developed by: Yen-Yu Hsu.
 
 ## How to cite
 
-Yen-Yu Hsu, *IV-HSL Emitter Cell*, *Nucleus Developer Note*, 2025, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/02_emitter_cell.
+Yen-Yu Hsu, *IV-HSL Emitter Cell*, *Nucleus Developer Note*, 2025, https://doi.org/10.63765/uera5559.
 
 ## License
 

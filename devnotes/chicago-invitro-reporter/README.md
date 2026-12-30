@@ -2,13 +2,13 @@
 
 # In Vitro Reporter Validation
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/kady6764](https://doi.org/10.63765/kady6764).
 
 Developed by: Matthew Lucia.
 
 ## How to cite
 
-Matthew Lucia, *In Vitro Reporter Validation*, *Nucleus Developer Note*, 2025, https://devnotes.nucleus.engineering/articles/chicago-m1-4-1.
+Matthew Lucia, *In Vitro Reporter Validation*, *Nucleus Developer Note*, 2025, https://doi.org/10.63765/kady6764.
 
 ## License
 

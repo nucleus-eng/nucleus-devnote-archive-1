@@ -2,13 +2,13 @@
 
 # Environmentally Responsive Materials via Integration of DevCells
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/mcdw7767](https://doi.org/10.63765/mcdw7767).
 
 Developed by: Madison Briggs.
 
 ## How to cite
 
-Madison Briggs, *Environmentally Responsive Materials via Integration of DevCells*, *Nucleus Developer Note*, 2025, https://devnotes.nucleus.engineering/articles/chicago-m1-2-1.
+Madison Briggs, *Environmentally Responsive Materials via Integration of DevCells*, *Nucleus Developer Note*, 2025, https://doi.org/10.63765/mcdw7767.
 
 ## License
 

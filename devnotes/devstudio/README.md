@@ -2,13 +2,13 @@
 
 # Developer Studio
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/ckdh2843](https://doi.org/10.63765/ckdh2843).
 
 Developed by: Developer Studio Workshop Participants.
 
 ## How to cite
 
-Developer Studio Workshop Participants, *Developer Studio*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/devstudio.
+Developer Studio Workshop Participants, *Developer Studio*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/ckdh2843.
 
 ## License
 

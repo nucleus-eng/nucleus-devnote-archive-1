@@ -1,6 +1,7 @@
 version: 1
 project:
   id: II9a7f1e82-58ea-42a8-896c-7312b3538ef6
+  doi: 10.63765/awmr7966
   title: Hydrogel-Embedded GUV Developer Cells
   subtitle: Hydrogel embedded lipid-based GUVs for stable encapsulation and functional protein expression
   description: This module creates hydrogel-embedded, lipid-based GUV “developer cells” that can stably

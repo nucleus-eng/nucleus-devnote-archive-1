@@ -1,6 +1,7 @@
 version: 1
 project:
   id: sjcliulab01
+  doi: 10.63765/nprj6472
   title: Toehold switch-enabled translation regulation verified in Nucleus Cytosol
   subtitle: Preliminary testing for pH-responsive DevCell.
   description: Preliminary testing for pH-responsive DevCell.
