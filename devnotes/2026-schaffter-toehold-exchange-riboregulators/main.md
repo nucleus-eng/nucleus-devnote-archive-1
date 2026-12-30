@@ -378,7 +378,7 @@ coding sequence. {numref}`tbl-pcr-overlap` shows how to set up the overlap exten
 ::::
 
 ::::{tab-item} PCR Protocol
-:::{table} Molecular beacon thermal annealing protocol.
+:::{table} PCR thermocycler protocol.
 :label: tbl-pcr-thermo
 :align: center
 | **Step** | **Temperature** | **Time** | **Iterations** |
