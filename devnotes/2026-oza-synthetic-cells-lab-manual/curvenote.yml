@@ -64,7 +64,7 @@ project:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/nucleus-eng/devnote-typst-template/archive/f245183095aef414de5829097a17d5f8bea6c96e.zip
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/887d3d9f7ae597794613c89e5650338a2542ece8.zip
       article: main.md
       output: synthetic-cells-lab-manual.pdf
       id: article
