@@ -2,17 +2,17 @@
 
 # Combining Class I & Class II PPK2 in Synthetic Cells
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/cuxg2285](https://doi.org/10.63765/cuxg2285).
 
 Developed by: Jillian Yujuico and Zach Peterson.
 
 ## How to cite
 
-Jillian Yujuico and Zach Peterson, *Combining Class I & Class II PPK2 in Synthetic Cells*, *Nucleus Developer Note*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-yujuico-peterson-ppk2-classes.
+Jillian Yujuico and Zach Peterson, *Combining Class I & Class II PPK2 in Synthetic Cells*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/cuxg2285.
 
 ## License
 
-The content of this DevNote is released under [CERN-OHL-P-2.0](https://spdx.org/licenses/CERN-OHL-P-2.0.html). Code is released under [MIT](https://opensource.org/license/mit). The license is recorded in `license` in `curvenote.yml`. See the [Nucleus license page](https://docs.nucleus.engineering/about/license/) for what each license covers.
+The designs in this DevNote are released under [CERN-OHL-P-2.0](https://spdx.org/licenses/CERN-OHL-P-2.0.html). Its text, figures and data are released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). Code is released under [MIT](https://opensource.org/license/mit). The license is recorded in `license` in `curvenote.yml`. See the [Nucleus license page](https://docs.nucleus.engineering/about/license/) for what each license covers.
 
 ## About DevNotes
 

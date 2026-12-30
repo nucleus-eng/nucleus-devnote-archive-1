@@ -2,17 +2,17 @@
 
 # Supplementation and Encapsulation of PPK2 Enzymes in PURExpress Systems
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/vttj6349](https://doi.org/10.63765/vttj6349).
 
 Developed by: Sunayana Nguyen.
 
 ## How to cite
 
-Sunayana Nguyen, *Supplementation and Encapsulation of PPK2 Enzymes in PURExpress Systems*, *Nucleus Developer Note*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/2026-nguyen-ppk2-purexpress.
+Sunayana Nguyen, *Supplementation and Encapsulation of PPK2 Enzymes in PURExpress Systems*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/vttj6349.
 
 ## License
 
-The content of this DevNote is released under [CERN-OHL-P-2.0](https://spdx.org/licenses/CERN-OHL-P-2.0.html). Code is released under [MIT](https://opensource.org/license/mit). The license is recorded in `license` in `curvenote.yml`. See the [Nucleus license page](https://docs.nucleus.engineering/about/license/) for what each license covers.
+The designs in this DevNote are released under [CERN-OHL-P-2.0](https://spdx.org/licenses/CERN-OHL-P-2.0.html). Its text, figures and data are released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). Code is released under [MIT](https://opensource.org/license/mit). The license is recorded in `license` in `curvenote.yml`. See the [Nucleus license page](https://docs.nucleus.engineering/about/license/) for what each license covers.
 
 ## About DevNotes
 

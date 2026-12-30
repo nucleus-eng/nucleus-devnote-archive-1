@@ -2,13 +2,13 @@
 
 # Energy Metabolism Working Group at Build-a-Cell #15
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/edyy5294](https://doi.org/10.63765/edyy5294).
 
 Developed by: Energy Metabolism Working Group.
 
 ## How to cite
 
-Energy Metabolism Working Group, *Energy Metabolism Working Group at Build-a-Cell #15*, *Nucleus Developer Note*, 2026, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/bac-working-group.
+Energy Metabolism Working Group, *Energy Metabolism Working Group at Build-a-Cell #15*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/edyy5294.
 
 ## License
 
