@@ -14,7 +14,7 @@ project:
   - name: FindWhatMatters
     email: scr@findwhatmatters.ai
     corresponding: true
-  date: 2026-04-26
+  date: '2026-04-27'
   banner: aria.webp
   thumbnail: thumbnail-2.png
   venue: Nucleus

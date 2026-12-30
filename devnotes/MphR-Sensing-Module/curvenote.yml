@@ -24,7 +24,7 @@ project:
     MEF: micromolar equivalent fluorescein
   references:
     devnotes: https://devnotes.nucleus.engineering
-  date: 2024-08-05
+  date: '2024-07-30'
   banner: banner.webp
   toc:
     - file: main.md

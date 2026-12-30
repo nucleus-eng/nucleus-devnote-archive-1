@@ -23,7 +23,7 @@ project:
     PURE: Protein synthesis Using Recombinant Elements, our base cytosol for compositional biology.
   references:
     devnotes: https://devnotes.nucleus.engineering
-  date: 2026-03-23
+  date: '2026-03-24'
   banner: aria.webp
   thumbnail: figures/viz-03-sigmoid_rate-1-h-vs-sigmoid_steady_state-ng-ul.png
   toc:
