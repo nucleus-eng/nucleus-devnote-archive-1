@@ -4,6 +4,8 @@ project:
   title: 'London Exchange Meeting: Liposome Protocol Survey'
   authors:
     - name: London Exchange Meeting Participants
+      email: antonmolina@bnext.bio
+      corresponding: true
   date: 2026-04-27
   banner: banner.webp
   thumbnail: thumbnail.png
