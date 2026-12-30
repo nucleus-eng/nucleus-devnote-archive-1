@@ -168,7 +168,7 @@ project:
     #     city: San Francisco
     #     state: CA
     #     country: USA
-  date: 2025-12-19
+  date: '2026-08-06'
   keywords:
     - DevCells
     - Workshop

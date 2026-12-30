@@ -8,7 +8,7 @@ Developed by: DevCells Kickoff Workshop.
 
 ## How to cite
 
-DevCells Kickoff Workshop, *DevCells: Kickoff Workshop*, *Nucleus Developer Note*, 2025, https://doi.org/10.63765/tvup9589.
+DevCells Kickoff Workshop, *DevCells: Kickoff Workshop*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/tvup9589.
 
 ## License
 
