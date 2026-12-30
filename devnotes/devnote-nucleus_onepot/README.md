@@ -1,11 +1,19 @@
-# Devnote template
+<!-- Generated from curvenote.yml by scripts/generate-devnote-readme.py. Edit curvenote.yml, not this file. -->
 
-This repository contains the files used in the Devnote guide before writing a Devnote with your own work.
+# Nucleus OnePot PURE Replication
 
-The goals of the quickstart guide are:
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
 
-Verify that your installs work
-Improve the frontmatter, to add authors, affiliations and other metadata
-Export the paper as a PDF, Word document, and LaTeX files
-Integrate a Jupyter Notebook output into our paper, to improve reproducibility
-Publish a website of with our work 🚀
+Developed by: Anton Molina and Anton Jackson-Smith.
+
+## How to cite
+
+Anton Molina and Anton Jackson-Smith, *Nucleus OnePot PURE Replication*, *Nucleus Developer Note*, 2025, https://devnotes.nucleus.engineering/articles/onepot-pure-replication.
+
+## License
+
+The designs in this DevNote are released under [CERN-OHL-P-2.0](https://spdx.org/licenses/CERN-OHL-P-2.0.html). Its text, figures and data are released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). Code is released under [MIT](https://opensource.org/license/mit). The license is recorded in `license` in `curvenote.yml`. See the [Nucleus license page](https://docs.nucleus.engineering/about/license/) for what each license covers.
+
+## About DevNotes
+
+[Developer Notes](https://devnotes.nucleus.engineering/) represent work done by the Nucleus community. For how to write one, and for contributors and contact details, see the [Nucleus documentation](https://docs.nucleus.engineering/). Questions: build@bnext.bio.

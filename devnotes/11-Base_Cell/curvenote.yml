@@ -1,6 +1,6 @@
 version: 1
 project:
-  # doi: 
+  doi: 10.63765/ekhu6965
   # Update this to match `nucleus-devnote-core-<folder>` the folder should be `???`
   id: nucleus-devnote-core-Base_Cell
   # Ensure your title is the same as in your `main.md`
@@ -9,16 +9,12 @@ project:
   description: "Evaluation of Nucleus Base Cell Through deGFP Expression" 
   # Authors should have affiliations, emails and ORCIDs if available
   authors:
-    - name: Surendra Yadav
-      email: surendra@bnext.bio
-      orcid: 0009-0009-5630-957X
-      affiliations:
-        - name: b.next, San Francisco, California, 94107, USA
-          city: San Francisco
-          state: California
-          postal_code: 94107
-          country: USA
-      corresponding: true
+  - name: Surendra Yadav
+    email: surendra@bnext.bio
+    orcid: 0009-0009-5630-957X
+    corresponding: true
+    affiliations:
+    - name: b.next, San Francisco, CA
   keywords:
     - Cytosol
     - PURE
@@ -30,7 +26,7 @@ project:
     CDK: cell development kit
   # Add specs here for any additional content you want to cross reference
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   # Set an initial publisation date for the note
   date: 2025-12-19
   # Reference a specific thumbnail if you are not happy with the automatically selected one
@@ -41,20 +37,26 @@ project:
   toc:
     - file: main.md
   # The rest of the information shouldn't be modified
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/11-Base_Cell
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
   plugins:
-    - lorem.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
   # compute configuration, see: https://curvenote.com/docs/publish/live-compute#configuration-via-frontmatter
   jupyter: true
   exports:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/curvenote-templates/bnext.git
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/f245183095aef414de5829097a17d5f8bea6c96e.zip
       article: main.md
       output: devnote.pdf
       id: article
