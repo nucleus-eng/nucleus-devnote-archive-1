@@ -9,27 +9,21 @@ project:
 
     CPRG-loaded LUVs across a pH 7.6 and a pH 6.3 arm, read by microscopy.
   authors:
-    - name: Sung-Won Hwang
-      orcid: 0000-0003-1686-7090
-      email: sungwonh@umich.edu
-      affiliations:
-        - umich
-    - name: Samuel Chen
-      orcid: 0000-0001-8501-7175
-      email: samjchen@umich.edu
-      affiliations:
-        - umich
-    - name: Allen P. Liu
-      orcid: 0000-0002-0309-7018
-      email: allenliu@umich.edu
-      affiliations:
-        - umich
-  affiliations:
-    - id: umich
-      name: University of Michigan
-      city: Ann Arbor
-      region: Michigan
-      country: USA
+  - name: Sung-Won Hwang
+    email: sungwonh@umich.edu
+    orcid: 0000-0003-1686-7090
+    affiliations:
+    - name: Liu Lab, University of Michigan, Ann Arbor, MI
+  - name: Samuel Chen
+    email: samjchen@umich.edu
+    orcid: 0000-0001-8501-7175
+    affiliations:
+    - name: Liu Lab, University of Michigan, Ann Arbor, MI
+  - name: Allen Liu
+    email: allenliu@umich.edu
+    orcid: 0000-0002-0309-7018
+    affiliations:
+    - name: Liu Lab, University of Michigan, Ann Arbor, MI
   date: '2026-10-12'
   github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/devnote-20261011-ph-sensor-in-solution
   open_access: true
@@ -44,7 +38,7 @@ project:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/nucleus-eng/devnote-typst-template/archive/8838b0d3feacc04420a926f0d53021b64acb27a1.zip
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/f245183095aef414de5829097a17d5f8bea6c96e.zip
       article: main.md
       output: devnote-20261011-ph-sensor-in-solution.pdf
       id: article
@@ -55,7 +49,7 @@ project:
       title: Computational Archive
       filename: devnote-20261011-ph-sensor-in-solution.zip
   plugins:
-    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/6e799352d6f6b11bec00e19f5657670645ac67d5/plugins/nucleus/nucleus.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
   toc:
     - file: main.md
     - file: viewers.md

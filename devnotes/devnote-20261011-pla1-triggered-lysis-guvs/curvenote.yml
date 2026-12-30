@@ -21,19 +21,16 @@ project:
   # affiliation are carried from that DevNote's curvenote.yml, where she
   # supplied them herself.
   authors:
-    - name: Mary Kelly
-      email: marykelly2026@u.northwestern.edu
-      affiliations:
-        - affiliations-curvenote-generated-uid-0
-      id: contributors-curvenote-generated-uid-0
-    - name: Ojaswita Pant
-      email: ojaswitapant2029@u.northwestern.edu
-      affiliations:
-        - affiliations-curvenote-generated-uid-0
-      id: contributors-curvenote-generated-uid-1
-  affiliations:
-    - id: affiliations-curvenote-generated-uid-0
-      name: Northwestern University
+  - name: Mary Kelly
+    email: marykelly2026@u.northwestern.edu
+    orcid: 0000-0001-6222-6281
+    affiliations:
+    - name: Kamat Lab, Northwestern University, Evanston, IL
+  - name: Ojaswita Pant
+    email: ojaswitapant2029@u.northwestern.edu
+    orcid: 0009-0001-2868-4307
+    affiliations:
+    - name: Truby Lab, Northwestern University, Evanston, IL
   # The source Doc is dated 2026-10-11 and does not separately date the
   # experiment it reports.
   date: '2026-10-12'
@@ -50,7 +47,7 @@ project:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/nucleus-eng/devnote-typst-template/archive/8838b0d3feacc04420a926f0d53021b64acb27a1.zip
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/f245183095aef414de5829097a17d5f8bea6c96e.zip
       article: main.md
       output: devnote-20261011-pla1-triggered-lysis-guvs.pdf
       id: article
@@ -63,7 +60,7 @@ project:
   toc:
     - file: main.md
   plugins:
-    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/6e799352d6f6b11bec00e19f5657670645ac67d5/plugins/nucleus/nucleus.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
   resources:
     - banner-devcells.webp
     - figures/**

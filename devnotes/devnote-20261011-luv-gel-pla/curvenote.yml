@@ -22,24 +22,16 @@ project:
   # domain, so that earlier REVIEW flag is cleared.
   # REVIEW: no ORCID is recorded for either author.
   authors:
-    - name: Ojaswita Pant
-      email: ojaswitapant2029@u.northwestern.edu
-      affiliations:
-        - northwestern
-      id: contributors-curvenote-generated-uid-0
-    - name: Manuel Bibrowski
-      email: manuel.bibrowski25@imperial.ac.uk
-      affiliations:
-        - imperial
-      id: contributors-curvenote-generated-uid-1
-  affiliations:
-    - id: northwestern
-      name: Northwestern University
-      country: United States
-    - id: imperial
-      name: Imperial College London
-      city: London
-      country: United Kingdom
+  - name: Ojaswita Pant
+    email: ojaswitapant2029@u.northwestern.edu
+    orcid: 0009-0001-2868-4307
+    affiliations:
+    - name: Truby Lab, Northwestern University, Evanston, IL
+  - name: Manuel Bibrowski
+    email: manuel.bibrowski25@imperial.ac.uk
+    orcid: 0009-0002-8330-0692
+    affiliations:
+    - name: Elani Lab, Imperial College London, London, UK
   # No date is stated in the source. Four source values now disagree: the Log
   # folder reads OP-20261001, the three plate reader files read 20260930, the
   # platemap rows read 2/10/2026, and the data file behind the results figure
@@ -60,7 +52,7 @@ project:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/nucleus-eng/devnote-typst-template/archive/8838b0d3feacc04420a926f0d53021b64acb27a1.zip
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/f245183095aef414de5829097a17d5f8bea6c96e.zip
       article: main.md
       output: devnote-20261011-luv-gel-pla.pdf
       id: article
@@ -71,7 +63,7 @@ project:
       title: Computational Archive
       filename: devnote-20261011-luv-gel-pla.zip
   plugins:
-    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/6e799352d6f6b11bec00e19f5657670645ac67d5/plugins/nucleus/nucleus.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
   toc:
     - file: main.md
     - file: viewers.md
