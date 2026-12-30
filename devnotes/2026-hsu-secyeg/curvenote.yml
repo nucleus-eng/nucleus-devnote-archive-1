@@ -37,15 +37,13 @@ project:
   venue: Nucleus
   subject: Developer Note
   plugins:
-    - lorem.mjs
-    - ../../plugins/typst-grid/typst-grid.mjs
-    - ../../plugins/typst-fallbacks/typst-fallbacks.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
   jupyter: true
   exports:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/nucleus-eng/devnote-typst-template.git
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/f245183095aef414de5829097a17d5f8bea6c96e.zip
       article: main.md
       output: secyeg-module.pdf
       number: yh-20260612-01

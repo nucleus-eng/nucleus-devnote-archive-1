@@ -80,7 +80,11 @@ def render(folder):
     code = lic_id(lic.get("code")) if isinstance(lic, dict) else None
     if not content:
         raise SystemExit(f"{folder}: no license in curvenote.yml; refusing to write a license declaration")
-    lic_lines = [f"The content of this DevNote is released under {lic_link(content)}."]
+    if content == "CERN-OHL-P-2.0":
+        lic_lines = [f"The designs in this DevNote are released under {lic_link(content)}. "
+                     f"Its text, figures and data are released under {lic_link('CC-BY-4.0')}."]
+    else:
+        lic_lines = [f"The content of this DevNote is released under {lic_link(content)}."]
     if code:
         lic_lines.append(f"Code is released under {lic_link(code)}.")
     lic_lines.append(f"The license is recorded in `license` in `curvenote.yml`. "
