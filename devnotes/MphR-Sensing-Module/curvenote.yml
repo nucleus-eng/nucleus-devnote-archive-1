@@ -4,11 +4,10 @@ project:
   title: "MphR Sensing Module"
   subtitle: "A cell-free macrolide biosensor built on the MphR allosteric transcription factor in the ROSALIND system"
   description: "Cell-free macrolide biosensor using the MphR allosteric transcription factor in the ROSALIND in vitro transcription system"
-  # TODO: no individual author/contact was credited in the source material,
-  # only the organization below. Supply a corresponding author email before
-  # this passes `curvenote check`.
   authors:
   - name: Stemloop
+    email: khalid@stemloop.com
+    corresponding: true
     affiliations:
     - name: Stemloop
   keywords:
