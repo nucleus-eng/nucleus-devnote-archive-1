@@ -12,7 +12,7 @@ Yemo Ku, *MTHFS - an Unexpected Enzyme in PURE*, *Nucleus Developer Note*, 2025,
 
 ## License
 
-The content of this DevNote is released under [CERN-OHL-P-2.0](https://spdx.org/licenses/CERN-OHL-P-2.0.html). Code is released under [MIT](https://opensource.org/license/mit). The license is recorded in `license` in `curvenote.yml`. See the [Nucleus license page](https://docs.nucleus.engineering/about/license/) for what each license covers.
+The designs in this DevNote are released under [CERN-OHL-P-2.0](https://spdx.org/licenses/CERN-OHL-P-2.0.html). Its text, figures and data are released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). Code is released under [MIT](https://opensource.org/license/mit). The license is recorded in `license` in `curvenote.yml`. See the [Nucleus license page](https://docs.nucleus.engineering/about/license/) for what each license covers.
 
 ## About DevNotes
 

@@ -55,17 +55,17 @@ project:
   venue: Nucleus
   subject: Developer Note
   plugins:
-    - lorem.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
   # compute configuration, see: https://curvenote.com/docs/publish/live-compute#configuration-via-frontmatter
   jupyter: true
   exports:
     - format: meca
       id: meca
-    # - format: typst
-    #   template: https://github.com/curvenote-templates/bnext.git
-    #   article: main.md
-    #   output: bnext-template.pdf
-    #   id: article
+    - format: typst
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/f245183095aef414de5829097a17d5f8bea6c96e.zip
+      article: main.md
+      output: devnote-nucleus_onepot.pdf
+      id: article
   requirements:
     - environment.yml
   resources:
@@ -74,6 +74,8 @@ project:
     - figures/**/*
     - general/**/*
   downloads:
+    - id: article
+      title: Download Article PDF
     - id: meca
       title: Computational Archive
       filename: nucleus-onepot-pure-replication.zip
