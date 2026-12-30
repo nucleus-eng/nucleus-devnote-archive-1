@@ -2,13 +2,13 @@
 
 # Nucleus Base Cell Testing
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/ekhu6965](https://doi.org/10.63765/ekhu6965).
 
 Developed by: Surendra Yadav.
 
 ## How to cite
 
-Surendra Yadav, *Nucleus Base Cell Testing*, *Nucleus Developer Note*, 2025, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/11-Base_Cell.
+Surendra Yadav, *Nucleus Base Cell Testing*, *Nucleus Developer Note*, 2025, https://doi.org/10.63765/ekhu6965.
 
 ## License
 

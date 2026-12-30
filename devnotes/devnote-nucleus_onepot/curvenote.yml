@@ -9,7 +9,7 @@ project:
   # Authors should have affiliations, emails and ORCIDs if available
   authors:
   - name: Anton Molina
-    email: molina@bnext.bio
+    email: antonmolina@bnext.bio
     orcid: 0000-0002-7253-2714
     corresponding: true
     affiliations:
