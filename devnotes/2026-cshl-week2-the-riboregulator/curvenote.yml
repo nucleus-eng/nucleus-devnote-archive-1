@@ -6,21 +6,21 @@ project:
   subtitle: "CSHL Synthetic Biology 2026"
   description: "A TetR-based aTc biosensor coupled to a toehold exchange riboregulator is tested in Nucleus Cytosol, first in bulk PURExpress reactions and then encapsulated in Developer Cells."
   authors:
-    - name: Samuel W. Schaffter
-      email: samuel.schaffter@nist.gov
-      orcid: 0000-0002-7259-7374
-      affiliations:
-        - name: NIST
-      corresponding: true
-    - name: Samuel Chen
-      email: samjchen@umich.edu
-      orcid: 0000-0001-8501-7175
-      affiliations:
-        - name: University of Michigan
-      corresponding: true
-    - name: CSHL Week 2 Participants
-      affiliations:
-        - name: CSHL Synthetic Biology Summer Course
+  - name: Samuel W. Schaffter
+    email: samuel.schaffter@nist.gov
+    orcid: 0000-0002-7259-7374
+    corresponding: true
+    affiliations:
+    - name: Cellular Engineering Group, National Institute of Standards and Technology, Gaithersburg, MD
+  - name: Samuel Chen
+    email: samjchen@umich.edu
+    orcid: 0000-0001-8501-7175
+    corresponding: true
+    affiliations:
+    - name: Liu Lab, University of Michigan, Ann Arbor, MI
+  - name: CSHL Week 2 Participants
+    affiliations:
+    - name: CSHL Synthetic Biology Summer Course
   keywords:
     - TetR biosensor
     - Toehold exchange riboregulator
@@ -65,7 +65,7 @@ project:
     - format: meca
       id: meca
     - format: typst
-      template: https://github.com/nucleus-eng/devnote-typst-template/archive/eac2f74e4089581aad0ef4c8ae02e6ab07e97e05.zip
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/6f2012a388f5c9bdaf01562b0167e0593bd832db.zip
       article: main.md
       output: 2026-cshl-week2-the-riboregulator.pdf
       id: article
