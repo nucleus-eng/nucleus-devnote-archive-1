@@ -4,11 +4,11 @@
 
 This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/fjef7335](https://doi.org/10.63765/fjef7335).
 
-Developed by: IGOR, b.next and Find What Matters.
+Developed by: b.next, Find What Matters and IGOR.
 
 ## How to cite
 
-IGOR, b.next and Find What Matters, *AI Scientist: Base Module Report*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/fjef7335.
+b.next, Find What Matters and IGOR, *AI Scientist: Base Module Report*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/fjef7335.
 
 ## License
 
