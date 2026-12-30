@@ -1,45 +1,47 @@
 version: 1
 project:
   id: ojaswitapant
+  doi: 10.63765/kmpg4683
   title: "Photopatterned Hydrogels with DevCells"
   description: Design, manufacture, and characterize our biosensing material platforms that house DevCells
   authors:
-  - nameParsed:
-      literal: Ojaswita Pant
-      given: Ojaswita
-      family: Pant
-    name: Ojaswita Pant
+  - name: Ojaswita Pant
+    email: ojaswitapant2029@u.northwestern.edu
     orcid: 0009-0001-2868-4307
     corresponding: true
-    email: ojaswitapant2029@u.northwestern.edu
     affiliations:
-    - affiliations-curvenote-generated-uid-0
-    id: contributors-curvenote-generated-uid-0
+    - name: Truby Lab, Northwestern University, Evanston, IL
   abbreviations:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
-  date: '2025-12-11'
+    devnotes: https://devnotes.nucleus.engineering
+  date: '2026-05-07'
   banner: devcells.webp
   toc:
   - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/chicago-photopatterned-hydrogels
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
   plugins:
-  - lorem.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
   jupyter: true
   exports:
-  - format: meca
-    id: meca
-  - format: typst
-    template: https://github.com/curvenote-templates/bnext.git
-    article: main.md
-    output: photopatterned-hydrogels.pdf
-    id: article
+    - format: meca
+      id: meca
+    - format: typst
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/f245183095aef414de5829097a17d5f8bea6c96e.zip
+      article: main.md
+      output: photopatterned-hydrogels.pdf
+      id: article
   requirements:
   - environment.yml
   resources:

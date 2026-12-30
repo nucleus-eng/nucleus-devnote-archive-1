@@ -1,40 +1,47 @@
 version: 1
 project:
   id: 019d643c-63e8-74f3-a5f6-ae8d29175383
+  doi: 10.63765/ummp2446
   title: 'Double emulsion optimization: inner solution, lipid concentration, and composition'
   authors:
   - name: Mary Kelly
+    email: marykelly2026@u.northwestern.edu
     orcid: 0000-0001-6222-6281
-    email: mary.kelly@example.com
     corresponding: true
     affiliations:
-    - northwestern
+    - name: Kamat Lab, Northwestern University, Evanston, IL
   abbreviations:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
-  date: '2026-01-10'
+    devnotes: https://devnotes.nucleus.engineering
+  date: '2026-04-07'
   banner: 021026_Sucrose200_0Theo004_RGB_Cy3.jpg
   thumbnail: ./021026_Sucrose200_0Theo004_RGB_Cy3.jpg
   toc:
   - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/chicago-double-emulsion
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
   plugins:
-  - lorem.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
   jupyter: true
   exports:
-  - format: meca
-    id: meca
-  - format: typst
-    template: https://github.com/curvenote-templates/bnext.git
-    article: main.md
-    output: double-emulsion.pdf
-    id: article
+    - format: meca
+      id: meca
+    - format: typst
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/f245183095aef414de5829097a17d5f8bea6c96e.zip
+      article: main.md
+      output: double-emulsion.pdf
+      id: article
   requirements:
   - environment.yml
   resources:

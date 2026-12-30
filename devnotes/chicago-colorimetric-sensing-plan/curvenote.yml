@@ -4,52 +4,55 @@ project:
   title: "Colorimetric Sensing Module Development Plan"
   subtitle: Colorimetric sensing in hydroxypropyl cellulose utilizing salt releasing DevCells
   authors:
-  - name: Cécile A. C. Chazot
+  - name: Cécile Chazot
+    email: ccchazot@northwestern.edu
     orcid: 0000-0002-9064-7566
     corresponding: true
-    email: ccchazot@northwestern.edu
     affiliations:
-    - affiliations-curvenote-generated-uid-0
-    id: contributors-curvenote-generated-uid-0
-  - name: Natalie C. Fisher
+    - name: Chazot Lab, Northwestern University, Evanston, IL
+  - name: Natalie Fisher
+    email: nataliefisher2029@u.northwestern.edu
     orcid: 0009-0006-8679-8544
     corresponding: false
-    email: nataliefisher2029@u.northwestern.edu
     affiliations:
-    - affiliations-curvenote-generated-uid-0
-    id: contributors-curvenote-generated-uid-1
+    - name: Chazot Lab, Northwestern University, Evanston, IL
   - name: Simona Fine
+    email: simonafine2022@u.northwestern.edu
     orcid: 0000-0002-3216-8903
     corresponding: false
-    email: simonafine2022@u.northwestern.edu
     affiliations:
-    - affiliations-curvenote-generated-uid-0
-    id: contributors-curvenote-generated-uid-2
+    - name: Chazot Lab, Northwestern University, Evanston, IL
   abbreviations:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
-  date: '2025-12-11'
+    devnotes: https://devnotes.nucleus.engineering
+  date: '2026-02-02'
   banner: devcells.webp
   toc:
   - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/chicago-colorimetric-sensing-plan
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
   plugins:
-  - lorem.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
   jupyter: true
   exports:
-  - format: meca
-    id: meca
-  - format: typst
-    template: https://github.com/curvenote-templates/bnext.git
-    article: main.md
-    output: colorimetric-sensing-plan.pdf
-    id: article
+    - format: meca
+      id: meca
+    - format: typst
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/f245183095aef414de5829097a17d5f8bea6c96e.zip
+      article: main.md
+      output: colorimetric-sensing-plan.pdf
+      id: article
   requirements:
   - environment.yml
   resources:
