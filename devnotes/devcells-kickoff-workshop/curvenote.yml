@@ -1,13 +1,14 @@
 version: 1
 project:
   id: b6272c31-dae6-4c60-bf48-a86466349d86
+  doi: 10.63765/tvup9589
   title: 'DevCells: Kickoff Workshop'
   authors:
-    - name: DevCells Kickoff Workshop
-      email: build@bnext.bio
-      corresponding: true
-      affiliations:
-        - name: Nucleus Labs, San Francisco, CA
+  - name: DevCells Kickoff Workshop
+    email: build@bnext.bio
+    corresponding: true
+    affiliations:
+    - name: Nucleus Labs, San Francisco, CA
   # The workshop's individual participants, kept commented out exactly as the
   # authors left them. The DevNote publishes under the collective name above.
     # - name: Charlie Newell
@@ -167,7 +168,7 @@ project:
     #     city: San Francisco
     #     state: CA
     #     country: USA
-  date: 2025-12-19
+  date: '2026-08-06'
   keywords:
     - DevCells
     - Workshop
@@ -175,32 +176,34 @@ project:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
+    devnotes: https://devnotes.nucleus.engineering
   banner: devcells.webp
   toc:
     - file: main.md
     - file: experiments/20251208-day1/analysis-G1.ipynb
     - file: experiments/20251208-day1/analysis-G2.ipynb
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/devcells-kickoff-workshop
+  license:
+    content:
+      id: CC-BY-4.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
   plugins:
-    - lorem.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
   jupyter: true
-  # No typst export. main.md wraps its "Kinetic Fits" tab-set in
-  # `:::{admonition}` with a custom title (line 218). The bnext Typst template
-  # reports "Unknown admonition kind", drops the block, and the two figure
-  # labels inside it go with it, so `{ref}`Group1-kineticfit`` and
-  # `Group2-kineticfit` dangle and the PDF never builds. Deleting the
-  # admonition wrapper and keeping the bare tab-set would fix it — the other
-  # five tab-sets in this file are unwrapped — but that removes the collapsible
-  # "Kinetic Fits" heading, which is the authors' layout. See
-  # devnote-migration-status.md.
   exports:
     - format: meca
       id: meca
+    - format: typst
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/f245183095aef414de5829097a17d5f8bea6c96e.zip
+      article: main.md
+      output: devcells-kickoff-workshop.pdf
+      id: article
   requirements:
     - environment.yml
   resources:
@@ -208,6 +211,8 @@ project:
     - experiments/**/*
     - src/**/*
   downloads:
+    - id: article
+      title: Download Article PDF
     - id: meca
       title: Computational Archive
       filename: devcells-kickoff.zip
