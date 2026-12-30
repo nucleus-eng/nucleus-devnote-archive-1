@@ -1,6 +1,6 @@
 ---
 title: "Liposome encapsulation: A tractable and reproducible approach"
-date: 2026-06-08
+date: 2026-07-20
 authors:
   - name: Chris Falcon
     affiliation: Department of Chemistry and Biochemistry, California Polytechnic State University, San Luis Obispo

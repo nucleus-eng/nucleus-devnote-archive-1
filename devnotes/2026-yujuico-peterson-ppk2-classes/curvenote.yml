@@ -30,7 +30,7 @@ project:
     RLU: relative luminescence units
   references:
     devnotes: https://devnotes.nucleus.engineering
-  date: 2026-06-12
+  date: '2026-10-23'
   banner: banner.webp
   toc:
     - file: main.md

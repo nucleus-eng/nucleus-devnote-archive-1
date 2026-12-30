@@ -24,7 +24,7 @@ project:
     sfGFP: superfolder green fluorescent protein
   references:
     devnotes: https://devnotes.nucleus.engineering
-  date: 2026-06-10
+  date: '2026-10-23'
   banner: banner.webp
   toc:
     - file: main.md
