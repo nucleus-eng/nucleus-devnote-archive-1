@@ -2,13 +2,13 @@
 
 # MphR Sensing Module
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/nfeh4742](https://doi.org/10.63765/nfeh4742).
 
 Developed by: Stemloop.
 
 ## How to cite
 
-Stemloop, *MphR Sensing Module*, *Nucleus Developer Note*, 2024, https://devnotes.nucleus.engineering/articles/01a164e7-be0b-7829-add4-3fb78769e041.
+Stemloop, *MphR Sensing Module*, *Nucleus Developer Note*, 2024, https://doi.org/10.63765/nfeh4742.
 
 ## License
 

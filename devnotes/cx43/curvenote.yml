@@ -2,6 +2,7 @@ version: 1
 project:
   # Update this to match `nucleus-devnote-core-<folder>` the folder should be `???`
   id: nucleus-devnote-core-01_contrib_cx43_cell
+  doi: 10.63765/gaey8422
   # Ensure your title is the same as in your `main.md`
   title: "Cx43 Cell"
   subtitle: "Cx43 spontaneously inserts into the cell membrane and facilitates the exchange of different molecules between the cell and the environment"

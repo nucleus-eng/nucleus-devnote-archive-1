@@ -2,13 +2,13 @@
 
 # Biochromatic Materials
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/murf8998](https://doi.org/10.63765/murf8998).
 
 Developed by: Madison Briggs, Maram Naji, Mary Kelly, Matthew Lucia, Natalie Fisher, Ojaswita Pant, Samuel Chen, Allen Liu, Cécile Chazot, Danielle Tullman-Ercek, Julius Lucks, Neha Kamat and Ryan Truby.
 
 ## How to cite
 
-Madison Briggs, Maram Naji, Mary Kelly, Matthew Lucia, Natalie Fisher, Ojaswita Pant, Samuel Chen, Allen Liu, Cécile Chazot, Danielle Tullman-Ercek, Julius Lucks, Neha Kamat and Ryan Truby, *Biochromatic Materials*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/chicago-demo-1.
+Madison Briggs, Maram Naji, Mary Kelly, Matthew Lucia, Natalie Fisher, Ojaswita Pant, Samuel Chen, Allen Liu, Cécile Chazot, Danielle Tullman-Ercek, Julius Lucks, Neha Kamat and Ryan Truby, *Biochromatic Materials*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/murf8998.
 
 ## License
 

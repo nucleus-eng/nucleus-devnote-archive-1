@@ -2,13 +2,13 @@
 
 # LacZ/XylE colour change module
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/ufwn9662](https://doi.org/10.63765/ufwn9662).
 
 Developed by: Charlie Newell and Michael Booth.
 
 ## How to cite
 
-Charlie Newell and Michael Booth, *LacZ/XylE colour change module*, *Nucleus Developer Note*, 2025, https://devnotes.nucleus.engineering/articles/london-m2-1.
+Charlie Newell and Michael Booth, *LacZ/XylE colour change module*, *Nucleus Developer Note*, 2025, https://doi.org/10.63765/ufwn9662.
 
 ## License
 

@@ -2,13 +2,13 @@
 
 # Nucleus OnePot PURE Replication
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/extc3462](https://doi.org/10.63765/extc3462).
 
 Developed by: Anton Molina and Anton Jackson-Smith.
 
 ## How to cite
 
-Anton Molina and Anton Jackson-Smith, *Nucleus OnePot PURE Replication*, *Nucleus Developer Note*, 2025, https://devnotes.nucleus.engineering/articles/onepot-pure-replication.
+Anton Molina and Anton Jackson-Smith, *Nucleus OnePot PURE Replication*, *Nucleus Developer Note*, 2025, https://doi.org/10.63765/extc3462.
 
 ## License
 

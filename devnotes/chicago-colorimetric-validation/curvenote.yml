@@ -1,6 +1,7 @@
 version: 1
 project:
   id: MN_LucksLab
+  doi: 10.63765/myvk2674
   title: Validation of colorimetric reporter sensors in Nucleus Cytosol
   subtitle: Plans for in vitro validation of the sensors going into the Chicago node demonstration
   authors:

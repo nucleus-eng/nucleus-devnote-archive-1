@@ -2,13 +2,13 @@
 
 # Colorimetric Sensing Module Development Plan
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/afrt2265](https://doi.org/10.63765/afrt2265).
 
 Developed by: Cécile Chazot, Natalie Fisher and Simona Fine.
 
 ## How to cite
 
-Cécile Chazot, Natalie Fisher and Simona Fine, *Colorimetric Sensing Module Development Plan*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/chicago-m2-1.
+Cécile Chazot, Natalie Fisher and Simona Fine, *Colorimetric Sensing Module Development Plan*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/afrt2265.
 
 ## License
 

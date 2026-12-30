@@ -1,6 +1,7 @@
 version: 1
 project:
   id: 62abfe00-110e-41e1-8121-4572a093eb17
+  doi: 10.63765/urtc9332
   title: "Quorum Sensing Polymersome"
   subtitle: Polymersome module integrated in hydrogel for quorum sensing of biofilms
   authors:

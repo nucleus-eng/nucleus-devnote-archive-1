@@ -1,6 +1,7 @@
 version: 1
 project:
   id: mrb_kamatlab
+  doi: 10.63765/mcdw7767
   title: "Environmentally Responsive Materials via Integration of DevCells"
   authors:
   - name: Madison Briggs

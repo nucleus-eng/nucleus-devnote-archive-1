@@ -2,13 +2,13 @@
 
 # The Developer Cell Control Module: Protein Degradation by ClpXP
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/cdnj8244](https://doi.org/10.63765/cdnj8244).
 
 Developed by: Yen-Yu Hsu.
 
 ## How to cite
 
-Yen-Yu Hsu, *The Developer Cell Control Module: Protein Degradation by ClpXP*, *Nucleus Developer Note*, 2025, https://devnotes.nucleus.engineering/articles/clpxp-module-plan.
+Yen-Yu Hsu, *The Developer Cell Control Module: Protein Degradation by ClpXP*, *Nucleus Developer Note*, 2025, https://doi.org/10.63765/cdnj8244.
 
 ## License
 

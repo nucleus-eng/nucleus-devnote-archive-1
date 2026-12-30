@@ -2,13 +2,13 @@
 
 # The colourimetric bacterial contamination sensing device.
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/cexn9354](https://doi.org/10.63765/cexn9354).
 
 Developed by: Charlie Newell, Ion Ioannou, Jonah McDonald, Julia Purrinos de Oliveira, Manuel Bibrowski, Niall McIntyre, Ignacio Gispert, Claudia Contini, James Hindley, Michael Booth, Oscar Ces, Ravinash Krishna Kumar and Yuval Elani.
 
 ## How to cite
 
-Charlie Newell, Ion Ioannou, Jonah McDonald, Julia Purrinos de Oliveira, Manuel Bibrowski, Niall McIntyre, Ignacio Gispert, Claudia Contini, James Hindley, Michael Booth, Oscar Ces, Ravinash Krishna Kumar and Yuval Elani, *The colourimetric bacterial contamination sensing device.*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/london-demo-1.
+Charlie Newell, Ion Ioannou, Jonah McDonald, Julia Purrinos de Oliveira, Manuel Bibrowski, Niall McIntyre, Ignacio Gispert, Claudia Contini, James Hindley, Michael Booth, Oscar Ces, Ravinash Krishna Kumar and Yuval Elani, *The colourimetric bacterial contamination sensing device.*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/cexn9354.
 
 ## License
 

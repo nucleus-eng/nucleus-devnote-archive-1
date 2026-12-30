@@ -2,13 +2,13 @@
 
 # Cx43 Cell
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/gaey8422](https://doi.org/10.63765/gaey8422).
 
 Developed by: Ahmed Z. Sihorwala.
 
 ## How to cite
 
-Ahmed Z. Sihorwala, *Cx43 Cell*, *Nucleus Developer Note*, 2025, https://devnotes.nucleus.engineering/articles/contrib-cx43-cell.
+Ahmed Z. Sihorwala, *Cx43 Cell*, *Nucleus Developer Note*, 2025, https://doi.org/10.63765/gaey8422.
 
 ## License
 

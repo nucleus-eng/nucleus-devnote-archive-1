@@ -2,13 +2,13 @@
 
 # Toehold switch-enabled translation regulation verified in Nucleus Cytosol
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/nprj6472](https://doi.org/10.63765/nprj6472).
 
 Developed by: Samuel Chen, Sung-Won Hwang and Allen Liu.
 
 ## How to cite
 
-Samuel Chen, Sung-Won Hwang and Allen Liu, *Toehold switch-enabled translation regulation verified in Nucleus Cytosol*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/chicago-m1-5-2.
+Samuel Chen, Sung-Won Hwang and Allen Liu, *Toehold switch-enabled translation regulation verified in Nucleus Cytosol*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/nprj6472.
 
 ## License
 

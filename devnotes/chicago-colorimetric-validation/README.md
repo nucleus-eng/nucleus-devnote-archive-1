@@ -2,13 +2,13 @@
 
 # Validation of colorimetric reporter sensors in Nucleus Cytosol
 
-This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering).
+This DevNote can be viewed at [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering). DOI: [10.63765/myvk2674](https://doi.org/10.63765/myvk2674).
 
 Developed by: Maram Naji.
 
 ## How to cite
 
-Maram Naji, *Validation of colorimetric reporter sensors in Nucleus Cytosol*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/chicago-m1-1-1.
+Maram Naji, *Validation of colorimetric reporter sensors in Nucleus Cytosol*, *Nucleus Developer Note*, 2026, https://doi.org/10.63765/myvk2674.
 
 ## License
 
