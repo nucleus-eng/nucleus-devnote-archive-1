@@ -20,6 +20,10 @@ A pull request that changes `devnotes/` builds a preview draft on the DevNote ve
 
 The template files are in [devnote-template](https://github.com/nucleus-eng/devnote-template). For how to contribute to Nucleus more generally, see the [contribute page](https://docs.nucleus.engineering/start/contribute).
 
+## Contributors
+
+Each DevNote names its own authors. Everyone who has contributed to Nucleus is listed on the [contributors page](https://docs.nucleus.engineering/about/contributors/).
+
 ## Licensing
 
 The licensing scheme for DevNotes is described in the [Nucleus docs](https://docs.nucleus.engineering/about/license).
