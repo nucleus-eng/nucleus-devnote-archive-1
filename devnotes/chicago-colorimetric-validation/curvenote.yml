@@ -17,7 +17,7 @@ project:
     CDK: cell development kit
   references:
     devnotes: https://devnotes.nucleus.engineering
-  date: '2025-11-12'
+  date: '2026-02-02'
   banner: devcells.webp
   toc:
   - file: main.md

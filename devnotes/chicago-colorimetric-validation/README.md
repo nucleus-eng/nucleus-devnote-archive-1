@@ -8,7 +8,7 @@ Developed by: Maram Naji.
 
 ## How to cite
 
-Maram Naji, *Validation of colorimetric reporter sensors in Nucleus Cytosol*, *Nucleus Developer Note*, 2025, https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/chicago-colorimetric-validation.
+Maram Naji, *Validation of colorimetric reporter sensors in Nucleus Cytosol*, *Nucleus Developer Note*, 2026, https://devnotes.nucleus.engineering/articles/chicago-m1-1-1.
 
 ## License
 
