@@ -36,4 +36,4 @@ To better understand syncell and cell-free systems, we need to perform key measu
 
 ---
 
-**Participants:** Sung-Won Hwang (University of Michigan), Aisha Elsawah (Université Paris-Saclay, INRAE, Paris), Manuel Bibrowski (Imperial College London), Chengyen Lin (University of Michigan), Dale Landas (ERDC), Hyunjung Kim (ERDC), Javin Oza (Cal Poly SLO), Charles Rumberger (AFRL), and Surendra Yadav (b.next)
+**Participants:** Sung-Won Hwang (University of Michigan), Aisha Elsawah (Université Paris-Saclay, INRAE, Paris), Manuel Bibrowski (Imperial College London), Chengyen Lin (University of Michigan), Dale Landas (ERDC), Hyunjung Kim (ERDC), Javin Oza (Cal Poly SLO), Charles Rumberger (AFRL), and Surendra Yadav (b.next, composed the DevNote)

@@ -14,6 +14,8 @@ project:
     - ATP 
   authors:
       - name: Energy Metabolism Working Group
+        email: surendra@bnext.bio
+        corresponding: true
   date: '2026-05-02'
   open_access: true
   license:
