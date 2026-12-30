@@ -1,6 +1,7 @@
 version: 1
 project:
   id: JMcDDiffusionKinetics-01
+  doi: 10.63765/kcvj6632
   title: Diffusion Kinetics
   subtitle: Will colourimetric substrates leak out of/into GUVs? Is a pore-forming protein an effective
     way to speed this up?
@@ -9,48 +10,44 @@ project:
     email: jonah.mcdonald@kcl.ac.uk
     orcid: 0009-0003-3314-6874
     affiliations:
-    - id: hindley-lab
-      name: King's College, London
-      institution: King's College London
-      department: Chemistry
-      city: London
-      country: United Kingdom
+    - name: Hindley Lab, King's College London, London, UK
   - name: James Hindley
     email: james.hindley@kcl.ac.uk
     orcid: 0000-0002-3392-4387
     corresponding: true
     affiliations:
-    - id: hindley-lab
-      name: King's College, London
-      institution: King's College London
-      department: Chemistry
-      city: London
-      country: United Kingdom
+    - name: Hindley Lab, King's College London, London, UK
   abbreviations:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
-  date: '2026-01-10'
+    devnotes: https://devnotes.nucleus.engineering
+  date: '2026-05-07'
   banner: devcells.webp
   toc:
   - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/london-diffusion-kinetics
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
   plugins:
-  - lorem.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
   jupyter: true
   exports:
-  - format: meca
-    id: meca
-  - format: typst
-    template: https://github.com/curvenote-templates/bnext.git
-    article: main.md
-    output: diffusion-kinetics.pdf
-    id: article
+    - format: meca
+      id: meca
+    - format: typst
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/887d3d9f7ae597794613c89e5650338a2542ece8.zip
+      article: main.md
+      output: diffusion-kinetics.pdf
+      id: article
   requirements:
   - environment.yml
   resources:

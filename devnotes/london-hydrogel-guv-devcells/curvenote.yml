@@ -7,75 +7,61 @@ project:
     encapsulate a cell-free expression system and produce functional proteins. It provides a foundational
     synthetic-cell chassis for building spatially organised signalling and functional modules
   authors:
-  - nameParsed:
-      literal: Ion Ioannou
-      given: Ion
-      family: Ioannou
-    name: Ion Ioannou
+  - name: Ion Ioannou
+    email: ii717@ic.ac.uk
     orcid: 0000-0001-8749-1049
     corresponding: true
-    email: ii717@ic.ac.uk
     affiliations:
-    - affiliations-curvenote-generated-uid-0
-    id: contributors-curvenote-generated-uid-0
-  - nameParsed:
-      literal: Ignacio Gispert
-      given: Ignacio
-      family: Gispert
-    name: Ignacio Gispert
+    - name: Ces Lab, Imperial College London, London, UK
+  - name: Ignacio Gispert
+    email: i.gispert@imperial.ac.uk
     orcid: 0000-0002-4100-5225
     corresponding: false
-    email: i.gispert@imperial.ac.uk
     affiliations:
-    - affiliations-curvenote-generated-uid-0
-    id: contributors-curvenote-generated-uid-1
-  - nameParsed:
-      literal: James
-      given: Hindley
-      family: Hindley
-    name: James Hindley
+    - name: Ces Lab, Imperial College London, London, UK
+  - name: James Hindley
+    email: james.hindley@kcl.ac.uk
     orcid: 0000-0002-3392-4387
     corresponding: false
-    email: james.hindley@kcl.ac.uk
     affiliations:
-    - affiliations-curvenote-generated-uid-1
-    id: contributors-curvenote-generated-uid-2
-  - nameParsed:
-      literal: Oscar
-      given: Ces
-      family: Ces
-    name: Ocar Ces
-    orcid: 0000-0002-3392-4387
-    corresponding: true
+    - name: Hindley Lab, King's College London, London, UK
+  - name: Oscar Ces
     email: o.ces@imperial.ac.uk
+    orcid: 0000-0002-6418-5644
+    corresponding: true
     affiliations:
-    - affiliations-curvenote-generated-uid-0
-    id: contributors-curvenote-generated-uid-3
+    - name: Ces Lab, Imperial College London, London, UK
   abbreviations:
     MyST: Markedly Structured Text
     CDK: cell development kit
   references:
-    devnotes: https://devnotes.bnext.bio
-  date: '2025-12-11'
+    devnotes: https://devnotes.nucleus.engineering
+  date: '2025-12-12'
   banner: devcells.webp
   toc:
   - file: main.md
-  github: https://github.com/bnext-bio/nucleus-developer-notes
-  license: CC-BY-4.0
+  github: https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes/london-hydrogel-guv-devcells
+  license:
+    content:
+      id: CERN-OHL-P-2.0
+      url: https://docs.nucleus.engineering/about/license/
+    code:
+      id: MIT
+      url: https://opensource.org/license/mit
   open_access: true
   venue: Nucleus
   subject: Developer Note
   plugins:
-  - lorem.mjs
+    - https://raw.githubusercontent.com/nucleus-eng/devnote-template/31582e45fff49a259df85250bddf061b7e88f662/plugins/nucleus/nucleus.mjs
   jupyter: true
   exports:
-  - format: meca
-    id: meca
-  - format: typst
-    template: https://github.com/curvenote-templates/bnext.git
-    article: main.md
-    output: hydrogel-guv-devcells.pdf
-    id: article
+    - format: meca
+      id: meca
+    - format: typst
+      template: https://github.com/nucleus-eng/devnote-typst-template/archive/f245183095aef414de5829097a17d5f8bea6c96e.zip
+      article: main.md
+      output: hydrogel-guv-devcells.pdf
+      id: article
   requirements:
   - environment.yml
   resources:
