@@ -70,7 +70,7 @@ create venue submissions. Iterate on drafts freely.
 ```bash
 cd devnotes/<devnote>
 npx --yes curvenote@latest submit bnext-devnotes --kind devnote \
-  --collection developer-cells --draft -y
+  --collection technology --draft -y
 ```
 
 **"Created a new work" from a local submit is expected, not a bug.** Work

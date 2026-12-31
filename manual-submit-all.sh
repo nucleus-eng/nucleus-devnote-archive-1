@@ -76,7 +76,7 @@ submit_one() {
   rm -f "$logfile"
   (
     cd "$path"
-    npx --yes curvenote@latest submit bnext-devnotes --kind devnote --collection developer-cells $SUBMIT_FLAG -y
+    npx --yes curvenote@latest submit bnext-devnotes --kind devnote --collection technology $SUBMIT_FLAG -y
   ) >"$outlog" 2>&1
   rc=$?
   url=""
