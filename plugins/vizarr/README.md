@@ -4,11 +4,10 @@ A local, patched copy of the public Vizarr anywidget
 multiscale OME-Zarr microscopy images — in a devnote's `main.md` via MyST's
 native `{anywidget}` directive.
 
-Pulled from `nucleus-eng/devstudio-board` at commit `54c823c`
-(2026-10-11, "DevNote: pH sensor in solution (swh-20260925)"), which is where
-the two fixes below were built and is kept canonical. Re-pull from there
-rather than hand-editing a divergent copy here. The unpatched original is
-kept beside this file as `vizarr-viewer.upstream.js` so the diff stays
+This is the canonical copy. The two fixes below were built in
+`nucleus-eng/devstudio-board` (commit `54c823c`, 2026-10-11), which is no
+longer under active development, so make changes here. The unpatched original
+is kept beside this file as `vizarr-viewer.upstream.js` so the diff stays
 visible.
 
 ## What this fixes
@@ -55,6 +54,7 @@ document that uses it, not relative to a plugin's hardcoded internal path.
 
 ## Updating
 
-Pull fresh from `nucleus-eng/devstudio-board` rather than editing here. This
-copy exists only because the fixes are specific to how myst-theme mounts an
+Edit `vizarr-viewer.mjs` here. To take a newer upstream Vizarr widget, replace
+`vizarr-viewer.upstream.js` with it and reapply the two fixes. This copy
+exists only because the fixes are specific to how myst-theme mounts an
 anywidget, not to any one devnote.
